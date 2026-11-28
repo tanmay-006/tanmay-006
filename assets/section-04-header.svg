@@ -1,0 +1,13 @@
+<svg viewBox="0 0 850 44" width="850" height="44" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect x="0" y="0" width="850" height="44" fill="#f4ece0"/>
+  <line x1="0" y1="1" x2="850" y2="1" stroke="#c8bead" stroke-width="2"/>
+  <line x1="0" y1="43" x2="850" y2="43" stroke="#c8bead" stroke-width="2"/>
+  <!-- Library / Book Icon -->
+  <rect x="17" y="14" width="6" height="15" fill="none" stroke="#8c6832" stroke-width="1.2"/>
+  <rect x="23" y="14" width="6" height="15" fill="none" stroke="#8c6832" stroke-width="1.2"/>
+  <line x1="19" y1="18" x2="21" y2="18" stroke="#8c6832" stroke-width="1"/>
+  <line x1="25" y1="18" x2="27" y2="18" stroke="#8c6832" stroke-width="1"/>
+
+  <text x="44" y="27" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="15.5" font-weight="700" letter-spacing="0.8">IV. THE ATHENAEUM — GITHUB INTELLIGENCE &amp; TELEMETRY</text>
+  <text x="832" y="26" fill="#574838" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" text-anchor="end">TELEMETRY CHAMBER</text>
+</svg>

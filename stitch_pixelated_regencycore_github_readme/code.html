@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+@layer base {
+  html, body { margin: 0; padding: 0; }
+  body { overscroll-behavior: none; }
+  main > :first-child { margin-top: 0 !important; }
+  main > :last-child { margin-bottom: 0 !important; }
+}
+::-webkit-scrollbar { display: none; }
+.etching-border {
+  border: 1px solid #c8bead;
+  box-shadow: inset 0 0 0 1px #fbf8f1, inset 0 0 0 2px #d8cdba;
+}
+.etching-double {
+  border: 3px double #bdae99;
+}
+.copper-card {
+  background: #fdfbf7;
+  border: 1px solid #dcd2c1;
+  box-shadow: 2px 2px 0px #cfc4b2, 0 1px 3px rgba(60,45,30,0.04);
+}
+</style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "parchment": "#fbf8f1",
+        "parchment-deep": "#f4eee1",
+        "parchment-accent": "#ebe2ce",
+        "ink-deep": "#1e1710",
+        "ink-sepia": "#2c221a",
+        "ink-muted": "#574838",
+        "stone-wash": "#d8cdba",
+        "stone-line": "#c8bead",
+        "copper": "#b88b4a",
+        "copper-dark": "#8c6832",
+        "copper-pale": "#f2e4cb",
+        "tertiary-foliage": "#4a5a40",
+        "tertiary-sage": "#708064",
+        "surface": "#fbf8f1",
+        "surface-container": "#f4eee1",
+        "surface-container-low": "#faf6ed",
+        "surface-container-high": "#ebe3d2",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-highest": "#e2d7c3",
+        "primary": "#8c6832",
+        "primary-container": "#b88b4a",
+        "primary-fixed": "#e8d3b0",
+        "on-primary": "#ffffff",
+        "on-surface": "#1e1710",
+        "on-surface-variant": "#574838",
+        "secondary": "#7a6752",
+        "outline-variant": "#d8cdba",
+        "outline": "#a89b87"
+      },
+      borderRadius: {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.375rem",
+        "full": "9999px"
+      },
+      spacing: {
+        "gutter": "1rem",
+        "margin": "1rem",
+        "space-xs": "0.25rem",
+        "space-sm": "0.5rem",
+        "space-md": "1rem",
+        "space-lg": "1.5rem",
+        "space-xl": "2.5rem",
+        "gutter-desktop": "1.5rem",
+        "margin-desktop": "2rem"
+      },
+      fontFamily: {
+        "headline-xl": ["Cinzel", "serif"],
+        "headline-lg": ["Cinzel", "serif"],
+        "headline-md": ["Cinzel", "serif"],
+        "title-md": ["Cinzel", "serif"],
+        "body-lg": ["EB Garamond", "serif"],
+        "body-md": ["EB Garamond", "serif"],
+        "label-md": ["Space Mono", "monospace"],
+        "label-sm": ["Space Mono", "monospace"]
+      },
+      fontSize: {
+        "headline-xl": ["38px", { "lineHeight": "46px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+        "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+        "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+        "title-md": ["16px", { "lineHeight": "22px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+        "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }],
+        "body-md": ["15px", { "lineHeight": "23px", "fontWeight": "400" }],
+        "label-md": ["11px", { "lineHeight": "15px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+        "label-sm": ["9.5px", { "lineHeight": "13px", "letterSpacing": "0.12em", "fontWeight": "700" }]
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-parchment font-body-md text-ink-deep antialiased selection:bg-copper-pale selection:text-ink-deep">
+<!-- Header Chrome: Folio Style Repository Banner -->
+<header class="fixed top-0 w-full z-50 bg-[#f7f2e7]/95 backdrop-blur-md border-b border-stone-line shadow-sm">
+<div class="h-16 w-full px-gutter-desktop flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[22px]">terminal</span>
+<div class="flex items-center gap-space-xs font-title-md text-title-md">
+<span class="text-ink-muted hover:text-copper-dark transition-colors cursor-pointer font-serif">tanmay-006</span>
+<span class="text-outline-variant font-label-md text-label-md">/</span>
+<span class="text-copper-dark font-bold">tanmay-006</span>
+</div>
+</div>
+<div class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-none bg-parchment-accent text-copper-dark font-label-sm text-label-sm border border-stone-line uppercase tracking-widest">Public</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="hidden md:flex items-center gap-space-xs bg-parchment px-space-md py-1 rounded-none border border-stone-line text-ink-muted font-label-md text-label-md shadow-inner">
+<span class="material-symbols-outlined text-[15px] text-copper-dark">search</span>
+<span>Type / to search</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="p-1.5 hover:bg-parchment-accent text-ink-muted hover:text-ink-deep cursor-pointer transition-colors border border-transparent hover:border-stone-line">
+<span class="material-symbols-outlined text-[19px]">notifications</span>
+</div>
+<div class="w-8 h-8 rounded-none border border-copper-dark bg-copper-pale flex items-center justify-center shadow-[1px_1px_0px_#8c6832]">
+<span class="material-symbols-outlined text-copper-dark text-[17px]">person</span>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full px-gutter-desktop bg-[#f2ebd9] flex items-center overflow-x-auto border-t border-stone-wash">
+<nav class="flex items-center gap-space-lg" data-active-classes="text-copper-dark border-b-2 border-copper-dark font-bold">
+<a aria-current="page" class="py-2.5 px-1 transition-colors text-copper-dark border-b-2 border-copper-dark font-serif font-bold text-sm tracking-wide" data-path="overview" href="#">Overview</a>
+<a class="text-ink-muted hover:text-ink-deep py-2.5 px-1 font-label-md text-label-md transition-colors" data-path="repositories" href="#">Repositories</a>
+<a class="text-ink-muted hover:text-ink-deep py-2.5 px-1 font-label-md text-label-md transition-colors" data-path="projects" href="#">Projects</a>
+<a class="text-ink-muted hover:text-ink-deep py-2.5 px-1 font-label-md text-label-md transition-colors" data-path="packages" href="#">Packages</a>
+<a class="text-ink-muted hover:text-ink-deep py-2.5 px-1 font-label-md text-label-md transition-colors" data-path="stars" href="#">Stars</a>
+</nav>
+</div>
+</header>
+<main class="w-full pt-[102px] bg-parchment min-h-screen">
+<div class="max-w-[896px] mx-auto px-margin-desktop py-space-xl">
+<!-- Antiquarian Folio Document Plate Container -->
+<div class="border-2 border-stone-line bg-[#fdfcf9] overflow-hidden shadow-[4px_4px_0px_#cfc4b2,0_10px_25px_rgba(70,50,30,0.06)]">
+<!-- Top Title Bar of Document -->
+<div class="px-space-md py-space-sm bg-[#f5ede0] border-b border-stone-line flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[16px]">menu_book</span>
+<span class="font-label-md text-label-md text-ink-sepia font-bold tracking-wider">tanmay-006<span class="text-outline">/</span>README.md</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="p-1 text-ink-muted hover:text-copper-dark hover:bg-parchment border border-transparent hover:border-stone-line transition-colors" title="Edit document" type="button">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<div class="p-4 sm:p-7 bg-[#fdfcf9]">
+<div class="flex flex-col w-full">
+<!-- GitHub README Rendered Container -->
+<div class="w-full flex flex-col space-y-8 select-text">
+<!-- ==========================================
+                 SECTION 1: THE EXTERIOR / HERO
+                 ========================================== -->
+<section class="flex flex-col items-center w-full" id="section-hero">
+<!-- Architectural Copperplate Engraving Hero Facade (assets/hero-mansion.svg) -->
+<div class="w-full relative border border-stone-line shadow-[0_3px_0px_#cfc4b2] overflow-hidden bg-[#faf4e7]">
+<svg class="w-full h-auto block" style="shape-rendering: crispEdges;" viewbox="0 0 850 360" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="daylightSky" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ebe2ce"></stop>
+<stop offset="45%" stop-color="#f4eee1"></stop>
+<stop offset="85%" stop-color="#faf4e8"></stop>
+<stop offset="100%" stop-color="#fffdfa"></stop>
+</lineargradient>
+<pattern height="40" id="engravingHatch" patternunits="userSpaceOnUse" width="40">
+<line stroke="#d5c8b5" stroke-width="0.5" x1="0" x2="40" y1="10" y2="10"></line>
+<line stroke="#d5c8b5" stroke-width="0.5" x1="0" x2="40" y1="30" y2="30"></line>
+<circle cx="20" cy="20" fill="#8c6832" opacity="0.4" r="0.8"></circle>
+<circle cx="5" cy="5" fill="#8c6832" opacity="0.3" r="0.8"></circle>
+</pattern>
+<pattern height="4" id="limestoneAshlar" patternunits="userSpaceOnUse" width="8">
+<rect fill="#f7f2e5" height="4" width="8"></rect>
+<line stroke="#d8ccb8" stroke-width="0.8" x1="0" x2="8" y1="0" y2="0"></line>
+<line stroke="#d8ccb8" stroke-width="0.8" x1="0" x2="0" y1="0" y2="4"></line>
+<line stroke="#d8ccb8" stroke-width="0.8" x1="4" x2="4" y1="2" y2="4"></line>
+</pattern>
+</defs>
+<!-- Sky & Architectural Engraved Sky Lines -->
+<rect fill="url(#daylightSky)" height="290" width="850"></rect>
+<rect fill="url(#engravingHatch)" height="200" width="850"></rect>
+<!-- Distant Copperplate Etched Horizon / Arboreal Ridge -->
+<path d="M0,230 L30,225 L60,230 L90,223 L130,230 L180,224 L220,230 L270,226 L320,230 L370,224 L425,230 L480,224 L530,230 L580,226 L630,230 L680,224 L720,230 L770,225 L810,230 L850,226 L850,290 L0,290 Z" fill="#cfc2ab"></path>
+<path d="M0,234 L30,229 L60,234 L90,227 L130,234 L180,228 L220,234 L270,230 L320,234 L370,228 L425,234 L480,228 L530,234 L580,230 L630,234 L680,228 L720,234 L770,229 L810,234 L850,230 L850,290 L0,290 Z" fill="#b8a88f" opacity="0.6"></path>
+<!-- Daylight Regency Sun / Astrological Medallion -->
+<g transform="translate(730, 36)">
+<circle cx="12" cy="12" fill="#f4ebd6" r="14" stroke="#b88b4a" stroke-width="1.5"></circle>
+<circle cx="12" cy="12" fill="none" r="10" stroke="#8c6832" stroke-dasharray="2 2" stroke-width="0.8"></circle>
+<rect fill="#8c6832" height="4" width="2" x="11" y="-4"></rect>
+<rect fill="#8c6832" height="4" width="2" x="11" y="24"></rect>
+<rect fill="#8c6832" height="2" width="4" x="-4" y="11"></rect>
+<rect fill="#8c6832" height="2" width="4" x="24" y="11"></rect>
+</g>
+<!-- Grand Regency Wings (Limestone Ashlar) -->
+<!-- Left Wing Base -->
+<rect fill="#ede4d1" height="96" width="200" x="110" y="140"></rect>
+<rect fill="url(#limestoneAshlar)" height="96" opacity="0.85" width="200" x="110" y="140"></rect>
+<rect fill="#cfc1a9" height="8" width="208" x="106" y="132"></rect>
+<line stroke="#8c6832" stroke-width="1.5" x1="106" x2="314" y1="131" y2="131"></line>
+<!-- Left Wing Windows (Sepia & Antique Glass) -->
+<g fill="#423323">
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="130" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="132" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="140" x2="140" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="132" x2="148" y1="167" y2="167"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="175" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="177" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="185" x2="185" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="177" x2="193" y1="167" y2="167"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="220" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="222" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="230" x2="230" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="222" x2="238" y1="167" y2="167"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="265" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="267" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="275" x2="275" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="267" x2="283" y1="167" y2="167"></line>
+<!-- Lower Row -->
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="130" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="132" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="140" x2="140" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="132" x2="148" y1="211" y2="211"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="175" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="177" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="185" x2="185" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="177" x2="193" y1="211" y2="211"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="220" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="222" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="230" x2="230" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="222" x2="238" y1="211" y2="211"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="265" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="267" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="275" x2="275" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="267" x2="283" y1="211" y2="211"></line>
+</g>
+<!-- Right Wing Base -->
+<rect fill="#ede4d1" height="96" width="200" x="540" y="140"></rect>
+<rect fill="url(#limestoneAshlar)" height="96" opacity="0.85" width="200" x="540" y="140"></rect>
+<rect fill="#cfc1a9" height="8" width="208" x="536" y="132"></rect>
+<line stroke="#8c6832" stroke-width="1.5" x1="536" x2="744" y1="131" y2="131"></line>
+<!-- Right Wing Windows -->
+<g fill="#423323">
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="565" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="567" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="575" x2="575" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="567" x2="583" y1="167" y2="167"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="610" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="612" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="620" x2="620" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="612" x2="628" y1="167" y2="167"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="655" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="657" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="665" x2="665" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="657" x2="673" y1="167" y2="167"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="700" y="152"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="702" y="154"></rect>
+<line stroke="#574838" stroke-width="1" x1="710" x2="710" y1="154" y2="180"></line>
+<line stroke="#574838" stroke-width="1" x1="702" x2="718" y1="167" y2="167"></line>
+<!-- Lower Row -->
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="565" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="567" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="575" x2="575" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="567" x2="583" y1="211" y2="211"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="610" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="612" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="620" x2="620" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="612" x2="628" y1="211" y2="211"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="655" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="657" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="665" x2="665" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="657" x2="673" y1="211" y2="211"></line>
+<rect fill="#f5ede0" height="30" stroke="#8c6832" stroke-width="1" width="20" x="700" y="196"></rect>
+<rect fill="#dfd1ba" height="26" width="16" x="702" y="198"></rect>
+<line stroke="#574838" stroke-width="1" x1="710" x2="710" y1="198" y2="224"></line>
+<line stroke="#574838" stroke-width="1" x1="702" x2="718" y1="211" y2="211"></line>
+</g>
+<!-- Central Classical Portico Pavilion -->
+<rect fill="#f2ebd9" height="128" width="250" x="300" y="112"></rect>
+<polygon fill="#dfd2bd" points="425,58 290,112 560,112"></polygon>
+<polygon fill="#ede4d1" points="425,62 300,110 550,110"></polygon>
+<!-- Pediment Tympanum Medallion -->
+<circle cx="425" cy="90" fill="#b88b4a" r="7"></circle>
+<circle cx="425" cy="90" fill="#faf4e8" r="4"></circle>
+<!-- Architrave & Frieze with Classical Dentils -->
+<rect fill="#8c6832" height="6" width="262" x="294" y="112"></rect>
+<rect fill="#dfd2bd" height="6" width="258" x="296" y="118"></rect>
+<!-- 6 Corinthian Pillars in Warm Limestone -->
+<!-- Col 1 -->
+<rect fill="#faf6ed" height="110" stroke="#c8bead" stroke-width="0.8" width="12" x="316" y="126"></rect>
+<rect fill="#8c6832" height="4" width="16" x="314" y="124"></rect>
+<rect fill="#8c6832" height="4" width="16" x="314" y="234"></rect>
+<!-- Col 2 -->
+<rect fill="#faf6ed" height="110" stroke="#c8bead" stroke-width="0.8" width="12" x="356" y="126"></rect>
+<rect fill="#8c6832" height="4" width="16" x="354" y="124"></rect>
+<rect fill="#8c6832" height="4" width="16" x="354" y="234"></rect>
+<!-- Col 3 -->
+<rect fill="#faf6ed" height="110" stroke="#c8bead" stroke-width="0.8" width="12" x="396" y="126"></rect>
+<rect fill="#8c6832" height="4" width="16" x="394" y="124"></rect>
+<rect fill="#8c6832" height="4" width="16" x="394" y="234"></rect>
+<!-- Col 4 -->
+<rect fill="#faf6ed" height="110" stroke="#c8bead" stroke-width="0.8" width="12" x="442" y="126"></rect>
+<rect fill="#8c6832" height="4" width="16" x="440" y="124"></rect>
+<rect fill="#8c6832" height="4" width="16" x="440" y="234"></rect>
+<!-- Col 5 -->
+<rect fill="#faf6ed" height="110" stroke="#c8bead" stroke-width="0.8" width="12" x="482" y="126"></rect>
+<rect fill="#8c6832" height="4" width="16" x="480" y="124"></rect>
+<rect fill="#8c6832" height="4" width="16" x="480" y="234"></rect>
+<!-- Col 6 -->
+<rect fill="#faf6ed" height="110" stroke="#c8bead" stroke-width="0.8" width="12" x="522" y="126"></rect>
+<rect fill="#8c6832" height="4" width="16" x="520" y="124"></rect>
+<rect fill="#8c6832" height="4" width="16" x="520" y="234"></rect>
+<!-- Central Grand Portal Archway -->
+<rect fill="#38291a" height="62" width="30" x="410" y="174"></rect>
+<rect fill="#523d29" height="60" width="26" x="412" y="176"></rect>
+<!-- Illuminated Fanlight Transom -->
+<rect fill="#f6e8cc" height="18" width="18" x="416" y="180"></rect>
+<line stroke="#8c6832" stroke-width="1" x1="425" x2="425" y1="180" y2="198"></line>
+<!-- Mahogany Doors -->
+<rect fill="#2e1f14" height="38" width="12" x="413" y="198"></rect>
+<rect fill="#2e1f14" height="38" width="12" x="426" y="198"></rect>
+<rect fill="#b88b4a" height="4" width="2" x="423" y="214"></rect>
+<rect fill="#b88b4a" height="4" width="2" x="426" y="214"></rect>
+<!-- Stepped Limestone Portico Steps -->
+<polygon fill="#d8cdba" points="380,238 470,238 490,266 360,266"></polygon>
+<line stroke="#b88b4a" stroke-width="1.2" x1="375" x2="475" y1="244" y2="244"></line>
+<line stroke="#b88b4a" stroke-width="1.2" x1="370" x2="480" y1="250" y2="250"></line>
+<line stroke="#b88b4a" stroke-width="1.2" x1="365" x2="485" y1="256" y2="256"></line>
+<line stroke="#b88b4a" stroke-width="1.2" x1="360" x2="490" y1="262" y2="262"></line>
+<!-- Ground Parterre & Gravel Terrace -->
+<rect fill="#e8decb" height="94" width="850" x="0" y="266"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="0" x2="850" y1="266" y2="266"></line>
+<!-- Regency Boxwood Hedges -->
+<g fill="#4a5a40">
+<rect fill="#4a5a40" height="24" width="50" x="40" y="248"></rect>
+<rect fill="#708064" height="6" width="42" x="44" y="244"></rect>
+<rect fill="#708064" height="12" width="12" x="60" y="234"></rect>
+<rect fill="#4a5a40" height="18" width="40" x="180" y="254"></rect>
+<rect fill="#708064" height="6" width="32" x="184" y="250"></rect>
+<rect fill="#4a5a40" height="18" width="40" x="630" y="254"></rect>
+<rect fill="#708064" height="6" width="32" x="634" y="250"></rect>
+<rect fill="#4a5a40" height="24" width="50" x="760" y="248"></rect>
+<rect fill="#708064" height="6" width="42" x="764" y="244"></rect>
+<rect fill="#708064" height="12" width="12" x="780" y="234"></rect>
+</g>
+<!-- Twin Marble Basin Fountains -->
+<!-- Left Fountain -->
+<g transform="translate(130, 272)">
+<ellipse cx="25" cy="20" fill="#cfc2ab" rx="25" ry="8"></ellipse>
+<ellipse cx="25" cy="19" fill="#dfd4c2" rx="22" ry="6"></ellipse>
+<rect fill="#8c6832" height="14" width="4" x="23" y="6"></rect>
+<rect fill="#698595" height="6" width="2" x="24" y="0"></rect>
+<rect fill="#698595" height="3" opacity="0.8" width="2" x="21" y="2"></rect>
+<rect fill="#698595" height="3" opacity="0.8" width="2" x="27" y="2"></rect>
+</g>
+<!-- Right Fountain -->
+<g transform="translate(670, 272)">
+<ellipse cx="25" cy="20" fill="#cfc2ab" rx="25" ry="8"></ellipse>
+<ellipse cx="25" cy="19" fill="#dfd4c2" rx="22" ry="6"></ellipse>
+<rect fill="#8c6832" height="14" width="4" x="23" y="6"></rect>
+<rect fill="#698595" height="6" width="2" x="24" y="0"></rect>
+<rect fill="#698595" height="3" opacity="0.8" width="2" x="21" y="2"></rect>
+<rect fill="#698595" height="3" opacity="0.8" width="2" x="27" y="2"></rect>
+</g>
+<!-- Regency Copper Cartouche Plaque -->
+<g transform="translate(265, 14)">
+<rect fill="#332417" height="34" width="320" x="0" y="0"></rect>
+<rect fill="#fbf7ef" height="30" width="316" x="2" y="2"></rect>
+<rect fill="none" height="26" stroke="#b88b4a" stroke-width="1" width="312" x="4" y="4"></rect>
+<text fill="#2c221a" font-family="'Cinzel', serif" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" x="160" y="21">★ THE DEVELOPER'S ESTATE ★</text>
+</g>
+</svg>
+</div>
+<!-- Architectural Plinth & Letterpress Typography -->
+<div class="w-full bg-[#f8f3e7] border-x border-b border-stone-line px-space-lg py-space-lg flex flex-col items-center text-center shadow-[0_2px_0px_#cfc4b2]">
+<div class="inline-flex items-center gap-2 px-space-md py-0.5 bg-[#f0e6d2] border border-stone-line rounded-none text-copper-dark font-label-sm text-label-sm tracking-widest uppercase">
+<span class="inline-block w-1.5 h-1.5 bg-copper-dark"></span>
+                  Regency Computing • Sovereign Engineering
+                  <span class="inline-block w-1.5 h-1.5 bg-copper-dark"></span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-ink-deep font-bold mt-space-sm tracking-widest">
+                  TANMAY BANDAGALE
+                </h1>
+<p class="font-title-md text-title-md text-ink-muted mt-1 italic font-serif">
+                  Full-Stack Architect • AI Research Integrator • Embedded Systems Engineer
+                </p>
+<!-- Introduction & Dispatch Badges -->
+<div class="mt-space-lg w-full flex flex-wrap justify-center items-center gap-space-xs font-label-md text-label-md">
+<a class="px-space-md py-1.5 bg-[#fdfcf9] hover:bg-[#ede3ce] text-ink-sepia border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1.5 shadow-[1px_1px_0px_#c8bead]" href="https://tanmaybandagale.tech" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">language</span>
+<span>tanmaybandagale.tech</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#fdfcf9] hover:bg-[#ede3ce] text-ink-sepia border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1.5 shadow-[1px_1px_0px_#c8bead]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">code</span>
+<span>tanmay-006</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#fdfcf9] hover:bg-[#ede3ce] text-ink-sepia border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1.5 shadow-[1px_1px_0px_#c8bead]" href="https://linkedin.com/in/tanmay008" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">share</span>
+<span>tanmay008</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#fdfcf9] hover:bg-[#ede3ce] text-ink-sepia border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1.5 shadow-[1px_1px_0px_#c8bead]" href="mailto:tanmaybandagale@gmail.com">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">mail</span>
+<span>tanmaybandagale@gmail.com</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Stepped Fretwork Divider -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-1">
+<svg class="w-full h-4" style="shape-rendering: crispEdges;" viewbox="0 0 800 16">
+<line stroke="#c8bead" stroke-width="1.5" x1="0" x2="360" y1="8" y2="8"></line>
+<line stroke="#c8bead" stroke-width="1.5" x1="440" x2="800" y1="8" y2="8"></line>
+<rect fill="#8c6832" height="6" width="6" x="368" y="5"></rect>
+<rect fill="#b88b4a" height="10" width="10" x="385" y="3"></rect>
+<rect fill="#8c6832" height="6" width="6" x="406" y="5"></rect>
+<rect fill="#574838" height="4" width="4" x="422" y="6"></rect>
+<rect fill="#574838" height="4" width="4" x="374" y="6"></rect>
+</svg>
+</div>
+<!-- ==========================================
+                 SECTION 2: THE ENTRANCE HALL / ABOUT ME
+                 ========================================== -->
+<section class="w-full flex flex-col space-y-space-md" id="section-about">
+<!-- Room Header Banner -->
+<div class="w-full bg-[#f4ece0] border-t-2 border-b-2 border-stone-line px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[20px]">account_balance</span>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">
+                    I. THE GRAND ENTRANCE HALL — ABOUT ME
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm text-ink-muted uppercase tracking-widest hidden sm:inline">Folio Plate No. 01</span>
+</div>
+<!-- Grand Neoclassical Vignette SVG (Daylight Copperplate Etching) -->
+<div class="w-full border border-stone-line overflow-hidden bg-[#faf4e7]">
+<svg class="w-full h-auto block" style="shape-rendering: crispEdges;" viewbox="0 0 850 120" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#faf5ec" height="120" width="850"></rect>
+<!-- Checkerboard Marble Floor in Daylight Stone -->
+<polygon fill="#e6dcc9" points="0,90 850,90 850,120 0,120"></polygon>
+<g fill="#cfc2ab">
+<polygon points="40,90 80,90 120,120 60,120"></polygon>
+<polygon points="160,90 200,90 260,120 200,120"></polygon>
+<polygon points="280,90 320,90 400,120 340,120"></polygon>
+<polygon points="400,90 440,90 540,120 480,120"></polygon>
+<polygon points="520,90 560,90 680,120 620,120"></polygon>
+<polygon points="640,90 680,90 820,120 760,120"></polygon>
+</g>
+<!-- Classical Arcade Lines -->
+<line stroke="#8c6832" stroke-width="2" x1="0" x2="850" y1="20" y2="20"></line>
+<line stroke="#c8bead" stroke-width="1" x1="0" x2="850" y1="28" y2="28"></line>
+<!-- Pillars -->
+<rect fill="#ede4d4" height="70" stroke="#c8bead" stroke-width="0.8" width="14" x="60" y="20"></rect>
+<rect fill="#8c6832" height="4" width="18" x="58" y="16"></rect>
+<rect fill="#ede4d4" height="70" stroke="#c8bead" stroke-width="0.8" width="14" x="200" y="20"></rect>
+<rect fill="#8c6832" height="4" width="18" x="198" y="16"></rect>
+<rect fill="#ede4d4" height="70" stroke="#c8bead" stroke-width="0.8" width="14" x="340" y="20"></rect>
+<rect fill="#8c6832" height="4" width="18" x="338" y="16"></rect>
+<rect fill="#ede4d4" height="70" stroke="#c8bead" stroke-width="0.8" width="14" x="496" y="20"></rect>
+<rect fill="#8c6832" height="4" width="18" x="494" y="16"></rect>
+<rect fill="#ede4d4" height="70" stroke="#c8bead" stroke-width="0.8" width="14" x="636" y="20"></rect>
+<rect fill="#8c6832" height="4" width="18" x="634" y="16"></rect>
+<rect fill="#ede4d4" height="70" stroke="#c8bead" stroke-width="0.8" width="14" x="776" y="20"></rect>
+<rect fill="#8c6832" height="4" width="18" x="774" y="16"></rect>
+<!-- Brass Chandelier -->
+<line stroke="#8c6832" stroke-width="1.5" x1="425" x2="425" y1="0" y2="24"></line>
+<polygon fill="#8c6832" points="410,24 440,24 430,34 420,34"></polygon>
+<rect fill="#b88b4a" height="6" width="2" x="414" y="34"></rect>
+<rect fill="#b88b4a" height="8" width="2" x="424" y="34"></rect>
+<rect fill="#b88b4a" height="6" width="2" x="434" y="34"></rect>
+</svg>
+</div>
+<!-- Recruiter-Friendly Blockquote & Patent Roll -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Royal Letter of Patent Scroll -->
+<div class="md:col-span-8 copper-card p-space-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs text-copper-dark font-label-md text-label-md uppercase tracking-wider mb-space-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Imperial Sovereign Patent • Software Architect</span>
+</div>
+<!-- Blockquote -->
+<blockquote class="bg-[#f5ece0] border-l-4 border-copper-dark p-space-md my-space-sm font-body-md text-body-md text-ink-deep leading-relaxed shadow-sm">
+<p class="italic text-ink-sepia font-serif text-[17px]">
+                        "Disciplined architectural foundations precede every resilient computation. We do not merely construct scripts; we lay digital ashlar that endures through scale and time."
+                      </p>
+</blockquote>
+<ul class="mt-space-md space-y-2.5 font-body-md text-body-md text-ink-deep">
+<li class="flex items-start gap-2">
+<span class="text-copper-dark mt-0.5 font-bold">◆</span>
+<span><strong class="text-copper-dark font-serif font-bold">Final Year Computer Engineering Scholar:</strong> Combining neoclassical engineering precision with scalable full-stack paradigms.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-copper-dark mt-0.5 font-bold">◆</span>
+<span><strong class="text-copper-dark font-serif font-bold">Full-Stack Architect &amp; AI Researcher:</strong> Specializing in reactive web suites, distributed cloud microservices, and multimodal ML pipelines.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-copper-dark mt-0.5 font-bold">◆</span>
+<span><strong class="text-copper-dark font-serif font-bold">Hardware Telemetry &amp; IoT:</strong> Designing low-power embedded nodes (ESP32 / Raspberry Pi) for edge sensory analysis.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-copper-dark mt-0.5 font-bold">◆</span>
+<span><strong class="text-copper-dark font-serif font-bold">Availability &amp; Audience:</strong> Actively courting Full-Stack Engineering appointments, AI research fellowships, and open-source initiatives.</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-stone-line flex items-center justify-between text-ink-muted font-label-sm text-label-sm">
+<span>Location: Mumbai / Pune, India</span>
+<span class="text-copper-dark font-bold">Status: Ready for Deployment</span>
+</div>
+</div>
+<!-- Master Crest & Seal Plaque -->
+<div class="md:col-span-4 copper-card p-space-md flex flex-col items-center justify-center text-center">
+<div class="w-24 h-24 bg-[#f4eee1] border-2 border-stone-line flex items-center justify-center p-2 mb-space-sm shadow-[1px_1px_0px_#cfc4b2]">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 64 64">
+<polygon fill="#352618" points="32,4 56,12 56,38 32,58 8,38 8,12"></polygon>
+<polygon fill="#ede2ce" points="32,8 52,15 52,36 32,53 12,36 12,15"></polygon>
+<line stroke="#8c6832" stroke-width="1.2" x1="32" x2="32" y1="8" y2="53"></line>
+<line stroke="#8c6832" stroke-width="1.2" x1="12" x2="52" y1="28" y2="28"></line>
+<rect fill="#8c6832" height="4" width="20" x="22" y="18"></rect>
+<rect fill="#8c6832" height="24" width="4" x="30" y="18"></rect>
+<rect fill="#b88b4a" height="3" width="3" x="20" y="38"></rect>
+<rect fill="#b88b4a" height="3" width="3" x="41" y="38"></rect>
+</svg>
+</div>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">SCHOLAR REGENT</span>
+<span class="font-label-sm text-label-sm text-copper-dark tracking-widest mt-1">CLASSICAL SCHOLARSHIP</span>
+<div class="w-full my-space-sm bg-stone-line h-0.5"></div>
+<p class="font-body-md text-body-md text-ink-muted text-center px-space-xs font-serif italic">
+                    Committed to clean syntax, deterministic algorithms, and reproducible architecture.
+                  </p>
+</div>
+</div>
+</section>
+<!-- Stepped Fretwork Divider -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-1">
+<svg class="w-full h-3" style="shape-rendering: crispEdges;" viewbox="0 0 800 12">
+<line stroke="#c8bead" stroke-width="1.5" x1="0" x2="380" y1="6" y2="6"></line>
+<line stroke="#c8bead" stroke-width="1.5" x1="420" x2="800" y1="6" y2="6"></line>
+<rect fill="#8c6832" height="6" width="6" x="390" y="3"></rect>
+<rect fill="#b88b4a" height="4" width="4" x="402" y="4"></rect>
+</svg>
+</div>
+<!-- ==========================================
+                 SECTION 3: THE STUDY / TECHNICAL ARSENAL
+                 ========================================== -->
+<section class="w-full flex flex-col space-y-space-md" id="section-skills">
+<div class="w-full bg-[#f4ece0] border-t-2 border-b-2 border-stone-line px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[20px]">architecture</span>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">
+                    II. THE STUDY — TECHNICAL ARSENAL &amp; INVENTORIES
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm text-ink-muted uppercase tracking-widest hidden sm:inline">Folio Plate No. 02</span>
+</div>
+<!-- Study Room Architectural Plate SVG -->
+<div class="w-full border border-stone-line overflow-hidden bg-[#faf4e7]">
+<svg class="w-full h-auto block" style="shape-rendering: crispEdges;" viewbox="0 0 850 140" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#faf5ec" height="140" width="850"></rect>
+<rect fill="#ede4d1" height="110" width="850" x="0" y="0"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="0" x2="850" y1="36" y2="36"></line>
+<line stroke="#8c6832" stroke-width="2" x1="0" x2="850" y1="72" y2="72"></line>
+<line stroke="#8c6832" stroke-width="3" x1="0" x2="850" y1="108" y2="108"></line>
+<!-- Left Book Rows -->
+<g transform="translate(40, 6)">
+<rect fill="#7a6752" height="30" width="10" x="0" y="0"></rect>
+<rect fill="#b88b4a" height="28" width="8" x="12" y="2"></rect>
+<rect fill="#4a5a40" height="30" width="14" x="22" y="0"></rect>
+<rect fill="#8c6832" height="26" width="8" x="38" y="4"></rect>
+<rect fill="#38291a" height="30" width="12" x="48" y="0"></rect>
+<rect fill="#b88b4a" height="28" width="6" x="62" y="2"></rect>
+<rect fill="#7a6752" height="30" width="14" x="70" y="0"></rect>
+<rect fill="#4a5a40" height="28" width="10" x="100" y="2"></rect>
+<rect fill="#8c6832" height="30" width="16" x="112" y="0"></rect>
+</g>
+<!-- Center Schematic Blueprint Frame -->
+<g transform="translate(370, 10)">
+<rect fill="#fdfbf7" height="70" stroke="#8c6832" stroke-width="1.5" width="110" x="0" y="0"></rect>
+<line stroke="#8c6832" stroke-width="1" x1="20" x2="50" y1="24" y2="24"></line>
+<line stroke="#8c6832" stroke-width="1" x1="50" x2="70" y1="24" y2="40"></line>
+<line stroke="#8c6832" stroke-width="1" x1="70" x2="90" y1="40" y2="40"></line>
+<circle cx="50" cy="24" fill="#b88b4a" r="2.5"></circle>
+<circle cx="70" cy="40" fill="#b88b4a" r="2.5"></circle>
+<text fill="#8c6832" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="55" y="58">SCHEMATIC α-9</text>
+</g>
+<!-- Right Bookshelf -->
+<g transform="translate(560, 6)">
+<rect fill="#b88b4a" height="30" width="14" x="0" y="0"></rect>
+<rect fill="#38291a" height="26" width="10" x="16" y="4"></rect>
+<rect fill="#4a5a40" height="30" width="8" x="28" y="0"></rect>
+<rect fill="#8c6832" height="28" width="12" x="38" y="2"></rect>
+<rect fill="#7a6752" height="30" width="10" x="52" y="0"></rect>
+<rect fill="#b88b4a" height="30" width="16" x="64" y="0"></rect>
+<rect fill="#4a5a40" height="28" width="8" x="94" y="2"></rect>
+<rect fill="#38291a" height="30" width="12" x="104" y="0"></rect>
+</g>
+<!-- Desk Plinth in Foreground -->
+<polygon fill="#dcd2c0" points="120,110 730,110 760,140 90,140"></polygon>
+<line stroke="#8c6832" stroke-width="2" x1="90" x2="760" y1="110" y2="110"></line>
+<!-- Inkpot & Quill -->
+<g transform="translate(180, 88)">
+<rect fill="#2e1f14" height="10" width="14" x="0" y="16"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="8" x2="22" y1="16" y2="0"></line>
+<polygon fill="#f4ece0" points="20,0 26,2 22,6"></polygon>
+</g>
+<!-- Open Folio Manuscript -->
+<g transform="translate(360, 96)">
+<polygon fill="#faf4e8" points="10,0 60,0 55,20 5,20"></polygon>
+<polygon fill="#ede4d4" points="65,0 115,0 125,20 75,20"></polygon>
+<line stroke="#8c6832" stroke-width="1" x1="16" x2="50" y1="6" y2="6"></line>
+<line stroke="#8c6832" stroke-width="1" x1="14" x2="48" y1="12" y2="12"></line>
+<line stroke="#8c6832" stroke-width="1" x1="72" x2="108" y1="6" y2="6"></line>
+<line stroke="#8c6832" stroke-width="1" x1="74" x2="110" y1="12" y2="12"></line>
+</g>
+<!-- Astrolabe -->
+<g transform="translate(640, 80)">
+<circle cx="16" cy="16" fill="none" r="14" stroke="#8c6832" stroke-width="2"></circle>
+<line stroke="#8c6832" stroke-width="1" x1="16" x2="16" y1="2" y2="30"></line>
+<line stroke="#8c6832" stroke-width="1" x1="2" x2="30" y1="16" y2="16"></line>
+</g>
+</svg>
+</div>
+<!-- Tech Matrix -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md font-body-md text-body-md">
+<!-- Category 1 -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs mb-space-sm pb-1 border-b border-stone-line">
+<span class="material-symbols-outlined text-copper-dark text-[18px]">terminal</span>
+<h3 class="font-title-md text-title-md text-ink-deep font-bold font-serif">I. Classical Languages</h3>
+</div>
+<p class="text-ink-muted font-label-sm text-label-sm mb-space-sm">Core computational syntaxes for systems &amp; algorithmic design.</p>
+<div class="flex flex-wrap gap-1.5 font-label-md text-label-md">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Python</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">JavaScript</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">TypeScript</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Java</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">C++</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Dart</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold mt-space-md">Mastery Index: 98%</span>
+</div>
+<!-- Category 2 -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs mb-space-sm pb-1 border-b border-stone-line">
+<span class="material-symbols-outlined text-copper-dark text-[18px]">web</span>
+<h3 class="font-title-md text-title-md text-ink-deep font-bold font-serif">II. Frontend Engineering</h3>
+</div>
+<p class="text-ink-muted font-label-sm text-label-sm mb-space-sm">Reactive UI composition, typography, and responsive presentation.</p>
+<div class="flex flex-wrap gap-1.5 font-label-md text-label-md">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">React.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Next.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">HTML5 / CSS3</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Tailwind CSS</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Bootstrap</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold mt-space-md">Aesthetic Rigor: Maximum</span>
+</div>
+<!-- Category 3 -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs mb-space-sm pb-1 border-b border-stone-line">
+<span class="material-symbols-outlined text-copper-dark text-[18px]">dns</span>
+<h3 class="font-title-md text-title-md text-ink-deep font-bold font-serif">III. Backend &amp; Services</h3>
+</div>
+<p class="text-ink-muted font-label-sm text-label-sm mb-space-sm">High-throughput microservices, API protocols, and auth logic.</p>
+<div class="flex flex-wrap gap-1.5 font-label-md text-label-md">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Node.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Express</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Flask</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">RESTful APIs</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">WebSockets</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold mt-space-md">Latency Tolerance: &lt; 20ms</span>
+</div>
+<!-- Category 4 -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs mb-space-sm pb-1 border-b border-stone-line">
+<span class="material-symbols-outlined text-copper-dark text-[18px]">psychology</span>
+<h3 class="font-title-md text-title-md text-ink-deep font-bold font-serif">IV. Machine Cognition</h3>
+</div>
+<p class="text-ink-muted font-label-sm text-label-sm mb-space-sm">Generative AI inference, computer vision, and neural arrays.</p>
+<div class="flex flex-wrap gap-1.5 font-label-md text-label-md">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Gemini API</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">OpenAI API</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">TensorFlow</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">OpenCV</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">MediaPipe</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold mt-space-md">Inference Protocol: LLMs &amp; Edge</span>
+</div>
+<!-- Category 5 -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs mb-space-sm pb-1 border-b border-stone-line">
+<span class="material-symbols-outlined text-copper-dark text-[18px]">dataset</span>
+<h3 class="font-title-md text-title-md text-ink-deep font-bold font-serif">V. Repositories of Record</h3>
+</div>
+<p class="text-ink-muted font-label-sm text-label-sm mb-space-sm">Relational integrity, document stores, and ACID durability.</p>
+<div class="flex flex-wrap gap-1.5 font-label-md text-label-md">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">MongoDB</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">MySQL</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">PostgreSQL</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Redis</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold mt-space-md">Durability: Strictly ACID</span>
+</div>
+<!-- Category 6 -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-xs mb-space-sm pb-1 border-b border-stone-line">
+<span class="material-symbols-outlined text-copper-dark text-[18px]">developer_board</span>
+<h3 class="font-title-md text-title-md text-ink-deep font-bold font-serif">VI. Edge Telemetry &amp; Tooling</h3>
+</div>
+<p class="text-ink-muted font-label-sm text-label-sm mb-space-sm">Embedded microcontrollers, Linux kernels, and VCS pipelines.</p>
+<div class="flex flex-wrap gap-1.5 font-label-md text-label-md">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Raspberry Pi</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">ESP32</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Git / GitHub</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Linux (Debian)</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-deep border border-stone-line">Android Studio</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold mt-space-md">Signal Frequency: 2.4GHz / I2C</span>
+</div>
+</div>
+</section>
+<!-- Stepped Fretwork Divider -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-1">
+<svg class="w-full h-3" style="shape-rendering: crispEdges;" viewbox="0 0 800 12">
+<line stroke="#c8bead" stroke-width="1.5" x1="0" x2="380" y1="6" y2="6"></line>
+<line stroke="#c8bead" stroke-width="1.5" x1="420" x2="800" y1="6" y2="6"></line>
+<rect fill="#8c6832" height="6" width="6" x="390" y="3"></rect>
+<rect fill="#b88b4a" height="4" width="4" x="402" y="4"></rect>
+</svg>
+</div>
+<!-- ==========================================
+                 SECTION 4: THE GALLERY / FEATURED PROJECTS
+                 ========================================== -->
+<section class="w-full flex flex-col space-y-space-md" id="section-projects">
+<div class="w-full bg-[#f4ece0] border-t-2 border-b-2 border-stone-line px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[20px]">palette</span>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">
+                    III. THE GALLERY OF WORKS — FEATURED ROOMS
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm text-ink-muted uppercase tracking-widest hidden sm:inline">6 Masterpieces on Display</span>
+</div>
+<!-- 6 Architectural Project Rooms -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- ROOM 01: Smart Shopping Trolley -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<!-- Room Vignette Banner -->
+<div class="w-full h-24 bg-[#f3ebd9] border border-stone-line overflow-hidden relative mb-space-sm">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 400 96">
+<rect fill="#faf5ec" height="96" width="400"></rect>
+<rect fill="#e2d6c0" height="36" width="360" x="20" y="60"></rect>
+<line stroke="#8c6832" stroke-width="1.5" x1="20" x2="380" y1="60" y2="60"></line>
+<!-- Brass Scale -->
+<rect fill="#8c6832" height="36" width="8" x="196" y="24"></rect>
+<line stroke="#b88b4a" stroke-width="2" x1="170" x2="230" y1="28" y2="28"></line>
+<polygon fill="#8c6832" points="160,40 180,40 170,30"></polygon>
+<polygon fill="#8c6832" points="220,44 240,44 230,34"></polygon>
+<!-- IoT Beacon -->
+<circle cx="80" cy="40" fill="#dfd4c2" r="12"></circle>
+<circle cx="80" cy="40" fill="#8c6832" r="4"></circle>
+<line stroke="#8c6832" stroke-width="1" x1="80" x2="80" y1="20" y2="10"></line>
+<!-- Title Overlay -->
+<rect fill="#f4ece0" height="18" stroke="#8c6832" stroke-width="1" width="112" x="276" y="8"></rect>
+<text fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="332" y="21">ROOM 01 • COMMERCE</text>
+</svg>
+</div>
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-headline-md text-headline-md text-ink-deep font-bold font-serif">Smart Shopping Trolley</h4>
+<span class="material-symbols-outlined text-copper-dark text-[20px]">shopping_cart</span>
+</div>
+<p class="font-body-md text-body-md text-ink-muted my-space-xs leading-relaxed">
+                      An automated, edge-computed retail terminal. Integrates RFID tag telemetry with Raspberry Pi for frictionless checkout, real-time total accounting, and automated invoice dispatch.
+                    </p>
+<div class="flex flex-wrap gap-1 my-space-sm font-label-sm text-label-sm">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-copper-dark border border-stone-line font-bold">Raspberry Pi</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-sepia border border-stone-line">Python</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">RFID MFRC522</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">IoT Cloud</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm font-label-md text-label-md border-t border-stone-line">
+<a class="px-space-md py-1.5 bg-[#8c6832] text-white font-bold hover:bg-[#6f5226] transition-colors flex items-center gap-1 shadow-[1px_1px_0px_#574838]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+<span>[📂 View Repository]</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#f4eee1] text-ink-sepia hover:text-copper-dark border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>[🌐 Live Demonstration]</span>
+</a>
+</div>
+</div>
+<!-- ROOM 02: Swara Xerox Web App -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="w-full h-24 bg-[#f3ebd9] border border-stone-line overflow-hidden relative mb-space-sm">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 400 96">
+<rect fill="#faf5ec" height="96" width="400"></rect>
+<rect fill="#e2d6c0" height="76" width="340" x="30" y="20"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="30" x2="370" y1="20" y2="20"></line>
+<!-- Filing Drawers -->
+<g fill="#ede3d2" stroke="#c8bead" stroke-width="0.8">
+<rect height="24" width="60" x="45" y="32"></rect>
+<rect height="24" width="60" x="115" y="32"></rect>
+<rect height="24" width="60" x="185" y="32"></rect>
+<rect height="24" width="60" x="255" y="32"></rect>
+<rect height="24" width="60" x="45" y="62"></rect>
+<rect height="24" width="60" x="115" y="62"></rect>
+<rect height="24" width="60" x="185" y="62"></rect>
+<rect height="24" width="60" x="255" y="62"></rect>
+</g>
+<!-- Brass Handles -->
+<rect fill="#8c6832" height="3" width="10" x="70" y="42"></rect>
+<rect fill="#8c6832" height="3" width="10" x="140" y="42"></rect>
+<rect fill="#8c6832" height="3" width="10" x="210" y="42"></rect>
+<rect fill="#8c6832" height="3" width="10" x="280" y="42"></rect>
+<rect fill="#f4ece0" height="18" stroke="#8c6832" stroke-width="1" width="112" x="276" y="8"></rect>
+<text fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="332" y="21">ROOM 02 • ARCHIVES</text>
+</svg>
+</div>
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-headline-md text-headline-md text-ink-deep font-bold font-serif">Swara Xerox Web App</h4>
+<span class="material-symbols-outlined text-copper-dark text-[20px]">inventory_2</span>
+</div>
+<p class="font-body-md text-body-md text-ink-muted my-space-xs leading-relaxed">
+                      Enterprise manuscript production &amp; dispatch system. Allows institutional scholars to transmit print bundles, configure page calibrations, and settle ledger invoices seamlessly.
+                    </p>
+<div class="flex flex-wrap gap-1 my-space-sm font-label-sm text-label-sm">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-copper-dark border border-stone-line font-bold">React.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-sepia border border-stone-line">Node.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">MongoDB</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">Cloudinary</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm font-label-md text-label-md border-t border-stone-line">
+<a class="px-space-md py-1.5 bg-[#8c6832] text-white font-bold hover:bg-[#6f5226] transition-colors flex items-center gap-1 shadow-[1px_1px_0px_#574838]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+<span>[📂 View Repository]</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#f4eee1] text-ink-sepia hover:text-copper-dark border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>[🌐 Live Demonstration]</span>
+</a>
+</div>
+</div>
+<!-- ROOM 03: College ERP & Timetable Scheduler -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="w-full h-24 bg-[#f3ebd9] border border-stone-line overflow-hidden relative mb-space-sm">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 400 96">
+<rect fill="#faf5ec" height="96" width="400"></rect>
+<rect fill="#e2d6c0" height="72" width="320" x="40" y="24"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="40" x2="360" y1="24" y2="24"></line>
+<!-- Calendar Grid -->
+<g stroke="#a89a85" stroke-width="0.8">
+<line x1="60" x2="340" y1="40" y2="40"></line>
+<line x1="60" x2="340" y1="56" y2="56"></line>
+<line x1="60" x2="340" y1="72" y2="72"></line>
+<line x1="120" x2="120" y1="28" y2="88"></line>
+<line x1="180" x2="180" y1="28" y2="88"></line>
+<line x1="240" x2="240" y1="28" y2="88"></line>
+<line x1="300" x2="300" y1="28" y2="88"></line>
+</g>
+<rect fill="#b88b4a" height="8" width="40" x="130" y="44"></rect>
+<rect fill="#4a5a40" height="8" width="40" x="190" y="60"></rect>
+<rect fill="#8c6832" height="8" width="40" x="250" y="44"></rect>
+<rect fill="#f4ece0" height="18" stroke="#8c6832" stroke-width="1" width="112" x="276" y="8"></rect>
+<text fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="332" y="21">ROOM 03 • COUNCIL</text>
+</svg>
+</div>
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-headline-md text-headline-md text-ink-deep font-bold font-serif">College ERP &amp; Scheduler</h4>
+<span class="material-symbols-outlined text-copper-dark text-[20px]">calendar_month</span>
+</div>
+<p class="font-body-md text-body-md text-ink-muted my-space-xs leading-relaxed">
+                      Algorithmic academic governance matrix. Formulates collision-free curricula schedules, faculty allocation registers, and automated attendance rolls using heuristic graph coloring.
+                    </p>
+<div class="flex flex-wrap gap-1 my-space-sm font-label-sm text-label-sm">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-copper-dark border border-stone-line font-bold">Next.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-sepia border border-stone-line">Flask</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">PostgreSQL</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">Genetic Algo</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm font-label-md text-label-md border-t border-stone-line">
+<a class="px-space-md py-1.5 bg-[#8c6832] text-white font-bold hover:bg-[#6f5226] transition-colors flex items-center gap-1 shadow-[1px_1px_0px_#574838]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+<span>[📂 View Repository]</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#f4eee1] text-ink-sepia hover:text-copper-dark border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>[🌐 Live Demonstration]</span>
+</a>
+</div>
+</div>
+<!-- ROOM 04: Smart Health Watch -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="w-full h-24 bg-[#f3ebd9] border border-stone-line overflow-hidden relative mb-space-sm">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 400 96">
+<rect fill="#faf5ec" height="96" width="400"></rect>
+<rect fill="#e2d6c0" height="66" width="340" x="30" y="30"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="30" x2="370" y1="30" y2="30"></line>
+<!-- Galvanometer Line -->
+<polyline fill="none" points="50,60 120,60 130,40 140,75 150,55 160,60 220,60 230,40 240,75 250,55 260,60 330,60" stroke="#8c6832" stroke-width="2"></polyline>
+<circle cx="140" cy="75" fill="#b88b4a" r="3"></circle>
+<circle cx="240" cy="75" fill="#b88b4a" r="3"></circle>
+<rect fill="#f4ece0" height="18" stroke="#8c6832" stroke-width="1" width="120" x="268" y="8"></rect>
+<text fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="328" y="21">ROOM 04 • SANATORIUM</text>
+</svg>
+</div>
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-headline-md text-headline-md text-ink-deep font-bold font-serif">Smart Health Watch</h4>
+<span class="material-symbols-outlined text-copper-dark text-[20px]">vital_signs</span>
+</div>
+<p class="font-body-md text-body-md text-ink-muted my-space-xs leading-relaxed">
+                      Biometric telemetry wearable powered by ESP32 microcode. Relays pulse, SpO2 levels, and emergency distress dispatches in real-time across the encrypted Telegram Bot API.
+                    </p>
+<div class="flex flex-wrap gap-1 my-space-sm font-label-sm text-label-sm">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-copper-dark border border-stone-line font-bold">ESP32</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-sepia border border-stone-line">C++ / FreeRTOS</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">Telegram API</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">MAX30102</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm font-label-md text-label-md border-t border-stone-line">
+<a class="px-space-md py-1.5 bg-[#8c6832] text-white font-bold hover:bg-[#6f5226] transition-colors flex items-center gap-1 shadow-[1px_1px_0px_#574838]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+<span>[📂 View Repository]</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#f4eee1] text-ink-sepia hover:text-copper-dark border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>[🌐 Live Demonstration]</span>
+</a>
+</div>
+</div>
+<!-- ROOM 05: Lunar Image Registration (SIH ISRO) -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="w-full h-24 bg-[#f3ebd9] border border-stone-line overflow-hidden relative mb-space-sm">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 400 96">
+<rect fill="#faf5ec" height="96" width="400"></rect>
+<!-- Moon & Coordinate Frame -->
+<circle cx="70" cy="48" fill="#e8decb" r="28" stroke="#8c6832" stroke-width="1.2"></circle>
+<circle cx="62" cy="42" fill="#cfc2ab" r="6"></circle>
+<circle cx="82" cy="54" fill="#cfc2ab" r="8"></circle>
+<g opacity="0.7" stroke="#8c6832" stroke-width="1">
+<line x1="42" x2="98" y1="48" y2="48"></line>
+<line x1="70" x2="70" y1="20" y2="76"></line>
+</g>
+<!-- Brass Telescope -->
+<polygon fill="#8c6832" points="180,70 190,70 260,25 250,20"></polygon>
+<polygon fill="#b88b4a" points="250,20 270,10 280,18 260,25"></polygon>
+<rect fill="#f4ece0" height="18" stroke="#8c6832" stroke-width="1" width="124" x="264" y="8"></rect>
+<text fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="326" y="21">ROOM 05 • OBSERVATORY</text>
+</svg>
+</div>
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-headline-md text-headline-md text-ink-deep font-bold font-serif">Lunar Image Registration</h4>
+<span class="material-symbols-outlined text-copper-dark text-[20px]">satellite_alt</span>
+</div>
+<p class="font-body-md text-body-md text-ink-muted my-space-xs leading-relaxed">
+                      Smart India Hackathon (ISRO Problem 26166). Feature-matching algorithm aligning multi-temporal satellite lunar orbital tiles with sub-pixel cartographic accuracy.
+                    </p>
+<div class="flex flex-wrap gap-1 my-space-sm font-label-sm text-label-sm">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-copper-dark border border-stone-line font-bold">OpenCV</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-sepia border border-stone-line">Python</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">NumPy</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">ORB / SIFT</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm font-label-md text-label-md border-t border-stone-line">
+<a class="px-space-md py-1.5 bg-[#8c6832] text-white font-bold hover:bg-[#6f5226] transition-colors flex items-center gap-1 shadow-[1px_1px_0px_#574838]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+<span>[📂 View Repository]</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#f4eee1] text-ink-sepia hover:text-copper-dark border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>[🌐 Live Demonstration]</span>
+</a>
+</div>
+</div>
+<!-- ROOM 06: Luxury Perfume E-Commerce -->
+<div class="copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="w-full h-24 bg-[#f3ebd9] border border-stone-line overflow-hidden relative mb-space-sm">
+<svg class="w-full h-full" style="shape-rendering: crispEdges;" viewbox="0 0 400 96">
+<rect fill="#faf5ec" height="96" width="400"></rect>
+<rect fill="#e2d6c0" height="72" width="320" x="40" y="24"></rect>
+<line stroke="#8c6832" stroke-width="2" x1="40" x2="360" y1="24" y2="24"></line>
+<!-- Flacons -->
+<g transform="translate(90, 38)">
+<polygon fill="#8c6832" points="12,0 20,0 24,10 8,10"></polygon>
+<rect fill="#dfd1ba" height="30" opacity="0.9" stroke="#8c6832" stroke-width="0.8" width="20" x="6" y="10"></rect>
+<rect fill="#38291a" height="18" width="12" x="10" y="16"></rect>
+</g>
+<g transform="translate(190, 32)">
+<polygon fill="#8c6832" points="14,0 22,0 26,8 10,8"></polygon>
+<rect fill="#b88b4a" height="38" opacity="0.8" width="20" x="8" y="8"></rect>
+</g>
+<g transform="translate(280, 40)">
+<circle cx="16" cy="18" fill="#8c6832" opacity="0.7" r="16"></circle>
+<rect fill="#f4ece0" height="6" stroke="#8c6832" stroke-width="1" width="6" x="13" y="0"></rect>
+</g>
+<rect fill="#f4ece0" height="18" stroke="#8c6832" stroke-width="1" width="104" x="284" y="8"></rect>
+<text fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle" x="336" y="21">ROOM 06 • SALON</text>
+</svg>
+</div>
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-headline-md text-headline-md text-ink-deep font-bold font-serif">Luxury Perfume E-Commerce</h4>
+<span class="material-symbols-outlined text-copper-dark text-[20px]">auto_awesome</span>
+</div>
+<p class="font-body-md text-body-md text-ink-muted my-space-xs leading-relaxed">
+                      Bespoke fragrance emporium interface. Implemented with bespoke micro-animations, Stripe settlement conduits, cart caching, and responsive typography.
+                    </p>
+<div class="flex flex-wrap gap-1 my-space-sm font-label-sm text-label-sm">
+<span class="px-2 py-0.5 bg-[#f4eee1] text-copper-dark border border-stone-line font-bold">React.js</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-sepia border border-stone-line">Tailwind CSS</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">Stripe API</span>
+<span class="px-2 py-0.5 bg-[#f4eee1] text-ink-muted border border-stone-line">Express</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm font-label-md text-label-md border-t border-stone-line">
+<a class="px-space-md py-1.5 bg-[#8c6832] text-white font-bold hover:bg-[#6f5226] transition-colors flex items-center gap-1 shadow-[1px_1px_0px_#574838]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+<span>[📂 View Repository]</span>
+</a>
+<a class="px-space-md py-1.5 bg-[#f4eee1] text-ink-sepia hover:text-copper-dark border border-stone-line hover:border-copper-dark transition-colors flex items-center gap-1" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>[🌐 Live Demonstration]</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Stepped Fretwork Divider -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-1">
+<svg class="w-full h-3" style="shape-rendering: crispEdges;" viewbox="0 0 800 12">
+<line stroke="#c8bead" stroke-width="1.5" x1="0" x2="380" y1="6" y2="6"></line>
+<line stroke="#c8bead" stroke-width="1.5" x1="420" x2="800" y1="6" y2="6"></line>
+<rect fill="#8c6832" height="6" width="6" x="390" y="3"></rect>
+<rect fill="#b88b4a" height="4" width="4" x="402" y="4"></rect>
+</svg>
+</div>
+<!-- ==========================================
+                 SECTION 5: THE LIBRARY / GITHUB STATISTICS
+                 ========================================== -->
+<section class="w-full flex flex-col space-y-space-md" id="section-stats">
+<div class="w-full bg-[#f4ece0] border-t-2 border-b-2 border-stone-line px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[20px]">local_library</span>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">
+                    IV. THE ATHENAEUM — GITHUB INTELLIGENCE &amp; TELEMETRY
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm text-ink-muted uppercase tracking-widest hidden sm:inline">Telemetry Chamber</span>
+</div>
+<!-- Statistics Plates -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Left Plate: Activity Ledger Card -->
+<div class="md:col-span-7 copper-card p-space-md">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm border-b border-stone-line">
+<span class="font-title-md text-title-md text-ink-deep font-bold font-serif">Tanmay's Sovereign GitHub Ledger</span>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold uppercase">Yearly Registry</span>
+</div>
+<div class="space-y-2.5 font-body-md text-body-md">
+<div class="flex items-center justify-between p-2 bg-[#f4eee1] border border-stone-line">
+<span class="flex items-center gap-2 text-ink-deep font-serif">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">star</span> Total Repositories Starred
+                      </span>
+<span class="font-headline-md text-headline-md text-copper-dark font-bold">142</span>
+</div>
+<div class="flex items-center justify-between p-2 bg-[#f4eee1] border border-stone-line">
+<span class="flex items-center gap-2 text-ink-deep font-serif">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">commit</span> Recorded Commits (Annual)
+                      </span>
+<span class="font-headline-md text-headline-md text-copper-dark font-bold">1,840+</span>
+</div>
+<div class="flex items-center justify-between p-2 bg-[#f4eee1] border border-stone-line">
+<span class="flex items-center gap-2 text-ink-deep font-serif">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">merge</span> Merged Pull Requests
+                      </span>
+<span class="font-headline-md text-headline-md text-copper-dark font-bold">94</span>
+</div>
+<div class="flex items-center justify-between p-2 bg-[#f4eee1] border border-stone-line">
+<span class="flex items-center gap-2 text-ink-deep font-serif">
+<span class="material-symbols-outlined text-[16px] text-copper-dark">hub</span> Open Source Contributions
+                      </span>
+<span class="font-headline-md text-headline-md text-copper-dark font-bold">38 repos</span>
+</div>
+</div>
+<!-- Trophy Badges -->
+<div class="mt-space-md pt-space-sm flex items-center justify-around bg-[#efe8d8] border border-stone-line p-2">
+<div class="text-center">
+<span class="text-copper-dark font-bold font-label-md text-label-md block">👑 MASTER SCHOLAR</span>
+<span class="text-ink-muted font-label-sm text-label-sm">Top 2% Activity</span>
+</div>
+<div class="text-center">
+<span class="text-copper-dark font-bold font-label-md text-label-md block">⚡ CIRCUIT KNIGHT</span>
+<span class="text-ink-muted font-label-sm text-label-sm">IoT Telemetry Pioneer</span>
+</div>
+<div class="text-center">
+<span class="text-copper-dark font-bold font-label-md text-label-md block">🏛️ ARCHITECTURAL SEAL</span>
+<span class="text-ink-muted font-label-sm text-label-sm">Clean Architecture</span>
+</div>
+</div>
+</div>
+<!-- Right Plate: Language Breakdown -->
+<div class="md:col-span-5 copper-card p-space-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-sm border-b border-stone-line">
+<span class="font-title-md text-title-md text-ink-deep font-bold font-serif">Linguistic Distribution</span>
+<span class="font-label-sm text-label-sm text-copper-dark font-bold uppercase">Code Volume</span>
+</div>
+<!-- Meter Bar in Regency Daylight Palette -->
+<div class="w-full h-4 bg-[#ede4d4] flex mb-space-md border border-stone-line">
+<div class="bg-[#8c6832] h-full" style="width: 38%;" title="Python 38%"></div>
+<div class="bg-[#b88b4a] h-full" style="width: 28%;" title="TypeScript 28%"></div>
+<div class="bg-[#4a5a40] h-full" style="width: 18%;" title="JavaScript 18%"></div>
+<div class="bg-[#7a6752] h-full" style="width: 10%;" title="C++ 10%"></div>
+<div class="bg-[#cfc2ab] h-full" style="width: 6%;" title="Other 6%"></div>
+</div>
+<div class="space-y-2 font-label-md text-label-md">
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-[#8c6832] inline-block"></span> Python</span>
+<span class="font-bold text-ink-deep">38.0%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-[#b88b4a] inline-block"></span> TypeScript</span>
+<span class="font-bold text-ink-deep">28.0%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-[#4a5a40] inline-block"></span> JavaScript</span>
+<span class="font-bold text-ink-deep">18.0%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-[#7a6752] inline-block"></span> C++ / Embedded</span>
+<span class="font-bold text-ink-deep">10.0%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="w-2.5 h-2.5 bg-[#cfc2ab] inline-block"></span> Dart, SQL &amp; Shell</span>
+<span class="font-bold text-ink-deep">6.0%</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-stone-line text-ink-muted font-label-sm text-label-sm text-center">
+<span>Aggregated across 42 active engineering repositories</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stepped Fretwork Divider -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-1">
+<svg class="w-full h-3" style="shape-rendering: crispEdges;" viewbox="0 0 800 12">
+<line stroke="#c8bead" stroke-width="1.5" x1="0" x2="380" y1="6" y2="6"></line>
+<line stroke="#c8bead" stroke-width="1.5" x1="420" x2="800" y1="6" y2="6"></line>
+<rect fill="#8c6832" height="6" width="6" x="390" y="3"></rect>
+<rect fill="#b88b4a" height="4" width="4" x="402" y="4"></rect>
+</svg>
+</div>
+<!-- ==========================================
+                 SECTION 6: THE GARDEN / CONTRIBUTION ACTIVITY
+                 ========================================== -->
+<section class="w-full flex flex-col space-y-space-md" id="section-garden">
+<div class="w-full bg-[#f4ece0] border-t-2 border-b-2 border-stone-line px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[20px]">park</span>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">
+                    V. THE ESTATE GARDEN — YEAR-ROUND COMMIT ACTIVITY
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm text-ink-muted uppercase tracking-widest hidden sm:inline">Formal Parterre Mosaic</span>
+</div>
+<div class="copper-card p-space-md flex flex-col items-center">
+<div class="w-full flex items-center justify-between mb-space-sm font-label-md text-label-md text-ink-sepia">
+<span class="font-serif">Continuous Discipline across 52 Calendar Epics</span>
+<span class="flex items-center gap-1.5 font-label-sm text-label-sm text-ink-muted">
+<span>Less</span>
+<span class="w-2.5 h-2.5 bg-[#ede4d4] border border-stone-line inline-block"></span>
+<span class="w-2.5 h-2.5 bg-[#b8c5b0] inline-block"></span>
+<span class="w-2.5 h-2.5 bg-[#708064] inline-block"></span>
+<span class="w-2.5 h-2.5 bg-[#b88b4a] inline-block"></span>
+<span class="w-2.5 h-2.5 bg-[#8c6832] inline-block"></span>
+<span>More</span>
+</span>
+</div>
+<!-- Parterre Commit Heatmap SVG in Regency Daylight Engraving -->
+<div class="w-full overflow-x-auto border border-stone-line bg-[#fbf7ef]">
+<svg class="w-full h-auto min-w-[700px] block" style="shape-rendering: crispEdges;" viewbox="0 0 800 160" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#faf5ec" height="160" width="800"></rect>
+<!-- Garden Wall Topiary Frame -->
+<rect fill="#ede4d1" height="16" width="800" x="0" y="0"></rect>
+<line stroke="#c8bead" stroke-width="1" x1="0" x2="800" y1="16" y2="16"></line>
+<!-- Left Topiary -->
+<g transform="translate(10, 24)">
+<rect fill="#8c6832" height="14" width="30" x="0" y="80"></rect>
+<rect fill="#4a5a40" height="60" width="22" x="4" y="20"></rect>
+<rect fill="#708064" height="10" width="14" x="8" y="10"></rect>
+<rect fill="#8c6832" height="10" width="6" x="12" y="0"></rect>
+</g>
+<!-- Right Topiary -->
+<g transform="translate(760, 24)">
+<rect fill="#8c6832" height="14" width="30" x="0" y="80"></rect>
+<rect fill="#4a5a40" height="60" width="22" x="4" y="20"></rect>
+<rect fill="#708064" height="10" width="14" x="8" y="10"></rect>
+<rect fill="#8c6832" height="10" width="6" x="12" y="0"></rect>
+</g>
+<!-- Heatmap Grid -->
+<g transform="translate(56, 26)">
+<text fill="#7a6752" font-family="'Space Mono', monospace" font-size="8" x="-12" y="24">Mon</text>
+<text fill="#7a6752" font-family="'Space Mono', monospace" font-size="8" x="-12" y="56">Wed</text>
+<text fill="#7a6752" font-family="'Space Mono', monospace" font-size="8" x="-12" y="88">Fri</text>
+<!-- Base matrix background -->
+<rect fill="#f2ecde" height="104" width="680" x="0" y="0"></rect>
+<!-- Level 1 Foliage (Pale Sage) -->
+<g fill="#b8c5b0">
+<rect height="10" width="10" x="14" y="14"></rect><rect height="10" width="10" x="14" y="42"></rect><rect height="10" width="10" x="14" y="70"></rect>
+<rect height="10" width="10" x="28" y="0"></rect><rect height="10" width="10" x="28" y="28"></rect><rect height="10" width="10" x="28" y="56"></rect>
+<rect height="10" width="10" x="42" y="14"></rect><rect height="10" width="10" x="42" y="42"></rect><rect height="10" width="10" x="56" y="28"></rect>
+<rect height="10" width="10" x="70" y="0"></rect><rect height="10" width="10" x="70" y="14"></rect><rect height="10" width="10" x="70" y="56"></rect>
+<rect height="10" width="10" x="84" y="28"></rect><rect height="10" width="10" x="84" y="70"></rect><rect height="10" width="10" x="98" y="14"></rect>
+<rect height="10" width="10" x="112" y="0"></rect><rect height="10" width="10" x="112" y="42"></rect><rect height="10" width="10" x="126" y="28"></rect>
+<rect height="10" width="10" x="140" y="14"></rect><rect height="10" width="10" x="154" y="56"></rect><rect height="10" width="10" x="168" y="0"></rect>
+</g>
+<!-- Level 2 Sage Green -->
+<g fill="#708064">
+<rect height="10" width="10" x="0" y="14"></rect><rect height="10" width="10" x="14" y="28"></rect><rect height="10" width="10" x="28" y="14"></rect>
+<rect height="10" width="10" x="42" y="28"></rect><rect height="10" width="10" x="56" y="42"></rect><rect height="10" width="10" x="70" y="28"></rect>
+<rect height="10" width="10" x="84" y="42"></rect><rect height="10" width="10" x="98" y="28"></rect><rect height="10" width="10" x="98" y="56"></rect>
+<rect height="10" width="10" x="112" y="14"></rect><rect height="10" width="10" x="126" y="42"></rect><rect height="10" width="10" x="140" y="28"></rect>
+<rect height="10" width="10" x="154" y="14"></rect><rect height="10" width="10" x="168" y="28"></rect><rect height="10" width="10" x="182" y="42"></rect>
+</g>
+<!-- Level 3 Antique Copper/Gold -->
+<g fill="#b88b4a">
+<rect height="10" width="10" x="196" y="14"></rect><rect height="10" width="10" x="196" y="28"></rect><rect height="10" width="10" x="210" y="0"></rect>
+<rect height="10" width="10" x="210" y="42"></rect><rect height="10" width="10" x="224" y="28"></rect><rect height="10" width="10" x="238" y="14"></rect>
+<rect height="10" width="10" x="252" y="28"></rect><rect height="10" width="10" x="252" y="56"></rect><rect height="10" width="10" x="266" y="42"></rect>
+<rect height="10" width="10" x="280" y="14"></rect><rect height="10" width="10" x="294" y="28"></rect><rect height="10" width="10" x="308" y="42"></rect>
+<rect height="10" width="10" x="322" y="28"></rect><rect height="10" width="10" x="336" y="14"></rect><rect height="10" width="10" x="350" y="0"></rect>
+<rect height="10" width="10" x="364" y="28"></rect><rect height="10" width="10" x="378" y="42"></rect><rect height="10" width="10" x="392" y="14"></rect>
+<rect height="10" width="10" x="406" y="28"></rect><rect height="10" width="10" x="420" y="56"></rect><rect height="10" width="10" x="434" y="0"></rect>
+</g>
+<!-- Level 4 Deep Ink Bronzed Gold -->
+<g fill="#8c6832">
+<rect height="10" width="10" x="448" y="14"></rect><rect height="10" width="10" x="448" y="28"></rect><rect height="10" width="10" x="462" y="42"></rect>
+<rect height="10" width="10" x="476" y="14"></rect><rect height="10" width="10" x="490" y="28"></rect><rect height="10" width="10" x="504" y="42"></rect>
+<rect height="10" width="10" x="518" y="14"></rect><rect height="10" width="10" x="532" y="28"></rect><rect height="10" width="10" x="546" y="14"></rect>
+<rect height="10" width="10" x="560" y="42"></rect><rect height="10" width="10" x="574" y="28"></rect><rect height="10" width="10" x="588" y="14"></rect>
+<rect height="10" width="10" x="602" y="28"></rect><rect height="10" width="10" x="616" y="42"></rect><rect height="10" width="10" x="630" y="28"></rect>
+<rect height="10" width="10" x="644" y="14"></rect><rect height="10" width="10" x="658" y="28"></rect><rect height="10" width="10" x="672" y="42"></rect>
+</g>
+<!-- Snake Avatar -->
+<g transform="translate(630, 24)">
+<rect fill="#8c6832" height="6" width="6" x="18" y="2"></rect>
+<rect fill="#ffffff" height="2" width="2" x="22" y="4"></rect>
+<rect fill="#b88b4a" height="4" width="8" x="10" y="4"></rect>
+<rect fill="#708064" height="4" width="6" x="4" y="4"></rect>
+<rect fill="#4a5a40" height="4" width="4" x="0" y="6"></rect>
+</g>
+</g>
+<!-- Bottom Garden Fretwork -->
+<line stroke="#c8bead" stroke-width="1" x1="0" x2="800" y1="148" y2="148"></line>
+<text fill="#8c6832" font-family="'Space Mono', monospace" font-size="8" font-weight="700" letter-spacing="2" text-anchor="middle" x="400" y="156">★ FORMAL PARTERRE COMMIT MAZE • VERIFIED REPOSITORIES ★</text>
+</svg>
+</div>
+<p class="font-body-md text-body-md text-ink-muted text-center mt-space-sm font-serif italic">
+                  "Like the evergreen boxwoods of Pemberley, genuine software engineering thrives through daily cultivation and unyielding attentiveness."
+                </p>
+</div>
+</section>
+<!-- Stepped Fretwork Divider -->
+<div aria-hidden="true" class="w-full flex items-center justify-center py-1">
+<svg class="w-full h-3" style="shape-rendering: crispEdges;" viewbox="0 0 800 12">
+<line stroke="#c8bead" stroke-width="1.5" x1="0" x2="380" y1="6" y2="6"></line>
+<line stroke="#c8bead" stroke-width="1.5" x1="420" x2="800" y1="6" y2="6"></line>
+<rect fill="#8c6832" height="6" width="6" x="390" y="3"></rect>
+<rect fill="#b88b4a" height="4" width="4" x="402" y="4"></rect>
+</svg>
+</div>
+<!-- ==========================================
+                 SECTION 7: THE GRAND EXIT / DISPATCH & CONTACT
+                 ========================================== -->
+<section class="w-full flex flex-col space-y-space-md" id="section-contact">
+<div class="w-full bg-[#f4ece0] border-t-2 border-b-2 border-stone-line px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-copper-dark text-[20px]">door_front</span>
+<span class="font-headline-md text-headline-md text-ink-deep font-bold tracking-wide">
+                    VI. THE GRAND EXIT — AUDIENCE &amp; CORRESPONDENCE
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm text-ink-muted uppercase tracking-widest hidden sm:inline">Chancellery Portal</span>
+</div>
+<!-- Grand Twin Doors Portico SVG in Antique Daylight Parchment -->
+<div class="w-full border border-stone-line overflow-hidden bg-[#faf4e7]">
+<svg class="w-full h-auto block" style="shape-rendering: crispEdges;" viewbox="0 0 850 160" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#faf5ec" height="160" width="850"></rect>
+<rect fill="#ede4d1" height="136" width="850" x="0" y="0"></rect>
+<line stroke="#c8bead" stroke-width="2" x1="0" x2="850" y1="20" y2="20"></line>
+<line stroke="#8c6832" stroke-width="2" x1="0" x2="850" y1="136" y2="136"></line>
+<!-- Left Lantern -->
+<g transform="translate(180, 40)">
+<rect fill="#7a6752" height="6" width="8" x="6" y="0"></rect>
+<rect fill="#38291a" height="24" width="16" x="2" y="6"></rect>
+<rect fill="#f9ebcb" height="20" width="12" x="4" y="8"></rect>
+<polygon fill="#7a6752" points="10,30 2,36 18,36"></polygon>
+</g>
+<!-- Right Lantern -->
+<g transform="translate(650, 40)">
+<rect fill="#7a6752" height="6" width="8" x="6" y="0"></rect>
+<rect fill="#38291a" height="24" width="16" x="2" y="6"></rect>
+<rect fill="#f9ebcb" height="20" width="12" x="4" y="8"></rect>
+<polygon fill="#7a6752" points="10,30 2,36 18,36"></polygon>
+</g>
+<!-- Grand Twin Mahogany Doors -->
+<g transform="translate(350, 16)">
+<polygon fill="#8c6832" points="75,0 0,16 150,16"></polygon>
+<rect fill="#422f1f" height="120" width="150" x="0" y="16"></rect>
+<!-- Left Leaf Door -->
+<rect fill="#5e442d" height="114" width="66" x="6" y="22"></rect>
+<rect fill="#422f1f" height="46" width="54" x="12" y="30"></rect>
+<rect fill="#422f1f" height="46" width="54" x="12" y="84"></rect>
+<!-- Right Leaf Door -->
+<rect fill="#5e442d" height="114" width="66" x="78" y="22"></rect>
+<rect fill="#422f1f" height="46" width="54" x="84" y="30"></rect>
+<rect fill="#422f1f" height="46" width="54" x="84" y="84"></rect>
+<!-- Center seam & Brass Knockers -->
+<line stroke="#8c6832" stroke-width="2" x1="75" x2="75" y1="16" y2="136"></line>
+<circle cx="60" cy="50" fill="#b88b4a" r="5"></circle>
+<rect fill="#e8d3b0" height="6" width="4" x="58" y="55"></rect>
+<circle cx="90" cy="50" fill="#b88b4a" r="5"></circle>
+<rect fill="#e8d3b0" height="6" width="4" x="88" y="55"></rect>
+</g>
+<!-- Steps -->
+<rect fill="#dfd4c2" height="24" width="850" x="0" y="136"></rect>
+<line stroke="#c8bead" stroke-width="1" x1="0" x2="850" y1="144" y2="144"></line>
+<line stroke="#c8bead" stroke-width="1" x1="0" x2="850" y1="152" y2="152"></line>
+</svg>
+</div>
+<!-- Dispatch Panel -->
+<div class="copper-card p-space-lg flex flex-col items-center text-center">
+<h3 class="font-headline-lg text-headline-lg text-ink-deep font-bold tracking-wide">
+                  TRANSMIT DISPATCH • INITIATE AUDIENCE
+                </h3>
+<p class="font-body-lg text-body-lg text-ink-muted max-w-xl my-space-sm leading-relaxed font-serif">
+                  Whether you represent an imperial software syndicate, wish to deliberate on machine intelligence architectures, or request full-stack engineering patent, my drawing room doors are open.
+                </p>
+<!-- 4 Dispatch Matrix Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-sm w-full mt-space-md">
+<!-- Dispatch 1 -->
+<a class="bg-[#f5ece0] p-space-md border border-stone-line hover:border-copper-dark hover:bg-[#ede2ce] transition-colors flex flex-col items-center group text-center shadow-[1px_1px_0px_#c8bead]" href="https://tanmaybandagale.tech" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-copper-dark text-[28px] mb-1 group-hover:scale-110 transition-transform">language</span>
+<span class="font-headline-md text-title-md text-ink-deep font-bold font-serif">The Portfolio</span>
+<span class="font-label-sm text-label-sm text-ink-muted mt-1">tanmaybandagale.tech</span>
+</a>
+<!-- Dispatch 2 -->
+<a class="bg-[#f5ece0] p-space-md border border-stone-line hover:border-copper-dark hover:bg-[#ede2ce] transition-colors flex flex-col items-center group text-center shadow-[1px_1px_0px_#c8bead]" href="https://github.com/tanmay-006" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-copper-dark text-[28px] mb-1 group-hover:scale-110 transition-transform">terminal</span>
+<span class="font-headline-md text-title-md text-ink-deep font-bold font-serif">The Archives</span>
+<span class="font-label-sm text-label-sm text-ink-muted mt-1">github.com/tanmay-006</span>
+</a>
+<!-- Dispatch 3 -->
+<a class="bg-[#f5ece0] p-space-md border border-stone-line hover:border-copper-dark hover:bg-[#ede2ce] transition-colors flex flex-col items-center group text-center shadow-[1px_1px_0px_#c8bead]" href="https://linkedin.com/in/tanmay008" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-copper-dark text-[28px] mb-1 group-hover:scale-110 transition-transform">handshake</span>
+<span class="font-headline-md text-title-md text-ink-deep font-bold font-serif">The Salons</span>
+<span class="font-label-sm text-label-sm text-ink-muted mt-1">linkedin.com/in/tanmay008</span>
+</a>
+<!-- Dispatch 4 -->
+<a class="bg-[#f5ece0] p-space-md border border-stone-line hover:border-copper-dark hover:bg-[#ede2ce] transition-colors flex flex-col items-center group text-center shadow-[1px_1px_0px_#c8bead]" href="mailto:tanmaybandagale@gmail.com">
+<span class="material-symbols-outlined text-copper-dark text-[28px] mb-1 group-hover:scale-110 transition-transform">mail</span>
+<span class="font-headline-md text-title-md text-ink-deep font-bold font-serif">Direct Post</span>
+<span class="font-label-sm text-label-sm text-ink-muted mt-1 truncate max-w-full">tanmaybandagale@gmail.com</span>
+</a>
+</div>
+<!-- Colophon & Seal Stamp -->
+<div class="mt-space-lg pt-space-md border-t border-stone-line w-full flex flex-col items-center justify-center font-label-md text-label-md text-ink-muted">
+<div class="inline-flex items-center gap-2 px-space-md py-1 bg-[#ede4d4] border border-stone-line rounded-none text-copper-dark font-bold mb-2">
+<span class="material-symbols-outlined text-[14px]">military_tech</span>
+<span>Patent Roll Verified • ISO 8-Bit Architecture</span>
+</div>
+<p class="font-label-sm text-label-sm tracking-wider uppercase text-outline">
+                    Coded with Architectural Precision &amp; Regencycore Craftsmanship © 2025 Tanmay Bandagale
+                  </p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full bg-[#f2ebd9] py-space-lg border-t border-stone-line mt-8">
+<div class="max-w-[896px] mx-auto px-margin-desktop flex flex-col sm:flex-row items-center justify-between gap-space-md text-ink-muted font-label-sm text-label-sm">
+<span class="font-serif">© 2025 tanmay-006 • Folio of Sovereign Engineering</span>
+<div class="flex items-center gap-space-md">
+<a class="hover:text-copper-dark transition-colors" href="#">Terms</a>
+<a class="hover:text-copper-dark transition-colors" href="#">Privacy</a>
+<a class="hover:text-copper-dark transition-colors" href="#">Security</a>
+<a class="hover:text-copper-dark transition-colors" href="#">Status</a>
+<a class="hover:text-copper-dark transition-colors" href="#">Docs</a>
+</div>
+</div>
+</footer>
+</body></html>

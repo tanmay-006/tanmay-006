@@ -1,0 +1,89 @@
+<svg viewBox="0 0 850 286" width="850" height="286" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- LEFT CARD: ROOM 03 - College ERP & Scheduler -->
+  <g transform="translate(0, 0)">
+    <rect x="2" y="2" width="414" height="282" fill="#cfc4b2"/>
+    <rect x="0.5" y="0.5" width="414" height="282" fill="#fdfbf7" stroke="#dcd2c1" stroke-width="1"/>
+
+    <!-- Vignette Banner -->
+    <g transform="translate(16, 16)">
+      <rect x="0" y="0" width="382" height="92" fill="#faf5ec" stroke="#c8bead" stroke-width="1"/>
+      <rect x="38" y="22" width="306" height="69" fill="#e2d6c0"/>
+      <line x1="38" y1="22" x2="344" y2="22" stroke="#8c6832" stroke-width="2"/>
+      <g stroke="#a89a85" stroke-width="0.8">
+        <line x1="56" y1="38" x2="326" y2="38"/>
+        <line x1="56" y1="54" x2="326" y2="54"/>
+        <line x1="56" y1="70" x2="326" y2="70"/>
+        <line x1="114" y1="26" x2="114" y2="84"/>
+        <line x1="172" y1="26" x2="172" y2="84"/>
+        <line x1="230" y1="26" x2="230" y2="84"/>
+        <line x1="288" y1="26" x2="288" y2="84"/>
+      </g>
+      <rect x="124" y="42" width="38" height="8" fill="#b88b4a"/>
+      <rect x="182" y="58" width="38" height="8" fill="#4a5a40"/>
+      <rect x="240" y="42" width="38" height="8" fill="#8c6832"/>
+      <rect x="258" y="8" width="114" height="18" fill="#f4ece0" stroke="#8c6832" stroke-width="1"/>
+      <text x="315" y="20" fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 03 &#8226; COUNCIL</text>
+    </g>
+
+    <!-- Title & Icon -->
+    <text x="16" y="136" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="17" font-weight="700">College ERP &amp; Scheduler</text>
+    <rect x="380" y="123" width="14" height="13" fill="none" stroke="#8c6832" stroke-width="1.3"/>
+    <line x1="380" y1="127" x2="394" y2="127" stroke="#8c6832" stroke-width="1.2"/>
+
+    <!-- Description -->
+    <text x="16" y="162" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Algorithmic academic governance matrix. Formulates</text>
+    <text x="16" y="180" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">collision-free curricula schedules, faculty allocation</text>
+    <text x="16" y="198" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">registers, and automated attendance via graph coloring.</text>
+
+    <!-- Tags -->
+    <rect x="16" y="218" width="60" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="46" y="232" fill="#8c6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Next.js</text>
+    <rect x="82" y="218" width="48" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="106" y="232" fill="#2c221a" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Flask</text>
+    <rect x="136" y="218" width="76" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="174" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">PostgreSQL</text>
+    <rect x="218" y="218" width="88" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="262" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Genetic Algo</text>
+
+    <line x1="16" y1="262" x2="398" y2="262" stroke="#c8bead" stroke-width="1"/>
+  </g>
+
+  <!-- RIGHT CARD: ROOM 04 - Smart Health Watch -->
+  <g transform="translate(434, 0)">
+    <rect x="2" y="2" width="414" height="282" fill="#cfc4b2"/>
+    <rect x="0.5" y="0.5" width="414" height="282" fill="#fdfbf7" stroke="#dcd2c1" stroke-width="1"/>
+
+    <!-- Vignette Banner -->
+    <g transform="translate(16, 16)">
+      <rect x="0" y="0" width="382" height="92" fill="#faf5ec" stroke="#c8bead" stroke-width="1"/>
+      <rect x="28" y="28" width="326" height="63" fill="#e2d6c0"/>
+      <line x1="28" y1="28" x2="354" y2="28" stroke="#8c6832" stroke-width="2"/>
+      <polyline points="48,58 114,58 124,38 134,72 144,52 154,58 212,58 222,38 232,72 242,52 252,58 318,58" fill="none" stroke="#8c6832" stroke-width="2"/>
+      <circle cx="134" cy="72" r="3" fill="#b88b4a"/>
+      <circle cx="232" cy="72" r="3" fill="#b88b4a"/>
+      <rect x="250" y="8" width="122" height="18" fill="#f4ece0" stroke="#8c6832" stroke-width="1"/>
+      <text x="311" y="20" fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 04 &#8226; SANATORIUM</text>
+    </g>
+
+    <!-- Title & Icon -->
+    <text x="16" y="136" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="17" font-weight="700">Smart Health Watch</text>
+    <polyline points="378,130 383,130 385,124 388,136 391,128 395,130" fill="none" stroke="#8c6832" stroke-width="1.3"/>
+
+    <!-- Description -->
+    <text x="16" y="162" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Biometric telemetry wearable powered by ESP32</text>
+    <text x="16" y="180" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">microcode. Relays pulse, SpO2 levels, and emergency</text>
+    <text x="16" y="198" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">distress dispatches across encrypted Telegram Bot API.</text>
+
+    <!-- Tags -->
+    <rect x="16" y="218" width="48" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="40" y="232" fill="#8c6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">ESP32</text>
+    <rect x="70" y="218" width="102" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="121" y="232" fill="#2c221a" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">C++ / FreeRTOS</text>
+    <rect x="178" y="218" width="88" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="222" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Telegram API</text>
+    <rect x="272" y="218" width="64" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+    <text x="304" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">MAX30102</text>
+
+    <line x1="16" y1="262" x2="398" y2="262" stroke="#c8bead" stroke-width="1"/>
+  </g>
+</svg>

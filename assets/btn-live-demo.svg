@@ -1,0 +1,9 @@
+<svg viewBox="0 0 202 36" width="202" height="36" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect x="2" y="2" width="199" height="33" fill="#cfc4b2"/>
+  <rect x="0.5" y="0.5" width="199" height="33" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
+  <!-- Globe Icon -->
+  <circle cx="22" cy="17.5" r="5.5" fill="none" stroke="#8c6832" stroke-width="1.2"/>
+  <ellipse cx="22" cy="17.5" rx="2.2" ry="5.5" fill="none" stroke="#8c6832" stroke-width="1"/>
+  <line x1="16.5" y1="17.5" x2="27.5" y2="17.5" stroke="#8c6832" stroke-width="1"/>
+  <text x="112" y="21" fill="#2c221a" font-family="'Space Mono', 'Courier New', monospace" font-size="10" font-weight="600" text-anchor="middle">[Live Demonstration]</text>
+</svg>

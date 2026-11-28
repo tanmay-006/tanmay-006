@@ -1,0 +1,7 @@
+<svg viewBox="0 0 202 36" width="202" height="36" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect x="2" y="2" width="199" height="33" fill="#574838"/>
+  <rect x="0.5" y="0.5" width="199" height="33" fill="#8c6832" stroke="#8c6832" stroke-width="1"/>
+  <!-- Folder Icon -->
+  <path d="M16,12 L21,12 L23,14 L30,14 L30,23 L16,23 Z" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="112" y="21" fill="#ffffff" font-family="'Space Mono', 'Courier New', monospace" font-size="10" font-weight="700" text-anchor="middle">[View Repository]</text>
+</svg>

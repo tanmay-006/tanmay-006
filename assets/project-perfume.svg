@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Pixel-art Regency perfume salon with illuminated bottles and antique gold shelving">
-  <rect width="800" height="400" fill="#C58E91"/><rect y="310" width="800" height="90" fill="#463744"/>
-  <rect x="70" y="54" width="660" height="256" fill="#343440"/><rect x="94" y="78" width="612" height="208" fill="#A98291"/>
-  <g fill="#D6AD70"><rect x="118" y="112" width="564" height="12"/><rect x="118" y="196" width="564" height="12"/></g>
-  <g fill="#F4B66D"><rect x="150" y="124" width="36" height="72"/><rect x="210" y="124" width="36" height="72"/><rect x="270" y="124" width="36" height="72"/><rect x="330" y="124" width="36" height="72"/><rect x="390" y="124" width="36" height="72"/><rect x="450" y="124" width="36" height="72"/><rect x="510" y="124" width="36" height="72"/><rect x="570" y="124" width="36" height="72"/><animate attributeName="opacity" values=".68;1;.68" dur="4.5s" repeatCount="indefinite"/></g>
-  <rect x="200" y="208" width="400" height="78" fill="#C8B6A5"/><rect x="224" y="232" width="352" height="54" fill="#F0E6D8"/>
-  <g fill="#463744"><rect x="260" y="246" width="34" height="40"/><rect x="350" y="246" width="34" height="40"/><rect x="440" y="246" width="34" height="40"/><rect x="530" y="246" width="34" height="40"/></g>
-</svg>

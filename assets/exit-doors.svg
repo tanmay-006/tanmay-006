@@ -1,0 +1,44 @@
+<svg viewBox="0 0 850 160" width="850" height="160" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect width="850" height="160" fill="#faf5ec"/>
+  <rect x="0" y="0" width="850" height="136" fill="#ede4d1"/>
+  <line x1="0" y1="20" x2="850" y2="20" stroke="#c8bead" stroke-width="2"/>
+  <line x1="0" y1="136" x2="850" y2="136" stroke="#8c6832" stroke-width="2"/>
+
+  <!-- Left Lantern -->
+  <g transform="translate(180, 40)">
+    <rect x="6" y="0" width="8" height="6" fill="#7a6752"/>
+    <rect x="2" y="6" width="16" height="24" fill="#38291a"/>
+    <rect x="4" y="8" width="12" height="20" fill="#f9ebcb"/>
+    <polygon points="10,30 2,36 18,36" fill="#7a6752"/>
+  </g>
+  <!-- Right Lantern -->
+  <g transform="translate(650, 40)">
+    <rect x="6" y="0" width="8" height="6" fill="#7a6752"/>
+    <rect x="2" y="6" width="16" height="24" fill="#38291a"/>
+    <rect x="4" y="8" width="12" height="20" fill="#f9ebcb"/>
+    <polygon points="10,30 2,36 18,36" fill="#7a6752"/>
+  </g>
+
+  <!-- Grand Twin Mahogany Doors -->
+  <g transform="translate(350, 16)">
+    <polygon points="75,0 0,16 150,16" fill="#8c6832"/>
+    <rect x="0" y="16" width="150" height="120" fill="#422f1f"/>
+    <rect x="6" y="22" width="66" height="114" fill="#5e442d"/>
+    <rect x="12" y="30" width="54" height="46" fill="#422f1f"/>
+    <rect x="12" y="84" width="54" height="46" fill="#422f1f"/>
+    <rect x="78" y="22" width="66" height="114" fill="#5e442d"/>
+    <rect x="84" y="30" width="54" height="46" fill="#422f1f"/>
+    <rect x="84" y="84" width="54" height="46" fill="#422f1f"/>
+    <line x1="75" y1="16" x2="75" y2="136" stroke="#8c6832" stroke-width="2"/>
+    <circle cx="60" cy="50" r="5" fill="#b88b4a"/>
+    <rect x="58" y="55" width="4" height="6" fill="#e8d3b0"/>
+    <circle cx="90" cy="50" r="5" fill="#b88b4a"/>
+    <rect x="88" y="55" width="4" height="6" fill="#e8d3b0"/>
+  </g>
+
+  <!-- Steps -->
+  <rect x="0" y="136" width="850" height="24" fill="#dfd4c2"/>
+  <line x1="0" y1="144" x2="850" y2="144" stroke="#c8bead" stroke-width="1"/>
+  <line x1="0" y1="152" x2="850" y2="152" stroke="#c8bead" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="159" fill="none" stroke="#c8bead" stroke-width="1"/>
+</svg>

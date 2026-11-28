@@ -1,0 +1,36 @@
+<svg viewBox="0 0 850 120" width="850" height="120" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect width="850" height="120" fill="#faf5ec"/>
+  <!-- Checkerboard Marble Floor in Daylight Stone -->
+  <polygon points="0,90 850,90 850,120 0,120" fill="#e6dcc9"/>
+  <g fill="#cfc2ab">
+    <polygon points="40,90 80,90 120,120 60,120"/>
+    <polygon points="160,90 200,90 260,120 200,120"/>
+    <polygon points="280,90 320,90 400,120 340,120"/>
+    <polygon points="400,90 440,90 540,120 480,120"/>
+    <polygon points="520,90 560,90 680,120 620,120"/>
+    <polygon points="640,90 680,90 820,120 760,120"/>
+  </g>
+  <!-- Classical Arcade Lines -->
+  <line x1="0" y1="20" x2="850" y2="20" stroke="#8c6832" stroke-width="2"/>
+  <line x1="0" y1="28" x2="850" y2="28" stroke="#c8bead" stroke-width="1"/>
+  <!-- Pillars -->
+  <rect x="60" y="20" width="14" height="70" fill="#ede4d4" stroke="#c8bead" stroke-width="0.8"/>
+  <rect x="58" y="16" width="18" height="4" fill="#8c6832"/>
+  <rect x="200" y="20" width="14" height="70" fill="#ede4d4" stroke="#c8bead" stroke-width="0.8"/>
+  <rect x="198" y="16" width="18" height="4" fill="#8c6832"/>
+  <rect x="340" y="20" width="14" height="70" fill="#ede4d4" stroke="#c8bead" stroke-width="0.8"/>
+  <rect x="338" y="16" width="18" height="4" fill="#8c6832"/>
+  <rect x="496" y="20" width="14" height="70" fill="#ede4d4" stroke="#c8bead" stroke-width="0.8"/>
+  <rect x="494" y="16" width="18" height="4" fill="#8c6832"/>
+  <rect x="636" y="20" width="14" height="70" fill="#ede4d4" stroke="#c8bead" stroke-width="0.8"/>
+  <rect x="634" y="16" width="18" height="4" fill="#8c6832"/>
+  <rect x="776" y="20" width="14" height="70" fill="#ede4d4" stroke="#c8bead" stroke-width="0.8"/>
+  <rect x="774" y="16" width="18" height="4" fill="#8c6832"/>
+  <!-- Brass Chandelier -->
+  <line x1="425" y1="0" x2="425" y2="24" stroke="#8c6832" stroke-width="1.5"/>
+  <polygon points="410,24 440,24 430,34 420,34" fill="#8c6832"/>
+  <rect x="414" y="34" width="2" height="6" fill="#b88b4a"/>
+  <rect x="424" y="34" width="2" height="8" fill="#b88b4a"/>
+  <rect x="434" y="34" width="2" height="6" fill="#b88b4a"/>
+  <rect x="0.5" y="0.5" width="849" height="119" fill="none" stroke="#c8bead" stroke-width="1"/>
+</svg>

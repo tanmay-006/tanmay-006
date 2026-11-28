@@ -1,0 +1,18 @@
+<svg viewBox="0 0 850 138" width="850" height="138" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- Hard bottom shadow -->
+  <rect x="0" y="135" width="850" height="3" fill="#cfc4b2"/>
+  <!-- Plinth Card -->
+  <rect x="0.5" y="0.5" width="849" height="134" fill="#f8f3e7" stroke="#c8bead" stroke-width="1"/>
+
+  <!-- Top Pill Badge -->
+  <rect x="260" y="18" width="330" height="22" fill="#f0e6d2" stroke="#c8bead" stroke-width="1"/>
+  <rect x="274" y="26" width="5" height="5" fill="#8c6832"/>
+  <text x="425" y="32" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">REGENCY COMPUTING &#8226; SOVEREIGN ENGINEERING</text>
+  <rect x="571" y="26" width="5" height="5" fill="#8c6832"/>
+
+  <!-- Main Title -->
+  <text x="425" y="80" fill="#1e1710" font-family="Cinzel, Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="4" text-anchor="middle">TANMAY BANDAGALE</text>
+
+  <!-- Subtitle -->
+  <text x="425" y="110" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic" text-anchor="middle">Full-Stack Architect &#8226; AI Research Integrator &#8226; Embedded Systems Engineer</text>
+</svg>

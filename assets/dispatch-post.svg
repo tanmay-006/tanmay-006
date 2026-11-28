@@ -1,0 +1,8 @@
+<svg viewBox="0 0 202 104" width="202" height="104" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect x="2" y="2" width="199" height="101" fill="#c8bead"/>
+  <rect x="0.5" y="0.5" width="199" height="101" fill="#f5ece0" stroke="#c8bead" stroke-width="1"/>
+  <rect x="89" y="22" width="24" height="16" fill="none" stroke="#8c6832" stroke-width="1.5"/>
+  <polyline points="89,22 101,31 113,22" fill="none" stroke="#8c6832" stroke-width="1.5"/>
+  <text x="101" y="62" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700" text-anchor="middle">Direct Post</text>
+  <text x="101" y="82" fill="#574838" font-family="'Space Mono', monospace" font-size="8.5" text-anchor="middle">tanmaybandagale@gmail.com</text>
+</svg>
