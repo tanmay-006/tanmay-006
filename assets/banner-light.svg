@@ -1,82 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Light pixel-art Regency mansion estate with Tanmay Bandagale identity">
-  <rect width="1200" height="720" fill="#E8DFC9"/>
-  <rect y="520" width="1200" height="200" fill="#75816B"/>
-  <g fill="#F2EEE5" opacity=".9">
-    <rect x="0" y="80" width="16" height="16"/><rect x="16" y="64" width="16" height="16"/>
-    <rect x="1040" y="60" width="16" height="16"/><rect x="1056" y="44" width="16" height="16"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Light-regency sunset pixel mansion with Tanmay Bandagale nameplate">
+  <rect width="1200" height="720" fill="#E6A18D"/>
+  <rect y="108" width="1200" height="360" fill="#C58E91"/>
+  <rect y="0" width="1200" height="108" fill="#8F789C"/>
+  <g fill="#A98291">
+    <rect x="40" y="118" width="280" height="18"/><rect x="100" y="100" width="170" height="18"/>
+    <rect x="860" y="86" width="280" height="18"/><rect x="920" y="68" width="170" height="18"/>
+  </g>
+  <g fill="#343440">
+    <rect x="0" y="430" width="120" height="290"/><rect x="1080" y="420" width="120" height="300"/>
+  </g>
+  <g fill="#485D4C">
+    <rect x="44" y="390" width="170" height="330"/><rect x="986" y="382" width="170" height="338"/>
+  </g>
+  <rect y="588" width="1200" height="132" fill="#78836D"/>
+  <rect x="160" y="470" width="880" height="118" fill="#463744"/>
+  <rect x="210" y="422" width="780" height="166" fill="#C8B6A5"/>
+  <rect x="260" y="366" width="680" height="222" fill="#C8B6A5"/>
+  <rect x="382" y="286" width="436" height="302" fill="#C8B6A5"/>
+  <rect x="420" y="238" width="360" height="350" fill="#C8B6A5"/>
+  <polygon points="420,238 600,132 780,238" fill="#343440"/>
+  <polygon points="458,238 600,158 742,238" fill="#A98291"/>
+  <rect x="488" y="238" width="224" height="16" fill="#D6AD70"/>
+  <rect x="520" y="194" width="160" height="44" fill="#463744"/>
+  <g fill="#343440">
+    <rect x="232" y="418" width="736" height="18"/><rect x="286" y="362" width="628" height="18"/>
+    <rect x="406" y="282" width="388" height="18"/><rect x="444" y="234" width="312" height="12"/>
+  </g>
+  <g fill="#343440">
+    <rect x="286" y="440" width="92" height="148"/><rect x="822" y="440" width="92" height="148"/>
+  </g>
+  <g fill="#F4B66D">
+    <rect x="298" y="452" width="68" height="136"><animate attributeName="opacity" values=".58;1;.58" dur="5.5s" repeatCount="indefinite"/></rect>
+    <rect x="834" y="452" width="68" height="136"><animate attributeName="opacity" values=".58;1;.58" dur="5.5s" begin=".8s" repeatCount="indefinite"/></rect>
+  </g>
+  <g fill="#F4B66D" stroke="#343440" stroke-width="8">
+    <rect x="470" y="296" width="64" height="88"/><rect x="666" y="296" width="64" height="88"/>
+  </g>
+  <rect x="534" y="296" width="132" height="292" fill="#463744"/>
+  <g fill="#C6A66B" stroke="#343440" stroke-width="6">
+    <rect x="402" y="318" width="28" height="270"/><rect x="770" y="318" width="28" height="270"/>
+  </g>
+  <rect x="486" y="588" width="228" height="24" fill="#C8B6A5"/>
+  <rect x="458" y="612" width="284" height="18" fill="#A98291"/>
+  <rect x="430" y="630" width="340" height="18" fill="#C8B6A5"/>
+  <g fill="#485D4C">
+    <rect x="142" y="548" width="112" height="40"/><rect x="946" y="548" width="112" height="40"/>
   </g>
   <g>
-    <rect x="120" y="454" width="960" height="108" fill="#F2EEE5"/>
-    <rect x="168" y="382" width="864" height="180" fill="#101827"/>
-    <rect x="224" y="350" width="752" height="212" fill="#F2EEE5"/>
-    <rect x="320" y="268" width="560" height="294" fill="#E8DFC9"/>
-    <rect x="390" y="218" width="420" height="344" fill="#F2EEE5"/>
-    <polygon points="390,218 600,108 810,218" fill="#493323"/>
-    <polygon points="430,218 600,128 770,218" fill="#C6A66B"/>
-    <rect x="466" y="218" width="268" height="18" fill="#101827"/>
+    <rect x="360" y="648" width="480" height="58" fill="#463744" stroke="#D6AD70" stroke-width="4"/>
+    <text x="600" y="674" text-anchor="middle" fill="#F0E6D8" font-family="Georgia,serif" font-size="22" letter-spacing="5">TANMAY BANDAGALE</text>
+    <text x="600" y="694" text-anchor="middle" fill="#D6AD70" font-family="monospace" font-size="13" letter-spacing="2">FULL-STACK DEVELOPER | IOT &amp; AI BUILDER</text>
   </g>
-  <g fill="#C6A66B">
-    <rect x="286" y="346" width="628" height="14"/><rect x="246" y="532" width="708" height="16"/>
-    <rect x="370" y="264" width="460" height="12"/><rect x="390" y="214" width="420" height="10"/>
-  </g>
-  <g fill="#101827">
-    <rect x="260" y="390" width="92" height="126"/><rect x="848" y="390" width="92" height="126"/>
-    <rect x="435" y="348" width="330" height="18"/>
-  </g>
-  <g fill="#75816B">
-    <rect x="278" y="408" width="56" height="76">
-      <animate attributeName="opacity" values=".55;.95;.55" dur="5s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="866" y="408" width="56" height="76">
-      <animate attributeName="opacity" values=".55;.95;.55" dur="5s" begin="1s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-  <g fill="#E8DFC9" stroke="#493323" stroke-width="8">
-    <rect x="342" y="290" width="44" height="62"/><rect x="814" y="290" width="44" height="62"/>
-    <rect x="258" y="286" width="44" height="62"/><rect x="898" y="286" width="44" height="62"/>
-  </g>
-  <g fill="#493323">
-    <rect x="250" y="274" width="62" height="12"/><rect x="890" y="274" width="62" height="12"/>
-  </g>
-  <g>
-    <rect x="418" y="278" width="364" height="284" fill="#E8DFC9"/>
-    <rect x="454" y="314" width="292" height="248" fill="#F2EEE5"/>
-    <rect x="504" y="360" width="192" height="202" fill="#493323"/>
-    <rect x="530" y="382" width="140" height="180" fill="#101827"/>
-    <rect x="600" y="382" width="8" height="180" fill="#C6A66B"/>
-  </g>
-  <g fill="#F2EEE5" stroke="#493323" stroke-width="10">
-    <rect x="410" y="300" width="24" height="260"/><rect x="766" y="300" width="24" height="260"/>
-  </g>
-  <g fill="#C6A66B">
-    <rect x="406" y="286" width="32" height="18"/><rect x="762" y="286" width="32" height="18"/>
-  </g>
-  <g fill="#101827">
-    <rect x="510" y="552" width="180" height="24"/><rect x="472" y="576" width="256" height="18"/>
-  </g>
-  <g fill="#F2EEE5">
-    <rect x="476" y="594" width="248" height="16"/><rect x="440" y="610" width="320" height="16"/>
-  </g>
-  <g fill="#493323">
-    <rect x="96" y="478" width="72" height="84"/><rect x="1032" y="478" width="72" height="84"/>
-  </g>
-  <g fill="#75816B">
-    <rect x="64" y="430" width="136" height="48"/><rect x="1000" y="430" width="136" height="48"/>
-  </g>
-  <g fill="#101827">
-    <rect x="0" y="566" width="1200" height="154"/>
-  </g>
-  <g fill="#C6A66B">
-    <rect x="90" y="588" width="1020" height="3"/>
-  </g>
-  <g>
-    <rect x="430" y="588" width="340" height="74" fill="#493323"/>
-    <rect x="442" y="600" width="316" height="50" fill="#101827"/>
-    <text x="600" y="623" text-anchor="middle" fill="#C6A66B" font-family="Georgia, serif" font-size="22" letter-spacing="5">TANMAY BANDAGALE</text>
-    <text x="600" y="646" text-anchor="middle" fill="#F2EEE5" font-family="monospace" font-size="14" letter-spacing="2">FULL-STACK DEVELOPER | IOT &amp; AI BUILDER</text>
-  </g>
-  <g fill="#C6A66B" stroke="#493323" stroke-width="4">
-    <rect x="462" y="666" width="276" height="34"/>
-  </g>
-  <text x="600" y="690" text-anchor="middle" fill="#101827" font-family="Georgia, serif" font-size="15" letter-spacing="4">THE DEVELOPER'S ESTATE</text>
 </svg>

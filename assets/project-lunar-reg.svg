@@ -1,11 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-label="Lunar Image Registration observatory with animated matching points and moon surface">
-  <rect width="600" height="240" fill="#101827"/><rect y="188" width="600" height="52" fill="#75816B"/>
-  <circle cx="300" cy="110" r="74" fill="#493323"/><circle cx="300" cy="110" r="62" fill="#E8DFC9"/>
-  <g fill="#75816B"><circle cx="278" cy="84" r="8"/><circle cx="330" cy="128" r="12"/><circle cx="300" cy="108" r="6"/></g>
-  <rect x="62" y="54" width="176" height="132" fill="#493323"/><rect x="362" y="54" width="176" height="132" fill="#493323"/>
-  <g fill="#C6A66B"><circle cx="112" cy="104" r="8"/><circle cx="488" cy="104" r="8"/></g>
-  <polyline points="112,104 300,110 488,104" fill="none" stroke="#C6A66B" stroke-width="4" stroke-dasharray="8 8">
-    <animate attributeName="stroke-dashoffset" values="0;-32" dur="2s" repeatCount="indefinite"/>
-  </polyline>
-  <text x="300" y="214" text-anchor="middle" fill="#F2EEE5" font-family="monospace" font-size="12" letter-spacing="2">CHANDRAYAAN-2 OHRC × LRO NAC</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Pixel-art lunar observatory with telescope, moon surface, and image registration points">
+  <rect width="800" height="400" fill="#463744"/><rect y="300" width="800" height="100" fill="#343440"/>
+  <g fill="#8F789C"><rect x="80" y="70" width="30" height="30"/><rect x="190" y="40" width="16" height="16"/><rect x="680" y="92" width="24" height="24"/></g>
+  <circle cx="400" cy="166" r="108" fill="#C8B6A5"/><g fill="#A98291"><rect x="346" y="122" width="44" height="32"/><rect x="426" y="186" width="58" height="34"/><rect x="328" y="214" width="30" height="24"/></g>
+  <g fill="#F4B66D"><circle cx="358" cy="138" r="8"><animate attributeName="r" values="6;11;6" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="448" cy="204" r="8"><animate attributeName="r" values="6;11;6" dur="2.8s" begin=".7s" repeatCount="indefinite"/></circle><circle cx="342" cy="226" r="8"><animate attributeName="r" values="6;11;6" dur="2.8s" begin="1.4s" repeatCount="indefinite"/></circle></g>
+  <g fill="#D6AD70"><rect x="110" y="214" width="30" height="118"/><polygon points="125,214 190,160 210,176 145,230" fill="#D6AD70"/><rect x="170" y="144" width="64" height="24"/></g>
+  <rect x="610" y="168" width="90" height="12" fill="#C58E91"/>
+  <rect x="650" y="180" width="10" height="152" fill="#C58E91"/>
 </svg>

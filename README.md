@@ -18,11 +18,19 @@ I am **TANMAY BANDAGALE**, a Computer Engineering student and freelance full-sta
 
 </div>
 
+<div align="center">
+  <img src="./assets/owners-study.svg" alt="Tanmay's pixel-art Regency owner's study" width="76%" />
+</div>
+
 ---
 
 # THE WORKSHOP
 
 *A private study for languages, platforms, data, hardware, and intelligent systems.*
+
+<div align="center">
+  <img src="./assets/private-workshop.svg" alt="Pixel-art inventor's workshop with blueprints and antique instruments" width="84%" />
+</div>
 
 | Workshop Compartment | Technologies |
 |---|---|
@@ -95,16 +103,22 @@ I am **TANMAY BANDAGALE**, a Computer Engineering student and freelance full-sta
 
 # THE GRAND LIBRARY
 
+<!-- Estate ink: #101827 remains reserved for the darkest architectural outlines. -->
+
+<div align="center">
+  <img src="./assets/grand-library.svg" alt="Warm pixel-art mansion library framing the GitHub statistics" width="82%" />
+</div>
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tanmay-006&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=101827&title_color=C6A66B&icon_color=C6A66B&text_color=F2EEE5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=tanmay-006&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=E8DFC9&title_color=493323&icon_color=75816B&text_color=101827" />
-    <img src="https://github-readme-stats.vercel.app/api?username=tanmay-006&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=101827&title_color=C6A66B&icon_color=C6A66B&text_color=F2EEE5" alt="Tanmay Bandagale's GitHub statistics" height="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tanmay-006&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=463744&title_color=D6AD70&icon_color=F4B66D&text_color=F0E6D8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=tanmay-006&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=F0E6D8&title_color=463744&icon_color=78836D&text_color=343440" />
+    <img src="https://github-readme-stats.vercel.app/api?username=tanmay-006&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=463744&title_color=D6AD70&icon_color=F4B66D&text_color=F0E6D8" alt="Tanmay Bandagale's GitHub statistics" height="168" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-006&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=101827&title_color=C6A66B&text_color=F2EEE5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-006&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=E8DFC9&title_color=493323&text_color=101827" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-006&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=101827&title_color=C6A66B&text_color=F2EEE5" alt="Tanmay Bandagale's most-used programming languages" height="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-006&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=463744&title_color=D6AD70&text_color=F0E6D8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-006&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=F0E6D8&title_color=463744&text_color=343440" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-006&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=463744&title_color=D6AD70&text_color=F0E6D8" alt="Tanmay Bandagale's most-used programming languages" height="168" />
   </picture>
 </div>
 
