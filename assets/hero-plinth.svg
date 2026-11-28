@@ -1,18 +1,18 @@
 <svg viewBox="0 0 850 138" width="850" height="138" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
   <!-- Hard bottom shadow -->
-  <rect x="0" y="135" width="850" height="3" fill="#14171c"/>
+  <rect x="0" y="135" width="850" height="3" fill="#171923"/>
   <!-- Plinth Card -->
-  <rect x="0.5" y="0.5" width="849" height="134" fill="#1c2026" stroke="#58606b" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="134" fill="#171923" stroke="#806660" stroke-width="1"/>
 
   <!-- Top Pill Badge -->
-  <rect x="260" y="18" width="330" height="22" fill="#30353d" stroke="#58606b" stroke-width="1"/>
-  <rect x="274" y="26" width="5" height="5" fill="#e0b461"/>
-  <text x="425" y="32" fill="#e0b461" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">REGENCY COMPUTING &#8226; SOVEREIGN ENGINEERING</text>
-  <rect x="571" y="26" width="5" height="5" fill="#e0b461"/>
+  <rect x="260" y="18" width="330" height="22" fill="#211F24" stroke="#806660" stroke-width="1"/>
+  <rect x="274" y="26" width="5" height="5" fill="#D1B078"/>
+  <text x="425" y="32" fill="#D1B078" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" text-anchor="middle">REGENCY COMPUTING &#8226; SOVEREIGN ENGINEERING</text>
+  <rect x="571" y="26" width="5" height="5" fill="#D1B078"/>
 
   <!-- Main Title -->
-  <text x="425" y="80" fill="#f3efe7" font-family="Cinzel, Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="4" text-anchor="middle">TANMAY BANDAGALE</text>
+  <text x="425" y="80" fill="#F0E5D2" font-family="Cinzel, Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="4" text-anchor="middle">TANMAY BANDAGALE</text>
 
   <!-- Subtitle -->
-  <text x="425" y="110" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic" text-anchor="middle">Software Engineering &#8226; AI &amp; Computer Vision &#8226; Mobile Applications</text>
+  <text x="425" y="110" fill="#C5B5A2" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic" text-anchor="middle">Software Engineering &#8226; AI &amp; Computer Vision &#8226; Mobile Applications</text>
 </svg>

@@ -1,9 +1,9 @@
 <svg viewBox="0 0 202 104" width="202" height="104" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-  <rect x="2" y="2" width="199" height="101" fill="#58606b"/>
-  <rect x="0.5" y="0.5" width="199" height="101" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
-  <rect x="90" y="21" width="22" height="18" fill="none" stroke="#e0b461" stroke-width="1.5"/>
-  <polyline points="94,27 98,30 94,33" fill="none" stroke="#e0b461" stroke-width="1.4"/>
-  <line x1="100" y1="33" x2="106" y2="33" stroke="#e0b461" stroke-width="1.4"/>
-  <text x="101" y="62" fill="#f3efe7" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700" text-anchor="middle">The Archives</text>
-  <text x="101" y="82" fill="#c4b8a7" font-family="'Space Mono', monospace" font-size="9" text-anchor="middle">github.com/tanmay-006</text>
+  <rect x="2" y="2" width="199" height="101" fill="#806660"/>
+  <rect x="0.5" y="0.5" width="199" height="101" fill="#302A2B" stroke="#806660" stroke-width="1"/>
+  <rect x="90" y="21" width="22" height="18" fill="none" stroke="#D1B078" stroke-width="1.5"/>
+  <polyline points="94,27 98,30 94,33" fill="none" stroke="#D1B078" stroke-width="1.4"/>
+  <line x1="100" y1="33" x2="106" y2="33" stroke="#D1B078" stroke-width="1.4"/>
+  <text x="101" y="62" fill="#F0E5D2" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700" text-anchor="middle">The Archives</text>
+  <text x="101" y="82" fill="#C5B5A2" font-family="'Space Mono', monospace" font-size="9" text-anchor="middle">github.com/tanmay-006</text>
 </svg>

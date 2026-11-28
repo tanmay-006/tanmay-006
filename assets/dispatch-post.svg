@@ -1,8 +1,8 @@
 <svg viewBox="0 0 202 104" width="202" height="104" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-  <rect x="2" y="2" width="199" height="101" fill="#58606b"/>
-  <rect x="0.5" y="0.5" width="199" height="101" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
-  <rect x="89" y="22" width="24" height="16" fill="none" stroke="#e0b461" stroke-width="1.5"/>
-  <polyline points="89,22 101,31 113,22" fill="none" stroke="#e0b461" stroke-width="1.5"/>
-  <text x="101" y="62" fill="#f3efe7" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700" text-anchor="middle">Direct Post</text>
-  <text x="101" y="82" fill="#c4b8a7" font-family="'Space Mono', monospace" font-size="8.5" text-anchor="middle">tanmaybandagale@gmail.com</text>
+  <rect x="2" y="2" width="199" height="101" fill="#806660"/>
+  <rect x="0.5" y="0.5" width="199" height="101" fill="#302A2B" stroke="#806660" stroke-width="1"/>
+  <rect x="89" y="22" width="24" height="16" fill="none" stroke="#D1B078" stroke-width="1.5"/>
+  <polyline points="89,22 101,31 113,22" fill="none" stroke="#D1B078" stroke-width="1.5"/>
+  <text x="101" y="62" fill="#F0E5D2" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700" text-anchor="middle">Direct Post</text>
+  <text x="101" y="82" fill="#C5B5A2" font-family="'Space Mono', monospace" font-size="8.5" text-anchor="middle">tanmaybandagale@gmail.com</text>
 </svg>

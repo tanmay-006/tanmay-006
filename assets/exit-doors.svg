@@ -1,44 +1,51 @@
 <svg viewBox="0 0 850 160" width="850" height="160" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-  <rect width="850" height="160" fill="#1a1d22"/>
-  <rect x="0" y="0" width="850" height="136" fill="#343a42"/>
-  <line x1="0" y1="20" x2="850" y2="20" stroke="#58606b" stroke-width="2"/>
-  <line x1="0" y1="136" x2="850" y2="136" stroke="#e0b461" stroke-width="2"/>
+  <rect width="850" height="160" fill="#211F24"/>
+  <rect x="0" y="0" width="850" height="136" fill="#302A2B"/>
+  <line x1="0" y1="20" x2="850" y2="20" stroke="#806660" stroke-width="2"/>
+  <line x1="0" y1="136" x2="850" y2="136" stroke="#D1B078" stroke-width="2"/>
+
+  <g id="entrance-light-pools" fill="#FFD18A" opacity="0.22">
+    <rect x="164" y="38" width="52" height="38"/>
+    <rect x="636" y="38" width="52" height="38"/>
+  </g>
 
   <!-- Left Lantern -->
   <g transform="translate(180, 40)">
-    <rect x="6" y="0" width="8" height="6" fill="#b39d7c"/>
-    <rect x="2" y="6" width="16" height="24" fill="#2b2620"/>
-    <rect x="4" y="8" width="12" height="20" fill="#56482f"/>
-    <polygon points="10,30 2,36 18,36" fill="#b39d7c"/>
+    <rect x="6" y="0" width="8" height="6" fill="#B08F7B"/>
+    <rect x="2" y="6" width="16" height="24" fill="#594746"/>
+    <rect x="4" y="8" width="12" height="20" fill="#FFB86C"/>
+    <rect x="7" y="9" width="6" height="18" fill="#FFD18A"/>
+    <polygon points="10,30 2,36 18,36" fill="#B08F7B"/>
   </g>
   <!-- Right Lantern -->
   <g transform="translate(650, 40)">
-    <rect x="6" y="0" width="8" height="6" fill="#b39d7c"/>
-    <rect x="2" y="6" width="16" height="24" fill="#2b2620"/>
-    <rect x="4" y="8" width="12" height="20" fill="#56482f"/>
-    <polygon points="10,30 2,36 18,36" fill="#b39d7c"/>
+    <rect x="6" y="0" width="8" height="6" fill="#B08F7B"/>
+    <rect x="2" y="6" width="16" height="24" fill="#594746"/>
+    <rect x="4" y="8" width="12" height="20" fill="#FFB86C"/>
+    <rect x="7" y="9" width="6" height="18" fill="#FFD18A"/>
+    <polygon points="10,30 2,36 18,36" fill="#B08F7B"/>
   </g>
 
   <!-- Grand Twin Mahogany Doors -->
   <g transform="translate(350, 16)">
-    <polygon points="75,0 0,16 150,16" fill="#e0b461"/>
-    <rect x="0" y="16" width="150" height="120" fill="#33302b"/>
-    <rect x="6" y="22" width="66" height="114" fill="#2a2520"/>
-    <rect x="12" y="30" width="54" height="46" fill="#33302b"/>
-    <rect x="12" y="84" width="54" height="46" fill="#33302b"/>
-    <rect x="78" y="22" width="66" height="114" fill="#2a2520"/>
-    <rect x="84" y="30" width="54" height="46" fill="#33302b"/>
-    <rect x="84" y="84" width="54" height="46" fill="#33302b"/>
-    <line x1="75" y1="16" x2="75" y2="136" stroke="#e0b461" stroke-width="2"/>
-    <circle cx="60" cy="50" r="5" fill="#c8944b"/>
-    <rect x="58" y="55" width="4" height="6" fill="#cba65d"/>
-    <circle cx="90" cy="50" r="5" fill="#c8944b"/>
-    <rect x="88" y="55" width="4" height="6" fill="#cba65d"/>
+    <polygon points="75,0 0,16 150,16" fill="#D1B078"/>
+    <rect x="0" y="16" width="150" height="120" fill="#594746"/>
+    <rect x="6" y="22" width="66" height="114" fill="#302A2B"/>
+    <rect x="12" y="30" width="54" height="46" fill="#594746"/>
+    <rect x="12" y="84" width="54" height="46" fill="#594746"/>
+    <rect x="78" y="22" width="66" height="114" fill="#302A2B"/>
+    <rect x="84" y="30" width="54" height="46" fill="#594746"/>
+    <rect x="84" y="84" width="54" height="46" fill="#594746"/>
+    <line x1="75" y1="16" x2="75" y2="136" stroke="#D1B078" stroke-width="2"/>
+    <circle cx="60" cy="50" r="5" fill="#B08F7B"/>
+    <rect x="58" y="55" width="4" height="6" fill="#D1B078"/>
+    <circle cx="90" cy="50" r="5" fill="#B08F7B"/>
+    <rect x="88" y="55" width="4" height="6" fill="#D1B078"/>
   </g>
 
   <!-- Steps -->
-  <rect x="0" y="136" width="850" height="24" fill="#353b43"/>
-  <line x1="0" y1="144" x2="850" y2="144" stroke="#58606b" stroke-width="1"/>
-  <line x1="0" y1="152" x2="850" y2="152" stroke="#58606b" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="849" height="159" fill="none" stroke="#58606b" stroke-width="1"/>
+  <rect x="0" y="136" width="850" height="24" fill="#302A2B"/>
+  <line x1="0" y1="144" x2="850" y2="144" stroke="#806660" stroke-width="1"/>
+  <line x1="0" y1="152" x2="850" y2="152" stroke="#806660" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="159" fill="none" stroke="#806660" stroke-width="1"/>
 </svg>

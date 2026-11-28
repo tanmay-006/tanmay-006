@@ -12,10 +12,10 @@
       }
     }
   </style>
-  <rect width="850" height="120" fill="#1a1d22"/>
-  <!-- Checkerboard Marble Floor in Daylight Stone -->
-  <polygon points="0,90 850,90 850,120 0,120" fill="#23282e"/>
-  <g fill="#333943">
+  <rect width="850" height="120" fill="#211F24"/>
+  <!-- Checkerboard Marble Floor in warm midnight stone -->
+  <polygon points="0,90 850,90 850,120 0,120" fill="#302A2B"/>
+  <g fill="#211F24">
     <polygon points="40,90 80,90 120,120 60,120"/>
     <polygon points="160,90 200,90 260,120 200,120"/>
     <polygon points="280,90 320,90 400,120 340,120"/>
@@ -23,29 +23,34 @@
     <polygon points="520,90 560,90 680,120 620,120"/>
     <polygon points="640,90 680,90 820,120 760,120"/>
   </g>
+  <g id="chandelier-light-pool" opacity="0.26">
+    <rect x="403" y="24" width="44" height="48" fill="#FFB86C"/>
+    <rect x="389" y="66" width="72" height="8" fill="#FFD18A" opacity="0.34"/>
+    <rect x="399" y="76" width="52" height="3" fill="#D1B078" opacity="0.32"/>
+  </g>
   <!-- Classical Arcade Lines -->
-  <line x1="0" y1="20" x2="850" y2="20" stroke="#e0b461" stroke-width="2"/>
-  <line x1="0" y1="28" x2="850" y2="28" stroke="#58606b" stroke-width="1"/>
+  <line x1="0" y1="20" x2="850" y2="20" stroke="#D1B078" stroke-width="2"/>
+  <line x1="0" y1="28" x2="850" y2="28" stroke="#806660" stroke-width="1"/>
   <!-- Pillars -->
-  <rect x="60" y="20" width="14" height="70" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
-  <rect x="58" y="16" width="18" height="4" fill="#e0b461"/>
-  <rect x="200" y="20" width="14" height="70" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
-  <rect x="198" y="16" width="18" height="4" fill="#e0b461"/>
-  <rect x="340" y="20" width="14" height="70" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
-  <rect x="338" y="16" width="18" height="4" fill="#e0b461"/>
-  <rect x="496" y="20" width="14" height="70" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
-  <rect x="494" y="16" width="18" height="4" fill="#e0b461"/>
-  <rect x="636" y="20" width="14" height="70" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
-  <rect x="634" y="16" width="18" height="4" fill="#e0b461"/>
-  <rect x="776" y="20" width="14" height="70" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
-  <rect x="774" y="16" width="18" height="4" fill="#e0b461"/>
+  <rect x="60" y="20" width="14" height="70" fill="#594746" stroke="#806660" stroke-width="0.8"/>
+  <rect x="58" y="16" width="18" height="4" fill="#D1B078"/>
+  <rect x="200" y="20" width="14" height="70" fill="#594746" stroke="#806660" stroke-width="0.8"/>
+  <rect x="198" y="16" width="18" height="4" fill="#D1B078"/>
+  <rect x="340" y="20" width="14" height="70" fill="#594746" stroke="#806660" stroke-width="0.8"/>
+  <rect x="338" y="16" width="18" height="4" fill="#D1B078"/>
+  <rect x="496" y="20" width="14" height="70" fill="#594746" stroke="#806660" stroke-width="0.8"/>
+  <rect x="494" y="16" width="18" height="4" fill="#D1B078"/>
+  <rect x="636" y="20" width="14" height="70" fill="#594746" stroke="#806660" stroke-width="0.8"/>
+  <rect x="634" y="16" width="18" height="4" fill="#D1B078"/>
+  <rect x="776" y="20" width="14" height="70" fill="#594746" stroke="#806660" stroke-width="0.8"/>
+  <rect x="774" y="16" width="18" height="4" fill="#D1B078"/>
   <!-- Brass Chandelier -->
   <g class="about-chandelier">
-    <line x1="425" y1="0" x2="425" y2="24" stroke="#e0b461" stroke-width="1.5"/>
-    <polygon points="410,24 440,24 430,34 420,34" fill="#e0b461"/>
-    <rect x="414" y="34" width="2" height="6" fill="#c8944b"/>
-    <rect x="424" y="34" width="2" height="8" fill="#c8944b"/>
-    <rect x="434" y="34" width="2" height="6" fill="#c8944b"/>
+    <line x1="425" y1="0" x2="425" y2="24" stroke="#D1B078" stroke-width="1.5"/>
+    <polygon points="410,24 440,24 430,34 420,34" fill="#D1B078"/>
+    <rect x="414" y="34" width="2" height="6" fill="#FFB86C"/>
+    <rect x="424" y="34" width="2" height="8" fill="#FFD18A"/>
+    <rect x="434" y="34" width="2" height="6" fill="#FFB86C"/>
   </g>
-  <rect x="0.5" y="0.5" width="849" height="119" fill="none" stroke="#58606b" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="119" fill="none" stroke="#806660" stroke-width="1"/>
 </svg>
