@@ -38,7 +38,7 @@
 
 <img src="./assets/about-arcade.svg" alt="Grand Neoclassical Arcade" width="100%" />
 
-<img src="./assets/about-patent.svg" alt="Public project record with verified repository links, project areas, and profile snapshot details" width="100%" />
+<img src="./assets/about-patent.svg" alt="First-person introduction to Tanmay's web, AI, computer vision, and mobile projects" width="100%" />
 
 <br />
 <img src="./assets/divider-fretwork.svg" alt="" width="100%" />
@@ -66,43 +66,15 @@
 
 <!-- Row 1: Room 01 & Room 02 -->
 <img src="./assets/gallery-row-1.svg" alt="Room 01: Smart Trolley Checkout System & Room 02: College Dashboard Chatbot" width="100%" />
-<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/tanmay-006/Trolly_system" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Smart Trolley Checkout System Repository" width="45%" /></a>
-      <a href="https://trolly-system.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-live-demo.svg" alt="Smart Trolley Checkout System Live Demonstration" width="45%" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/tanmay-006/AI-Chatbot-for-Cybersecurity-Awareness" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View College Dashboard Chatbot Repository" width="45%" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://github.com/tanmay-006/Trolly_system" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Smart Trolley Checkout System Repository" width="25%" /></a><a href="https://trolly-system.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-live-demo.svg" alt="Smart Trolley Checkout System Live Demonstration" width="25%" /></a><img src="./assets/gallery-spacer.svg" alt="" width="12.5%" /><a href="https://github.com/tanmay-006/AI-Chatbot-for-Cybersecurity-Awareness" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View College Dashboard Chatbot Repository" width="25%" /></a><img src="./assets/gallery-spacer.svg" alt="" width="12.5%" /></p>
 
 <!-- Row 2: Room 03 & Room 04 -->
 <img src="./assets/gallery-row-2.svg" alt="Room 03: Intelligent Border Video Analytics Platform & Room 04: Lunar Image Registration" width="100%" />
-<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/tanmay-006/IBVAP-Intelligent-Border-Video-Analytics-Platform" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Intelligent Border Video Analytics Platform Repository" width="45%" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/tanmay-006/LUNATIQ22719" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Lunar Image Registration Repository" width="45%" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://github.com/tanmay-006/IBVAP-Intelligent-Border-Video-Analytics-Platform" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Intelligent Border Video Analytics Platform Repository" width="25%" /></a><img src="./assets/gallery-spacer.svg" alt="" width="25%" /><a href="https://github.com/tanmay-006/LUNATIQ22719" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Lunar Image Registration Repository" width="25%" /></a></p>
 
 <!-- Row 3: Room 05 & Room 06 -->
 <img src="./assets/gallery-row-3.svg" alt="Room 05: Visiting Application & Room 06: SignifyMe Sign Language Interpreter" width="100%" />
-<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/tanmay-006/Pre_Visitor_Authorization" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Visiting Application Repository" width="45%" /></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/tanmay-006/Sign-Language-Interpreter" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View SignifyMe Sign Language Interpreter Repository" width="45%" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://github.com/tanmay-006/Pre_Visitor_Authorization" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Visiting Application Repository" width="25%" /></a><img src="./assets/gallery-spacer.svg" alt="" width="25%" /><a href="https://github.com/tanmay-006/Sign-Language-Interpreter" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View SignifyMe Sign Language Interpreter Repository" width="25%" /></a></p>
 
 <br />
 <img src="./assets/divider-fretwork.svg" alt="" width="100%" />

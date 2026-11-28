@@ -1,239 +1,253 @@
 <svg viewBox="0 0 850 360" width="850" height="360" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
   <defs>
+    <style>
+      @keyframes hero-sun-breathe {
+        0%, 100% { opacity: 0.14; transform: scale(1); }
+        50% { opacity: 0.34; transform: scale(1.12); }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .hero-sun-halo {
+          transform-box: fill-box;
+          transform-origin: center;
+          animation: hero-sun-breathe 8s ease-in-out infinite;
+        }
+      }
+    </style>
     <linearGradient id="daylightSky" x1="0" x2="0" y1="0" y2="1">
-      <stop offset="0%" stop-color="#ebe2ce"/>
-      <stop offset="45%" stop-color="#f4eee1"/>
-      <stop offset="85%" stop-color="#faf4e8"/>
-      <stop offset="100%" stop-color="#fffdfa"/>
+      <stop offset="0%" stop-color="#2d333b"/>
+      <stop offset="45%" stop-color="#2c3138"/>
+      <stop offset="85%" stop-color="#1c2026"/>
+      <stop offset="100%" stop-color="#1a1d22"/>
     </linearGradient>
     <pattern id="engravingHatch" width="40" height="40" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="10" x2="40" y2="10" stroke="#d5c8b5" stroke-width="0.5"/>
-      <line x1="0" y1="30" x2="40" y2="30" stroke="#d5c8b5" stroke-width="0.5"/>
-      <circle cx="20" cy="20" r="0.8" fill="#8c6832" opacity="0.4"/>
-      <circle cx="5" cy="5" r="0.8" fill="#8c6832" opacity="0.3"/>
+      <line x1="0" y1="10" x2="40" y2="10" stroke="#434951" stroke-width="0.5"/>
+      <line x1="0" y1="30" x2="40" y2="30" stroke="#434951" stroke-width="0.5"/>
+      <circle cx="20" cy="20" r="0.8" fill="#e0b461" opacity="0.4"/>
+      <circle cx="5" cy="5" r="0.8" fill="#e0b461" opacity="0.3"/>
     </pattern>
     <pattern id="limestoneAshlar" width="8" height="4" patternUnits="userSpaceOnUse">
-      <rect width="8" height="4" fill="#f7f2e5"/>
-      <line x1="0" y1="0" x2="8" y2="0" stroke="#d8ccb8" stroke-width="0.8"/>
-      <line x1="0" y1="0" x2="0" y2="4" stroke="#d8ccb8" stroke-width="0.8"/>
-      <line x1="4" y1="2" x2="4" y2="4" stroke="#d8ccb8" stroke-width="0.8"/>
+      <rect width="8" height="4" fill="#2e333a"/>
+      <line x1="0" y1="0" x2="8" y2="0" stroke="#474d56" stroke-width="0.8"/>
+      <line x1="0" y1="0" x2="0" y2="4" stroke="#474d56" stroke-width="0.8"/>
+      <line x1="4" y1="2" x2="4" y2="4" stroke="#474d56" stroke-width="0.8"/>
     </pattern>
   </defs>
 
   <!-- Outer Frame -->
-  <rect x="0" y="0" width="850" height="360" fill="#faf4e7"/>
+  <rect x="0" y="0" width="850" height="360" fill="#1c2026"/>
 
   <!-- Sky & Architectural Engraved Sky Lines -->
   <rect width="850" height="290" fill="url(#daylightSky)"/>
   <rect width="850" height="200" fill="url(#engravingHatch)"/>
 
   <!-- Distant Copperplate Etched Horizon / Arboreal Ridge -->
-  <path d="M0,230 L30,225 L60,230 L90,223 L130,230 L180,224 L220,230 L270,226 L320,230 L370,224 L425,230 L480,224 L530,230 L580,226 L630,230 L680,224 L720,230 L770,225 L810,230 L850,226 L850,290 L0,290 Z" fill="#cfc2ab"/>
-  <path d="M0,234 L30,229 L60,234 L90,227 L130,234 L180,228 L220,234 L270,230 L320,234 L370,228 L425,234 L480,228 L530,234 L580,230 L630,234 L680,228 L720,234 L770,229 L810,234 L850,230 L850,290 L0,290 Z" fill="#b8a88f" opacity="0.6"/>
+  <path d="M0,230 L30,225 L60,230 L90,223 L130,230 L180,224 L220,230 L270,226 L320,230 L370,224 L425,230 L480,224 L530,230 L580,226 L630,230 L680,224 L720,230 L770,225 L810,230 L850,226 L850,290 L0,290 Z" fill="#333943"/>
+  <path d="M0,234 L30,229 L60,234 L90,227 L130,234 L180,228 L220,234 L270,230 L320,234 L370,228 L425,234 L480,228 L530,234 L580,230 L630,234 L680,228 L720,234 L770,229 L810,234 L850,230 L850,290 L0,290 Z" fill="#454c56" opacity="0.6"/>
 
   <!-- Daylight Regency Sun / Astrological Medallion -->
   <g transform="translate(730, 36)">
-    <circle cx="12" cy="12" r="14" fill="#f4ebd6" stroke="#b88b4a" stroke-width="1.5"/>
-    <circle cx="12" cy="12" r="10" fill="none" stroke="#8c6832" stroke-width="0.8" stroke-dasharray="2 2"/>
-    <rect x="11" y="-4" width="2" height="4" fill="#8c6832"/>
-    <rect x="11" y="24" width="2" height="4" fill="#8c6832"/>
-    <rect x="-4" y="11" width="4" height="2" fill="#8c6832"/>
-    <rect x="24" y="11" width="4" height="2" fill="#8c6832"/>
+    <circle class="hero-sun-halo" cx="12" cy="12" r="20" fill="#c8944b" opacity="0.14"/>
+    <circle cx="12" cy="12" r="14" fill="#463921" stroke="#c8944b" stroke-width="1.5"/>
+    <circle cx="12" cy="12" r="10" fill="none" stroke="#e0b461" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <rect x="11" y="-4" width="2" height="4" fill="#e0b461"/>
+    <rect x="11" y="24" width="2" height="4" fill="#e0b461"/>
+    <rect x="-4" y="11" width="4" height="2" fill="#e0b461"/>
+    <rect x="24" y="11" width="4" height="2" fill="#e0b461"/>
   </g>
 
   <!-- Left Wing Base -->
-  <rect x="110" y="140" width="200" height="96" fill="#ede4d1"/>
+  <rect x="110" y="140" width="200" height="96" fill="#343a42"/>
   <rect x="110" y="140" width="200" height="96" fill="url(#limestoneAshlar)" opacity="0.85"/>
-  <rect x="106" y="132" width="208" height="8" fill="#cfc1a9"/>
-  <line x1="106" y1="131" x2="314" y2="131" stroke="#8c6832" stroke-width="1.5"/>
+  <rect x="106" y="132" width="208" height="8" fill="#3d424b"/>
+  <line x1="106" y1="131" x2="314" y2="131" stroke="#e0b461" stroke-width="1.5"/>
 
   <!-- Left Wing Windows -->
   <g>
-    <rect x="130" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="132" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="140" y1="154" x2="140" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="132" y1="167" x2="148" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="130" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="132" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="140" y1="154" x2="140" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="132" y1="167" x2="148" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="175" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="177" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="185" y1="154" x2="185" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="177" y1="167" x2="193" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="175" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="177" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="185" y1="154" x2="185" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="177" y1="167" x2="193" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="220" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="222" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="230" y1="154" x2="230" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="222" y1="167" x2="238" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="220" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="222" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="230" y1="154" x2="230" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="222" y1="167" x2="238" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="265" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="267" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="275" y1="154" x2="275" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="267" y1="167" x2="283" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="265" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="267" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="275" y1="154" x2="275" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="267" y1="167" x2="283" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="130" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="132" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="140" y1="198" x2="140" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="132" y1="211" x2="148" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="130" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="132" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="140" y1="198" x2="140" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="132" y1="211" x2="148" y2="211" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="175" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="177" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="185" y1="198" x2="185" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="177" y1="211" x2="193" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="175" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="177" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="185" y1="198" x2="185" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="177" y1="211" x2="193" y2="211" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="220" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="222" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="230" y1="198" x2="230" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="222" y1="211" x2="238" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="220" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="222" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="230" y1="198" x2="230" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="222" y1="211" x2="238" y2="211" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="265" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="267" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="275" y1="198" x2="275" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="267" y1="211" x2="283" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="265" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="267" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="275" y1="198" x2="275" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="267" y1="211" x2="283" y2="211" stroke="#c4b8a7" stroke-width="1"/>
   </g>
 
   <!-- Right Wing Base -->
-  <rect x="540" y="140" width="200" height="96" fill="#ede4d1"/>
+  <rect x="540" y="140" width="200" height="96" fill="#343a42"/>
   <rect x="540" y="140" width="200" height="96" fill="url(#limestoneAshlar)" opacity="0.85"/>
-  <rect x="536" y="132" width="208" height="8" fill="#cfc1a9"/>
-  <line x1="536" y1="131" x2="744" y2="131" stroke="#8c6832" stroke-width="1.5"/>
+  <rect x="536" y="132" width="208" height="8" fill="#3d424b"/>
+  <line x1="536" y1="131" x2="744" y2="131" stroke="#e0b461" stroke-width="1.5"/>
 
   <!-- Right Wing Windows -->
   <g>
-    <rect x="565" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="567" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="575" y1="154" x2="575" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="567" y1="167" x2="583" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="565" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="567" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="575" y1="154" x2="575" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="567" y1="167" x2="583" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="610" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="612" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="620" y1="154" x2="620" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="612" y1="167" x2="628" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="610" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="612" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="620" y1="154" x2="620" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="612" y1="167" x2="628" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="655" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="657" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="665" y1="154" x2="665" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="657" y1="167" x2="673" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="655" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="657" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="665" y1="154" x2="665" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="657" y1="167" x2="673" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="700" y="152" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="702" y="154" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="710" y1="154" x2="710" y2="180" stroke="#574838" stroke-width="1"/>
-    <line x1="702" y1="167" x2="718" y2="167" stroke="#574838" stroke-width="1"/>
+    <rect x="700" y="152" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="702" y="154" width="16" height="26" fill="#393f47"/>
+    <line x1="710" y1="154" x2="710" y2="180" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="702" y1="167" x2="718" y2="167" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="565" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="567" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="575" y1="198" x2="575" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="567" y1="211" x2="583" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="565" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="567" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="575" y1="198" x2="575" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="567" y1="211" x2="583" y2="211" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="610" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="612" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="620" y1="198" x2="620" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="612" y1="211" x2="628" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="610" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="612" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="620" y1="198" x2="620" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="612" y1="211" x2="628" y2="211" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="655" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="657" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="665" y1="198" x2="665" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="657" y1="211" x2="673" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="655" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="657" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="665" y1="198" x2="665" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="657" y1="211" x2="673" y2="211" stroke="#c4b8a7" stroke-width="1"/>
 
-    <rect x="700" y="196" width="20" height="30" fill="#f5ede0" stroke="#8c6832" stroke-width="1"/>
-    <rect x="702" y="198" width="16" height="26" fill="#dfd1ba"/>
-    <line x1="710" y1="198" x2="710" y2="224" stroke="#574838" stroke-width="1"/>
-    <line x1="702" y1="211" x2="718" y2="211" stroke="#574838" stroke-width="1"/>
+    <rect x="700" y="196" width="20" height="30" fill="#31363e" stroke="#e0b461" stroke-width="1"/>
+    <rect x="702" y="198" width="16" height="26" fill="#393f47"/>
+    <line x1="710" y1="198" x2="710" y2="224" stroke="#c4b8a7" stroke-width="1"/>
+    <line x1="702" y1="211" x2="718" y2="211" stroke="#c4b8a7" stroke-width="1"/>
   </g>
 
   <!-- Central Classical Portico Pavilion -->
-  <rect x="300" y="112" width="250" height="128" fill="#f2ebd9"/>
-  <polygon points="425,58 290,112 560,112" fill="#dfd2bd"/>
-  <polygon points="425,62 300,110 550,110" fill="#ede4d1"/>
-  <circle cx="425" cy="90" r="7" fill="#b88b4a"/>
-  <circle cx="425" cy="90" r="4" fill="#faf4e8"/>
+  <rect x="300" y="112" width="250" height="128" fill="#2a3037"/>
+  <polygon points="425,58 290,112 560,112" fill="#3b4149"/>
+  <polygon points="425,62 300,110 550,110" fill="#343a42"/>
+  <circle cx="425" cy="90" r="7" fill="#c8944b"/>
+  <circle cx="425" cy="90" r="4" fill="#1c2026"/>
 
   <!-- Architrave & Frieze -->
-  <rect x="294" y="112" width="262" height="6" fill="#8c6832"/>
-  <rect x="296" y="118" width="258" height="6" fill="#dfd2bd"/>
+  <rect x="294" y="112" width="262" height="6" fill="#e0b461"/>
+  <rect x="296" y="118" width="258" height="6" fill="#3b4149"/>
 
   <!-- 6 Corinthian Pillars -->
-  <rect x="316" y="126" width="12" height="110" fill="#faf6ed" stroke="#c8bead" stroke-width="0.8"/>
-  <rect x="314" y="124" width="16" height="4" fill="#8c6832"/>
-  <rect x="314" y="234" width="16" height="4" fill="#8c6832"/>
+  <rect x="316" y="126" width="12" height="110" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
+  <rect x="314" y="124" width="16" height="4" fill="#e0b461"/>
+  <rect x="314" y="234" width="16" height="4" fill="#e0b461"/>
 
-  <rect x="356" y="126" width="12" height="110" fill="#faf6ed" stroke="#c8bead" stroke-width="0.8"/>
-  <rect x="354" y="124" width="16" height="4" fill="#8c6832"/>
-  <rect x="354" y="234" width="16" height="4" fill="#8c6832"/>
+  <rect x="356" y="126" width="12" height="110" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
+  <rect x="354" y="124" width="16" height="4" fill="#e0b461"/>
+  <rect x="354" y="234" width="16" height="4" fill="#e0b461"/>
 
-  <rect x="396" y="126" width="12" height="110" fill="#faf6ed" stroke="#c8bead" stroke-width="0.8"/>
-  <rect x="394" y="124" width="16" height="4" fill="#8c6832"/>
-  <rect x="394" y="234" width="16" height="4" fill="#8c6832"/>
+  <rect x="396" y="126" width="12" height="110" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
+  <rect x="394" y="124" width="16" height="4" fill="#e0b461"/>
+  <rect x="394" y="234" width="16" height="4" fill="#e0b461"/>
 
-  <rect x="442" y="126" width="12" height="110" fill="#faf6ed" stroke="#c8bead" stroke-width="0.8"/>
-  <rect x="440" y="124" width="16" height="4" fill="#8c6832"/>
-  <rect x="440" y="234" width="16" height="4" fill="#8c6832"/>
+  <rect x="442" y="126" width="12" height="110" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
+  <rect x="440" y="124" width="16" height="4" fill="#e0b461"/>
+  <rect x="440" y="234" width="16" height="4" fill="#e0b461"/>
 
-  <rect x="482" y="126" width="12" height="110" fill="#faf6ed" stroke="#c8bead" stroke-width="0.8"/>
-  <rect x="480" y="124" width="16" height="4" fill="#8c6832"/>
-  <rect x="480" y="234" width="16" height="4" fill="#8c6832"/>
+  <rect x="482" y="126" width="12" height="110" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
+  <rect x="480" y="124" width="16" height="4" fill="#e0b461"/>
+  <rect x="480" y="234" width="16" height="4" fill="#e0b461"/>
 
-  <rect x="522" y="126" width="12" height="110" fill="#faf6ed" stroke="#c8bead" stroke-width="0.8"/>
-  <rect x="520" y="124" width="16" height="4" fill="#8c6832"/>
-  <rect x="520" y="234" width="16" height="4" fill="#8c6832"/>
+  <rect x="522" y="126" width="12" height="110" fill="#2c3138" stroke="#58606b" stroke-width="0.8"/>
+  <rect x="520" y="124" width="16" height="4" fill="#e0b461"/>
+  <rect x="520" y="234" width="16" height="4" fill="#e0b461"/>
 
   <!-- Central Grand Portal Archway -->
-  <rect x="410" y="174" width="30" height="62" fill="#38291a"/>
-  <rect x="412" y="176" width="26" height="60" fill="#523d29"/>
-  <rect x="416" y="180" width="18" height="18" fill="#f6e8cc"/>
-  <line x1="425" y1="180" x2="425" y2="198" stroke="#8c6832" stroke-width="1"/>
-  <rect x="413" y="198" width="12" height="38" fill="#2e1f14"/>
-  <rect x="426" y="198" width="12" height="38" fill="#2e1f14"/>
-  <rect x="423" y="214" width="2" height="4" fill="#b88b4a"/>
-  <rect x="426" y="214" width="2" height="4" fill="#b88b4a"/>
+  <rect x="410" y="174" width="30" height="62" fill="#2b2620"/>
+  <rect x="412" y="176" width="26" height="60" fill="#3b342a"/>
+  <rect x="416" y="180" width="18" height="18" fill="#d6bb84"/>
+  <line x1="425" y1="180" x2="425" y2="198" stroke="#e0b461" stroke-width="1"/>
+  <rect x="413" y="198" width="12" height="38" fill="#1a1d22"/>
+  <rect x="426" y="198" width="12" height="38" fill="#1a1d22"/>
+  <rect x="423" y="214" width="2" height="4" fill="#c8944b"/>
+  <rect x="426" y="214" width="2" height="4" fill="#c8944b"/>
 
   <!-- Stepped Limestone Portico Steps -->
-  <polygon points="380,238 470,238 490,266 360,266" fill="#d8cdba"/>
-  <line x1="375" y1="244" x2="475" y2="244" stroke="#b88b4a" stroke-width="1.2"/>
-  <line x1="370" y1="250" x2="480" y2="250" stroke="#b88b4a" stroke-width="1.2"/>
-  <line x1="365" y1="256" x2="485" y2="256" stroke="#b88b4a" stroke-width="1.2"/>
-  <line x1="360" y1="262" x2="490" y2="262" stroke="#b88b4a" stroke-width="1.2"/>
+  <polygon points="380,238 470,238 490,266 360,266" fill="#3b4149"/>
+  <line x1="375" y1="244" x2="475" y2="244" stroke="#c8944b" stroke-width="1.2"/>
+  <line x1="370" y1="250" x2="480" y2="250" stroke="#c8944b" stroke-width="1.2"/>
+  <line x1="365" y1="256" x2="485" y2="256" stroke="#c8944b" stroke-width="1.2"/>
+  <line x1="360" y1="262" x2="490" y2="262" stroke="#c8944b" stroke-width="1.2"/>
 
   <!-- Ground Parterre & Gravel Terrace -->
-  <rect x="0" y="266" width="850" height="94" fill="#e8decb"/>
-  <line x1="0" y1="266" x2="850" y2="266" stroke="#8c6832" stroke-width="2"/>
+  <rect x="0" y="266" width="850" height="94" fill="#252a31"/>
+  <line x1="0" y1="266" x2="850" y2="266" stroke="#e0b461" stroke-width="2"/>
 
   <!-- Regency Boxwood Hedges -->
-  <rect x="40" y="248" width="50" height="24" fill="#4a5a40"/>
-  <rect x="44" y="244" width="42" height="6" fill="#708064"/>
-  <rect x="60" y="234" width="12" height="12" fill="#708064"/>
-  <rect x="180" y="254" width="40" height="18" fill="#4a5a40"/>
-  <rect x="184" y="250" width="32" height="6" fill="#708064"/>
-  <rect x="630" y="254" width="40" height="18" fill="#4a5a40"/>
-  <rect x="634" y="250" width="32" height="6" fill="#708064"/>
-  <rect x="760" y="248" width="50" height="24" fill="#4a5a40"/>
-  <rect x="764" y="244" width="42" height="6" fill="#708064"/>
-  <rect x="780" y="234" width="12" height="12" fill="#708064"/>
+  <rect x="40" y="248" width="50" height="24" fill="#617653"/>
+  <rect x="44" y="244" width="42" height="6" fill="#879b72"/>
+  <rect x="60" y="234" width="12" height="12" fill="#879b72"/>
+  <rect x="180" y="254" width="40" height="18" fill="#617653"/>
+  <rect x="184" y="250" width="32" height="6" fill="#879b72"/>
+  <rect x="630" y="254" width="40" height="18" fill="#617653"/>
+  <rect x="634" y="250" width="32" height="6" fill="#879b72"/>
+  <rect x="760" y="248" width="50" height="24" fill="#617653"/>
+  <rect x="764" y="244" width="42" height="6" fill="#879b72"/>
+  <rect x="780" y="234" width="12" height="12" fill="#879b72"/>
 
   <!-- Twin Marble Basin Fountains -->
   <g transform="translate(130, 272)">
-    <ellipse cx="25" cy="20" rx="25" ry="8" fill="#cfc2ab"/>
-    <ellipse cx="25" cy="19" rx="22" ry="6" fill="#dfd4c2"/>
-    <rect x="23" y="6" width="4" height="14" fill="#8c6832"/>
-    <rect x="24" y="0" width="2" height="6" fill="#698595"/>
-    <rect x="21" y="2" width="2" height="3" fill="#698595" opacity="0.8"/>
-    <rect x="27" y="2" width="2" height="3" fill="#698595" opacity="0.8"/>
+    <ellipse cx="25" cy="20" rx="25" ry="8" fill="#333943"/>
+    <ellipse cx="25" cy="19" rx="22" ry="6" fill="#353b43"/>
+    <rect x="23" y="6" width="4" height="14" fill="#e0b461"/>
+    <rect x="24" y="0" width="2" height="6" fill="#8caec2"/>
+    <rect x="21" y="2" width="2" height="3" fill="#8caec2" opacity="0.8"/>
+    <rect x="27" y="2" width="2" height="3" fill="#8caec2" opacity="0.8"/>
   </g>
   <g transform="translate(670, 272)">
-    <ellipse cx="25" cy="20" rx="25" ry="8" fill="#cfc2ab"/>
-    <ellipse cx="25" cy="19" rx="22" ry="6" fill="#dfd4c2"/>
-    <rect x="23" y="6" width="4" height="14" fill="#8c6832"/>
-    <rect x="24" y="0" width="2" height="6" fill="#698595"/>
-    <rect x="21" y="2" width="2" height="3" fill="#698595" opacity="0.8"/>
-    <rect x="27" y="2" width="2" height="3" fill="#698595" opacity="0.8"/>
+    <ellipse cx="25" cy="20" rx="25" ry="8" fill="#333943"/>
+    <ellipse cx="25" cy="19" rx="22" ry="6" fill="#353b43"/>
+    <rect x="23" y="6" width="4" height="14" fill="#e0b461"/>
+    <rect x="24" y="0" width="2" height="6" fill="#8caec2"/>
+    <rect x="21" y="2" width="2" height="3" fill="#8caec2" opacity="0.8"/>
+    <rect x="27" y="2" width="2" height="3" fill="#8caec2" opacity="0.8"/>
   </g>
 
   <!-- Regency Copper Cartouche Plaque -->
   <g transform="translate(265, 14)">
-    <rect x="0" y="0" width="320" height="34" fill="#332417"/>
-    <rect x="2" y="2" width="316" height="30" fill="#fbf7ef"/>
-    <rect x="4" y="4" width="312" height="26" fill="none" stroke="#b88b4a" stroke-width="1"/>
-    <text x="160" y="21" fill="#2c221a" font-family="Cinzel, Georgia, serif" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle">&#9733; THE DEVELOPER'S ESTATE &#9733;</text>
+    <rect x="0" y="0" width="320" height="34" fill="#0f1216"/>
+    <rect x="2" y="2" width="316" height="30" fill="#1a1d22"/>
+    <rect x="4" y="4" width="312" height="26" fill="none" stroke="#c8944b" stroke-width="1"/>
+    <text x="160" y="21" fill="#e9e2d7" font-family="Cinzel, Georgia, serif" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle">&#9733; THE DEVELOPER'S ESTATE &#9733;</text>
   </g>
 
   <!-- Border -->
-  <rect x="0.5" y="0.5" width="849" height="359" fill="none" stroke="#c8bead" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="359" fill="none" stroke="#58606b" stroke-width="1"/>
 </svg>

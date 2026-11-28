@@ -1,94 +1,94 @@
 <svg viewBox="0 0 850 286" width="850" height="286" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
   <!-- LEFT CARD: ROOM 05 - Visiting Application -->
   <g transform="translate(0, 0)">
-    <rect x="2" y="2" width="414" height="282" fill="#cfc4b2"/>
-    <rect x="0.5" y="0.5" width="414" height="282" fill="#fdfbf7" stroke="#dcd2c1" stroke-width="1"/>
+    <rect x="2" y="2" width="414" height="282" fill="#14171c"/>
+    <rect x="0.5" y="0.5" width="414" height="282" fill="#1a1d22" stroke="#545c66" stroke-width="1"/>
 
     <!-- Vignette Banner -->
     <g transform="translate(16, 16)">
-      <rect x="0" y="0" width="382" height="92" fill="#faf5ec" stroke="#c8bead" stroke-width="1"/>
-      <circle cx="66" cy="46" r="26" fill="#e8decb" stroke="#8c6832" stroke-width="1.2"/>
-      <circle cx="58" cy="40" r="6" fill="#cfc2ab"/>
-      <circle cx="78" cy="52" r="8" fill="#cfc2ab"/>
-      <g stroke="#8c6832" stroke-width="1" opacity="0.7">
+      <rect x="0" y="0" width="382" height="92" fill="#1a1d22" stroke="#58606b" stroke-width="1"/>
+      <circle cx="66" cy="46" r="26" fill="#252a31" stroke="#e0b461" stroke-width="1.2"/>
+      <circle cx="58" cy="40" r="6" fill="#333943"/>
+      <circle cx="78" cy="52" r="8" fill="#333943"/>
+      <g stroke="#e0b461" stroke-width="1" opacity="0.7">
         <line x1="40" y1="46" x2="92" y2="46"/>
         <line x1="66" y1="20" x2="66" y2="72"/>
       </g>
-      <polygon points="170,68 180,68 248,25 238,20" fill="#8c6832"/>
-      <polygon points="238,20 258,10 268,18 248,25" fill="#b88b4a"/>
-      <rect x="246" y="8" width="126" height="18" fill="#f4ece0" stroke="#8c6832" stroke-width="1"/>
-      <text x="309" y="20" fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 05 &#8226; REGISTRY</text>
+      <polygon points="170,68 180,68 248,25 238,20" fill="#e0b461"/>
+      <polygon points="238,20 258,10 268,18 248,25" fill="#c8944b"/>
+      <rect x="246" y="8" width="126" height="18" fill="#262b32" stroke="#e0b461" stroke-width="1"/>
+      <text x="309" y="20" fill="#e9e2d7" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 05 &#8226; REGISTRY</text>
     </g>
 
     <!-- Title & Icon -->
-    <text x="16" y="136" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="17" font-weight="700">Visiting Application</text>
-    <circle cx="387" cy="129" r="5" fill="none" stroke="#8c6832" stroke-width="1.2"/>
-    <line x1="380" y1="136" x2="394" y2="122" stroke="#8c6832" stroke-width="1.2"/>
+    <text x="16" y="136" fill="#f3efe7" font-family="Cinzel, Georgia, serif" font-size="17" font-weight="700">Visiting Application</text>
+    <circle cx="387" cy="129" r="5" fill="none" stroke="#e0b461" stroke-width="1.2"/>
+    <line x1="380" y1="136" x2="394" y2="122" stroke="#e0b461" stroke-width="1.2"/>
 
     <!-- Description -->
-    <text x="16" y="162" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Android visitor management with account registration,</text>
-    <text x="16" y="180" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">visit requests, admin approval, and watchman verification.</text>
-    <text x="16" y="198" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Firebase Realtime Database syncs visitor records.</text>
+    <text x="16" y="162" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="14">Android visitor management with account registration,</text>
+    <text x="16" y="180" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="14">visit requests, admin approval, and watchman verification.</text>
+    <text x="16" y="198" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="14">Firebase Realtime Database syncs visitor records.</text>
 
     <!-- Tags -->
-    <rect x="16" y="218" width="60" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="46" y="232" fill="#8c6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Android</text>
-    <rect x="82" y="218" width="54" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="109" y="232" fill="#2c221a" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Java</text>
-    <rect x="142" y="218" width="70" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="177" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Firebase</text>
-    <rect x="218" y="218" width="60" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="248" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Python</text>
+    <rect x="16" y="218" width="60" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="46" y="232" fill="#e0b461" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Android</text>
+    <rect x="82" y="218" width="54" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="109" y="232" fill="#e9e2d7" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Java</text>
+    <rect x="142" y="218" width="70" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="177" y="232" fill="#c4b8a7" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Firebase</text>
+    <rect x="218" y="218" width="60" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="248" y="232" fill="#c4b8a7" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Python</text>
 
-    <line x1="16" y1="262" x2="398" y2="262" stroke="#c8bead" stroke-width="1"/>
+    <line x1="16" y1="262" x2="398" y2="262" stroke="#58606b" stroke-width="1"/>
   </g>
 
   <!-- RIGHT CARD: ROOM 06 - SignifyMe Sign Language Interpreter -->
   <g transform="translate(434, 0)">
-    <rect x="2" y="2" width="414" height="282" fill="#cfc4b2"/>
-    <rect x="0.5" y="0.5" width="414" height="282" fill="#fdfbf7" stroke="#dcd2c1" stroke-width="1"/>
+    <rect x="2" y="2" width="414" height="282" fill="#14171c"/>
+    <rect x="0.5" y="0.5" width="414" height="282" fill="#1a1d22" stroke="#545c66" stroke-width="1"/>
 
     <!-- Vignette Banner -->
     <g transform="translate(16, 16)">
-      <rect x="0" y="0" width="382" height="92" fill="#faf5ec" stroke="#c8bead" stroke-width="1"/>
-      <rect x="38" y="22" width="306" height="69" fill="#e2d6c0"/>
-      <line x1="38" y1="22" x2="344" y2="22" stroke="#8c6832" stroke-width="2"/>
+      <rect x="0" y="0" width="382" height="92" fill="#1a1d22" stroke="#58606b" stroke-width="1"/>
+      <rect x="38" y="22" width="306" height="69" fill="#343941"/>
+      <line x1="38" y1="22" x2="344" y2="22" stroke="#e0b461" stroke-width="2"/>
       <g transform="translate(86, 36)">
-        <polygon points="12,0 20,0 24,10 8,10" fill="#8c6832"/>
-        <rect x="6" y="10" width="20" height="30" fill="#dfd1ba" stroke="#8c6832" stroke-width="0.8" opacity="0.9"/>
-        <rect x="10" y="16" width="12" height="18" fill="#38291a"/>
+        <polygon points="12,0 20,0 24,10 8,10" fill="#e0b461"/>
+        <rect x="6" y="10" width="20" height="30" fill="#393f47" stroke="#e0b461" stroke-width="0.8" opacity="0.9"/>
+        <rect x="10" y="16" width="12" height="18" fill="#2b2620"/>
       </g>
       <g transform="translate(182, 30)">
-        <polygon points="14,0 22,0 26,8 10,8" fill="#8c6832"/>
-        <rect x="8" y="8" width="20" height="38" fill="#b88b4a" opacity="0.8"/>
+        <polygon points="14,0 22,0 26,8 10,8" fill="#e0b461"/>
+        <rect x="8" y="8" width="20" height="38" fill="#c8944b" opacity="0.8"/>
       </g>
       <g transform="translate(268, 38)">
-        <circle cx="16" cy="18" r="16" fill="#8c6832" opacity="0.7"/>
-        <rect x="13" y="0" width="6" height="6" fill="#f4ece0" stroke="#8c6832" stroke-width="1"/>
+        <circle cx="16" cy="18" r="16" fill="#e0b461" opacity="0.7"/>
+        <rect x="13" y="0" width="6" height="6" fill="#262b32" stroke="#e0b461" stroke-width="1"/>
       </g>
-      <rect x="266" y="8" width="106" height="18" fill="#f4ece0" stroke="#8c6832" stroke-width="1"/>
-      <text x="319" y="20" fill="#2c221a" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 06 &#8226; ACCESSIBILITY</text>
+      <rect x="266" y="8" width="106" height="18" fill="#262b32" stroke="#e0b461" stroke-width="1"/>
+      <text x="319" y="20" fill="#e9e2d7" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 06 &#8226; ACCESSIBILITY</text>
     </g>
 
     <!-- Title & Icon -->
-    <text x="16" y="136" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="16.5" font-weight="700">SignifyMe Sign Language Interpreter</text>
-    <polygon points="387,122 389,127 394,129 389,131 387,136 385,131 380,129 385,127" fill="none" stroke="#8c6832" stroke-width="1.2"/>
+    <text x="16" y="136" fill="#f3efe7" font-family="Cinzel, Georgia, serif" font-size="16.5" font-weight="700">SignifyMe Sign Language Interpreter</text>
+    <polygon points="387,122 389,127 394,129 389,131 387,136 385,131 380,129 385,127" fill="none" stroke="#e0b461" stroke-width="1.2"/>
 
     <!-- Description -->
-    <text x="16" y="162" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Flutter app translates sign gestures into text or speech,</text>
-    <text x="16" y="180" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">and renders text or speech as sign-language visuals.</text>
-    <text x="16" y="198" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Supports ASL, learning features, and essential offline use.</text>
+    <text x="16" y="162" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="14">Flutter app translates sign gestures into text or speech,</text>
+    <text x="16" y="180" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="14">and renders text or speech as sign-language visuals.</text>
+    <text x="16" y="198" fill="#c4b8a7" font-family="'EB Garamond', Georgia, serif" font-size="14">Supports ASL, learning features, and essential offline use.</text>
 
     <!-- Tags -->
-    <rect x="16" y="218" width="60" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="46" y="232" fill="#8c6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Flutter</text>
-    <rect x="82" y="218" width="54" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="109" y="232" fill="#2c221a" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Dart</text>
-    <rect x="142" y="218" width="54" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="169" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">C++</text>
-    <rect x="202" y="218" width="60" height="22" fill="#f4eee1" stroke="#c8bead" stroke-width="1"/>
-    <text x="232" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Python</text>
+    <rect x="16" y="218" width="60" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="46" y="232" fill="#e0b461" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Flutter</text>
+    <rect x="82" y="218" width="54" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="109" y="232" fill="#e9e2d7" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Dart</text>
+    <rect x="142" y="218" width="54" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="169" y="232" fill="#c4b8a7" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">C++</text>
+    <rect x="202" y="218" width="60" height="22" fill="#2c3138" stroke="#58606b" stroke-width="1"/>
+    <text x="232" y="232" fill="#c4b8a7" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Python</text>
 
-    <line x1="16" y1="262" x2="398" y2="262" stroke="#c8bead" stroke-width="1"/>
+    <line x1="16" y1="262" x2="398" y2="262" stroke="#58606b" stroke-width="1"/>
   </g>
 </svg>
