@@ -3,14 +3,14 @@
   <rect x="0.5" y="0.5" width="846" height="260" fill="#fdfbf7" stroke="#dcd2c1" stroke-width="1"/>
 
   <!-- Header Row -->
-  <text x="20" y="28" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="13.5">Continuous Discipline across 52 Calendar Epics</text>
-  <text x="720" y="28" fill="#574838" font-family="'Space Mono', monospace" font-size="9" text-anchor="end">Less</text>
+  <text x="20" y="28" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="13.5">Decorative pixel garden; actual contributions live on profile</text>
+  <text x="720" y="28" fill="#574838" font-family="'Space Mono', monospace" font-size="9" text-anchor="end">Lighter</text>
   <rect x="728" y="19" width="10" height="10" fill="#ede4d4" stroke="#c8bead" stroke-width="1"/>
   <rect x="742" y="19" width="10" height="10" fill="#b8c5b0"/>
   <rect x="756" y="19" width="10" height="10" fill="#708064"/>
   <rect x="770" y="19" width="10" height="10" fill="#b88b4a"/>
   <rect x="784" y="19" width="10" height="10" fill="#8c6832"/>
-  <text x="802" y="28" fill="#574838" font-family="'Space Mono', monospace" font-size="9">More</text>
+  <text x="802" y="28" fill="#574838" font-family="'Space Mono', monospace" font-size="9">Darker</text>
 
   <!-- Parterre Heatmap SVG Box -->
   <g transform="translate(20, 40)">
@@ -94,10 +94,10 @@
     </g>
 
     <line x1="1" y1="146" x2="805" y2="146" stroke="#c8bead" stroke-width="1"/>
-    <text x="403" y="157" fill="#8c6832" font-family="'Space Mono', monospace" font-size="8" font-weight="700" letter-spacing="2" text-anchor="middle">&#9733; FORMAL PARTERRE COMMIT MAZE &#8226; VERIFIED REPOSITORIES &#9733;</text>
+    <text x="403" y="157" fill="#8c6832" font-family="'Space Mono', monospace" font-size="8" font-weight="700" letter-spacing="2" text-anchor="middle">&#9733; ORNAMENTAL PATTERN &#8226; VIEW ACTUAL CONTRIBUTIONS ON PROFILE &#9733;</text>
   </g>
 
   <!-- Pemberley Quote -->
-  <text x="425" y="226" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14" font-style="italic" text-anchor="middle">"Like the evergreen boxwoods of Pemberley, genuine software engineering thrives through daily cultivation</text>
-  <text x="425" y="245" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14" font-style="italic" text-anchor="middle">and unyielding attentiveness."</text>
+  <text x="425" y="226" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14" font-style="italic" text-anchor="middle">This garden is ornamental, not a representation of contribution counts.</text>
+  <text x="425" y="245" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14" font-style="italic" text-anchor="middle">Visit the GitHub profile above to see current contribution activity.</text>
 </svg>

@@ -6,47 +6,47 @@
   <!-- Verified Seal & Header -->
   <circle cx="31" cy="30" r="7" fill="none" stroke="#8c6832" stroke-width="1.3"/>
   <polyline points="28,30 30,32.5 34.5,27.5" fill="none" stroke="#8c6832" stroke-width="1.3"/>
-  <text x="46" y="34" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">IMPERIAL SOVEREIGN PATENT &#8226; SOFTWARE ARCHITECT</text>
+  <text x="46" y="34" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC PROJECT RECORD &#8226; VERIFIED LINKS</text>
 
   <!-- Blockquote Box -->
   <rect x="24" y="50" width="508" height="88" fill="#f5ece0"/>
   <rect x="24" y="50" width="4" height="88" fill="#8c6832"/>
-  <text x="42" y="75" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic">"Disciplined architectural foundations precede every</text>
-  <text x="42" y="98" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic">resilient computation. We do not merely construct</text>
-  <text x="42" y="121" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic">scripts; we lay digital ashlar that endures through scale and time."</text>
+  <text x="42" y="75" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic">"Public projects span software, research, AI analytics,</text>
+  <text x="42" y="98" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic">and mobile development. Follow each link to explore</text>
+  <text x="42" y="121" fill="#2c221a" font-family="'EB Garamond', Georgia, serif" font-size="16" font-style="italic">source code or a confirmed live deployment."</text>
 
   <!-- Bullet 1 -->
   <text x="24" y="168" fill="#8c6832" font-size="11" font-weight="700">&#9670;</text>
   <text x="42" y="168" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">
-    <tspan fill="#8c6832" font-weight="700">Final Year Computer Engineering Scholar:</tspan> Combining
+    <tspan fill="#8c6832" font-weight="700">Eight public repositories:</tspan> projects span
   </text>
-  <text x="42" y="187" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">neoclassical engineering precision with scalable full-stack paradigms.</text>
+  <text x="42" y="187" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">software systems, AI analytics, research, and mobile apps.</text>
 
   <!-- Bullet 2 -->
   <text x="24" y="216" fill="#8c6832" font-size="11" font-weight="700">&#9670;</text>
   <text x="42" y="216" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">
-    <tspan fill="#8c6832" font-weight="700">Full-Stack Architect &amp; AI Researcher:</tspan> Specializing in reactive
+    <tspan fill="#8c6832" font-weight="700">Language footprint:</tspan> Python, Java, C++, Dart,
   </text>
-  <text x="42" y="235" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">web suites, distributed cloud microservices, and multimodal ML pipelines.</text>
+  <text x="42" y="235" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">TypeScript, and other languages in GitHub source totals.</text>
 
   <!-- Bullet 3 -->
   <text x="24" y="264" fill="#8c6832" font-size="11" font-weight="700">&#9670;</text>
   <text x="42" y="264" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">
-    <tspan fill="#8c6832" font-weight="700">Hardware Telemetry &amp; IoT:</tspan> Designing low-power embedded
+    <tspan fill="#8c6832" font-weight="700">Featured work:</tspan> border analytics, lunar image
   </text>
-  <text x="42" y="283" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">nodes (ESP32 / Raspberry Pi) for edge sensory analysis.</text>
+  <text x="42" y="283" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">registration, visitor management, and sign-language tools.</text>
 
   <!-- Bullet 4 -->
   <text x="24" y="312" fill="#8c6832" font-size="11" font-weight="700">&#9670;</text>
   <text x="42" y="312" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">
-    <tspan fill="#8c6832" font-weight="700">Availability &amp; Audience:</tspan> Actively courting Full-Stack Engineering
+    <tspan fill="#8c6832" font-weight="700">Published demo:</tspan> One featured project has a confirmed
   </text>
-  <text x="42" y="331" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">appointments, AI research fellowships, and open-source initiatives.</text>
+  <text x="42" y="331" fill="#1e1710" font-family="'EB Garamond', Georgia, serif" font-size="14.5">live deployment; remaining cards link to their repositories.</text>
 
   <!-- Footer Strip -->
   <line x1="24" y1="350" x2="532" y2="350" stroke="#c8bead" stroke-width="1"/>
-  <text x="24" y="370" fill="#574838" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" letter-spacing="0.6">Location: Mumbai / Pune, India</text>
-  <text x="532" y="370" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" text-anchor="end">Status: Ready for Deployment</text>
+  <text x="24" y="370" fill="#574838" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" letter-spacing="0.6">Profile: github.com/tanmay-006</text>
+  <text x="532" y="370" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" text-anchor="end">Snapshot: Public GitHub API &#8226; Nov 2026</text>
 
   <!-- Right Card (col-span-4): 274px wide, starting at x=574 -->
   <rect x="576" y="2" width="274" height="384" fill="#cfc4b2"/>
@@ -65,12 +65,12 @@
     <rect x="41" y="38" width="3" height="3" fill="#b88b4a"/>
   </g>
 
-  <text x="712" y="202" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="16" font-weight="700" letter-spacing="0.8" text-anchor="middle">SCHOLAR REGENT</text>
-  <text x="712" y="220" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="9" font-weight="700" letter-spacing="1.4" text-anchor="middle">CLASSICAL SCHOLARSHIP</text>
+  <text x="712" y="202" fill="#1e1710" font-family="Cinzel, Georgia, serif" font-size="16" font-weight="700" letter-spacing="0.8" text-anchor="middle">TANMAY-006</text>
+  <text x="712" y="220" fill="#8c6832" font-family="'Space Mono', 'Courier New', monospace" font-size="9" font-weight="700" letter-spacing="1.4" text-anchor="middle">PUBLIC PROFILE</text>
 
   <line x1="598" y1="238" x2="826" y2="238" stroke="#c8bead" stroke-width="1.5"/>
 
-  <text x="712" y="264" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" text-anchor="middle">Committed to clean syntax,</text>
-  <text x="712" y="285" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" text-anchor="middle">deterministic algorithms, and</text>
-  <text x="712" y="306" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" text-anchor="middle">reproducible architecture.</text>
+  <text x="712" y="264" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" text-anchor="middle">Project links lead to</text>
+  <text x="712" y="285" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" text-anchor="middle">public repositories and</text>
+  <text x="712" y="306" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" text-anchor="middle">confirmed deployments.</text>
 </svg>
