@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-label="Smart Health Watch pixel-art medical room with ECG pulse and Telegram indicator">
-  <rect width="600" height="240" fill="#101827"/><rect y="188" width="600" height="52" fill="#F2EEE5"/>
-  <rect x="42" y="28" width="516" height="160" fill="#493323"/><rect x="66" y="52" width="468" height="112" fill="#75816B"/>
-  <rect x="262" y="44" width="76" height="148" fill="#101827"/><rect x="276" y="62" width="48" height="54" fill="#E8DFC9"/>
-  <polyline points="82,132 124,132 138,116 152,158 168,132 228,132" fill="none" stroke="#C6A66B" stroke-width="6">
-    <animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Pixel-art private medical observation room with smartwatch ECG display">
+  <rect width="800" height="400" fill="#78836D"/><rect y="318" width="800" height="82" fill="#463744"/>
+  <rect x="82" y="58" width="636" height="260" fill="#C8B6A5"/>
+  <rect x="112" y="88" width="230" height="176" fill="#343440"/><rect x="132" y="108" width="190" height="136" fill="#E6A18D"/>
+  <polyline points="132,176 160,176 178,142 196,206 214,176 252,176 270,154 322,154" fill="none" stroke="#485D4C" stroke-width="8">
+    <animate attributeName="stroke-dasharray" values="0 500;500 0" dur="2.6s" repeatCount="indefinite"/>
   </polyline>
-  <rect x="438" y="82" width="48" height="48" fill="#C6A66B"/><circle cx="462" cy="106" r="14" fill="#101827"/>
-  <circle cx="462" cy="106" r="20" fill="none" stroke="#C6A66B" stroke-width="4">
-    <animate attributeName="r" values="20;28;20" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
+  <rect x="410" y="86" width="220" height="178" fill="#463744"/><rect x="462" y="120" width="116" height="164" fill="#343440"/>
+  <rect x="438" y="52" width="164" height="68" fill="#343440"/><rect x="454" y="68" width="132" height="36" fill="#F4B66D"/>
+  <rect x="438" y="284" width="164" height="50" fill="#343440"/><circle cx="520" cy="176" r="26" fill="#F4B66D"><animate attributeName="r" values="18;30;18" dur="1.8s" repeatCount="indefinite"/></circle>
 </svg>
