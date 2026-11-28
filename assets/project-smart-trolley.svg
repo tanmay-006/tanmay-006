@@ -1,13 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Pixel-art aristocratic accounting room with Smart Trolley checkout scene">
-  <rect width="800" height="400" fill="#A98291"/><rect y="300" width="800" height="100" fill="#78836D"/>
-  <rect x="70" y="70" width="660" height="230" fill="#463744"/><rect x="94" y="94" width="612" height="182" fill="#C8B6A5"/>
-  <rect x="120" y="120" width="250" height="22" fill="#D6AD70"/>
-  <rect x="120" y="158" width="250" height="92" fill="#343440"/>
-  <g fill="#F4B66D"><rect x="140" y="178" width="34" height="52"/><rect x="192" y="178" width="34" height="52"/><rect x="244" y="178" width="34" height="52"/><rect x="296" y="178" width="34" height="52"/></g>
-  <rect x="430" y="120" width="210" height="130" fill="#485D4C"/>
-  <rect x="454" y="144" width="162" height="82" fill="#343440"/>
-  <rect x="470" y="160" width="130" height="18" fill="#F4B66D"><animate attributeName="width" values="18;130;18" dur="4s" repeatCount="indefinite"/></rect>
-  <rect x="394" y="258" width="300" height="30" fill="#463744"/>
-  <g fill="#343440"><rect x="430" y="288" width="18" height="76"/><rect x="640" y="288" width="18" height="76"/></g>
-  <g fill="#D6AD70"><circle cx="448" cy="348" r="18"/><circle cx="658" cy="348" r="18"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Parchment pixel-art accounting room for Smart Trolley">
+  <rect width="800" height="400" fill="#F4EEE1"/><rect x="48" y="48" width="704" height="304" fill="#FDFCF9" stroke="#C8BEAD" stroke-width="2"/>
+  <rect x="76" y="76" width="648" height="32" fill="#493323"/><text x="400" y="98" text-anchor="middle" fill="#C6A66B" font-family="monospace" font-size="12" letter-spacing="3">SMART TROLLEY / ACCOUNTING ROOM</text>
+  <rect x="96" y="132" width="260" height="156" fill="#E8DFC9" stroke="#493323" stroke-width="3"/>
+  <rect x="120" y="156" width="212" height="108" fill="#101827"/>
+  <g fill="#C6A66B"><rect x="140" y="176" width="34" height="68"/><rect x="192" y="176" width="34" height="68"/><rect x="244" y="176" width="34" height="68"/><rect x="296" y="176" width="34" height="68"/></g>
+  <rect x="420" y="132" width="280" height="156" fill="#493323"/><rect x="444" y="156" width="232" height="108" fill="#101827"/>
+  <rect x="468" y="180" width="184" height="16" fill="#C6A66B"><animate attributeName="width" values="16;184;16" dur="4s" repeatCount="indefinite"/></rect>
+  <rect x="390" y="300" width="340" height="24" fill="#C8BEAD"/><rect x="430" y="324" width="260" height="12" fill="#493323"/>
 </svg>

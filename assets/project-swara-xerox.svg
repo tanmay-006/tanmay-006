@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Pixel-art private document archive with Swara Xerox filing desks and papers">
-  <rect width="800" height="400" fill="#8F789C"/><rect y="310" width="800" height="90" fill="#463744"/>
-  <rect x="54" y="58" width="692" height="252" fill="#C8B6A5"/>
-  <g fill="#485D4C"><rect x="80" y="82" width="220" height="202"/><rect x="500" y="82" width="220" height="202"/></g>
-  <g fill="#D6AD70"><rect x="96" y="112" width="188" height="12"/><rect x="96" y="174" width="188" height="12"/><rect x="96" y="236" width="188" height="12"/><rect x="516" y="112" width="188" height="12"/><rect x="516" y="174" width="188" height="12"/><rect x="516" y="236" width="188" height="12"/></g>
-  <g fill="#F0E6D8"><rect x="112" y="124" width="28" height="38"/><rect x="148" y="124" width="28" height="38"/><rect x="184" y="124" width="28" height="38"/><rect x="532" y="124" width="28" height="38"/><rect x="568" y="124" width="28" height="38"/><rect x="604" y="124" width="28" height="38"/></g>
-  <rect x="324" y="176" width="152" height="108" fill="#343440"/><rect x="344" y="196" width="112" height="68" fill="#F4B66D"/>
-  <rect x="382" y="106" width="54" height="70" fill="#F0E6D8"><animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="3.5s" repeatCount="indefinite"/></rect>
-  <rect x="374" y="284" width="178" height="30" fill="#463744"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Parchment pixel-art document archive for Swara Xerox">
+  <rect width="800" height="400" fill="#F4EEE1"/><rect x="48" y="48" width="704" height="304" fill="#FDFCF9" stroke="#C8BEAD" stroke-width="2"/>
+  <rect x="76" y="76" width="648" height="32" fill="#493323"/><text x="400" y="98" text-anchor="middle" fill="#C6A66B" font-family="monospace" font-size="12" letter-spacing="3">SWARA XEROX / DOCUMENT ARCHIVE</text>
+  <rect x="82" y="124" width="212" height="198" fill="#75816B"/><rect x="506" y="124" width="212" height="198" fill="#75816B"/>
+  <g fill="#E8DFC9"><rect x="106" y="148" width="164" height="12"/><rect x="106" y="210" width="164" height="12"/><rect x="106" y="272" width="164" height="12"/><rect x="530" y="148" width="164" height="12"/><rect x="530" y="210" width="164" height="12"/><rect x="530" y="272" width="164" height="12"/></g>
+  <rect x="324" y="144" width="152" height="178" fill="#493323"/><rect x="344" y="164" width="112" height="138" fill="#101827"/>
+  <rect x="382" y="128" width="54" height="72" fill="#E8DFC9"><animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="3.5s" repeatCount="indefinite"/></rect>
 </svg>
