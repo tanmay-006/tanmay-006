@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160" role="img" aria-label="Smart Trolley Raspberry Pi checkout animation">
+  <rect width="420" height="160" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Top bar -->
+  <rect x="0" y="0" width="420" height="24" rx="10" fill="#111827"/>
+  <rect x="0" y="14" width="420" height="10" fill="#111827"/>
+  <circle cx="16" cy="12" r="3.5" fill="#EF4444"/>
+  <circle cx="28" cy="12" r="3.5" fill="#F59E0B"/>
+  <circle cx="40" cy="12" r="3.5" fill="#10B981"/>
+  <text x="58" y="15" font-family="monospace" font-size="10" fill="#94A3B8">RPi-4B · POS_CAMERA_SCAN</text>
+
+  <!-- Left: Camera Scanner Viewport -->
+  <rect x="16" y="36" width="136" height="108" rx="6" fill="#0F172A" stroke="#06B6D4" stroke-opacity="0.4"/>
+  <!-- Barcode / Item icon -->
+  <g transform="translate(52, 66)">
+    <rect x="0" y="0" width="64" height="40" rx="4" fill="#1E293B"/>
+    <rect x="8" y="8" width="4" height="24" fill="#E2E8F0"/>
+    <rect x="15" y="8" width="2" height="24" fill="#E2E8F0"/>
+    <rect x="20" y="8" width="6" height="24" fill="#E2E8F0"/>
+    <rect x="29" y="8" width="3" height="24" fill="#E2E8F0"/>
+    <rect x="35" y="8" width="5" height="24" fill="#E2E8F0"/>
+    <rect x="43" y="8" width="2" height="24" fill="#E2E8F0"/>
+    <rect x="48" y="8" width="8" height="24" fill="#E2E8F0"/>
+  </g>
+  <!-- Animated Laser Scan Beam -->
+  <line x1="26" y1="48" x2="142" y2="48" stroke="#22D3EE" stroke-width="2" opacity="0.9">
+    <animate attributeName="y1" values="48;130;48" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="48;130;48" dur="2.4s" repeatCount="indefinite"/>
+  </line>
+  <text x="84" y="132" text-anchor="middle" font-family="monospace" font-size="9" fill="#22D3EE">SCANNING ITEM...</text>
+
+  <!-- Right: Live Cart & UPI Total -->
+  <rect x="166" y="36" width="238" height="108" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="178" y="54" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">LIVE CART</text>
+  <circle cx="388" cy="50" r="4" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Cart rows -->
+  <g font-family="monospace" font-size="10" fill="#CBD5E1">
+    <text x="178" y="74">1x Milk 1L</text><text x="330" y="74" fill="#22D3EE">₹60</text>
+    <text x="178" y="90">2x Bread</text><text x="330" y="90" fill="#22D3EE">₹80</text>
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;0" dur="3.6s" repeatCount="indefinite"/>
+      <text x="178" y="106" fill="#22D3EE">+ 1x Coffee</text><text x="330" y="106" fill="#10B981">₹140</text>
+    </g>
+  </g>
+
+  <line x1="178" y1="114" x2="392" y2="114" stroke="#1E293B"/>
+  <text x="178" y="132" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">TOTAL</text>
+  <text x="235" y="132" font-family="monospace" font-size="13" font-weight="700" fill="#22D3EE">₹280.00</text>
+
+  <!-- Mini UPI QR badge -->
+  <rect x="338" y="118" width="54" height="20" rx="4" fill="#06B6D4" fill-opacity="0.18" stroke="#06B6D4" stroke-opacity="0.5"/>
+  <text x="365" y="131" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#22D3EE">UPI QR</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Animated footer wave divider">
+  <defs>
+    <linearGradient id="fwDark1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="fwDark2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#0891B2" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fwDark2)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,45 C300,10 600,85 900,40 C1050,20 1140,45 1200,55 L1200,100 L0,100 Z;
+              M0,55 C300,85 600,15 900,55 C1050,75 1140,40 1200,35 L1200,100 L0,100 Z;
+              M0,45 C300,10 600,85 900,40 C1050,20 1140,45 1200,55 L1200,100 L0,100 Z"/>
+  </path>
+  <path fill="url(#fwDark1)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,60 C280,90 560,25 860,65 C1020,85 1120,50 1200,60 L1200,100 L0,100 Z;
+              M0,48 C280,20 560,80 860,42 C1020,25 1120,65 1200,52 L1200,100 L0,100 Z;
+              M0,60 C280,90 560,25 860,65 C1020,85 1120,50 1200,60 L1200,100 L0,100 Z"/>
+  </path>
+</svg>

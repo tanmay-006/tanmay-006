@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160" role="img" aria-label="SIH Lunar Image Registration ISRO PS 26166 animation">
+  <rect width="420" height="160" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="420" height="24" rx="10" fill="#111827"/>
+  <rect x="0" y="14" width="420" height="10" fill="#111827"/>
+  <circle cx="16" cy="12" r="3.5" fill="#EF4444"/>
+  <circle cx="28" cy="12" r="3.5" fill="#F59E0B"/>
+  <circle cx="40" cy="12" r="3.5" fill="#10B981"/>
+  <text x="58" y="15" font-family="monospace" font-size="10" fill="#94A3B8">ISRO PS 26166 · OHRC ↔ LRO NAC</text>
+
+  <!-- Lunar Surface Viewport -->
+  <rect x="16" y="36" width="210" height="108" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <!-- Stylized craters -->
+  <circle cx="80" cy="88" r="26" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="152" cy="72" r="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="122" cy="114" r="12" fill="none" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Moving registration overlay frame -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-12,6;0,0;0,0;-12,6" dur="4s" repeatCount="indefinite"/>
+    <rect x="52" y="52" width="136" height="76" rx="4" fill="#06B6D4" fill-opacity="0.08" stroke="#22D3EE" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <circle cx="80" cy="88" r="3.5" fill="#22D3EE"/>
+    <circle cx="152" cy="72" r="3.5" fill="#22D3EE"/>
+    <circle cx="122" cy="114" r="3.5" fill="#22D3EE"/>
+  </g>
+
+  <!-- Crosshair -->
+  <line x1="120" y1="44" x2="120" y2="136" stroke="#06B6D4" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="26" y1="90" x2="216" y2="90" stroke="#06B6D4" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Right Metrics Panel -->
+  <rect x="238" y="36" width="166" height="108" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="250" y="56" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">REGISTRATION</text>
+  <text x="250" y="76" font-family="monospace" font-size="9.5" fill="#94A3B8">SRC: CH2 OHRC</text>
+  <text x="250" y="92" font-family="monospace" font-size="9.5" fill="#94A3B8">REF: LRO NAC</text>
+  <text x="250" y="110" font-family="monospace" font-size="9.5" fill="#22D3EE">ISIS3 · GeoTIFF</text>
+  <text x="250" y="130" font-family="monospace" font-size="9" fill="#10B981">● ILLUM-AWARE ALIGN</text>
+</svg>
