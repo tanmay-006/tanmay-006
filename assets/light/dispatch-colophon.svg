@@ -1,0 +1,11 @@
+<svg viewBox="0 0 850 86" width="850" height="86" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect x="2" y="2" width="846" height="82" fill="#FAF4E7"/>
+  <rect x="0.5" y="0.5" width="846" height="82" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+  <line x1="24" y1="14" x2="826" y2="14" stroke="#CFC2AB" stroke-width="1"/>
+
+  <rect x="255" y="24" width="340" height="24" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+  <circle cx="272" cy="36" r="4.5" fill="none" stroke="#8C6832" stroke-width="1.2"/>
+  <text x="432" y="40" fill="#8C6832" font-family="'Space Mono', monospace" font-size="10" font-weight="700" text-anchor="middle">Public Projects Listed &#8226; Repository Links Verified</text>
+
+  <text x="425" y="68" fill="#574838" font-family="'Space Mono', monospace" font-size="9" letter-spacing="1.2" text-anchor="middle">CODED WITH ARCHITECTURAL PRECISION &amp; REGENCYCORE CRAFTSMANSHIP &#169; 2025 TANMAY BANDAGALE</text>
+</svg>

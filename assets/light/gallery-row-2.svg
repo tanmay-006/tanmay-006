@@ -1,0 +1,89 @@
+<svg viewBox="0 0 850 286" width="850" height="286" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- LEFT CARD: ROOM 03 - IBVAP Border Video Analytics -->
+  <g transform="translate(0, 0)">
+    <rect x="2" y="2" width="414" height="282" fill="#FAF4E7"/>
+    <rect x="0.5" y="0.5" width="414" height="282" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+
+    <!-- Vignette Banner -->
+    <g transform="translate(16, 16)">
+      <rect x="0" y="0" width="382" height="92" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+      <rect x="38" y="22" width="306" height="69" fill="#F4EEE1"/>
+      <line x1="38" y1="22" x2="344" y2="22" stroke="#8C6832" stroke-width="2"/>
+      <g stroke="#CFC2AB" stroke-width="0.8">
+        <line x1="56" y1="38" x2="326" y2="38"/>
+        <line x1="56" y1="54" x2="326" y2="54"/>
+        <line x1="56" y1="70" x2="326" y2="70"/>
+        <line x1="114" y1="26" x2="114" y2="84"/>
+        <line x1="172" y1="26" x2="172" y2="84"/>
+        <line x1="230" y1="26" x2="230" y2="84"/>
+        <line x1="288" y1="26" x2="288" y2="84"/>
+      </g>
+      <rect x="124" y="42" width="38" height="8" fill="#CFC1A9"/>
+      <rect x="182" y="58" width="38" height="8" fill="#708064"/>
+      <rect x="240" y="42" width="38" height="8" fill="#8C6832"/>
+      <rect x="258" y="8" width="114" height="18" fill="#F4EEE1" stroke="#8C6832" stroke-width="1"/>
+      <text x="315" y="20" fill="#2C221A" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 03 &#8226; FRONTIER</text>
+    </g>
+
+    <!-- Title & Icon -->
+    <text x="16" y="136" fill="#2C221A" font-family="Cinzel, Georgia, serif" font-size="16" font-weight="700">IBVAP Border Video Analytics</text>
+    <rect x="380" y="123" width="14" height="13" fill="none" stroke="#8C6832" stroke-width="1.3"/>
+    <line x1="380" y1="127" x2="394" y2="127" stroke="#8C6832" stroke-width="1.2"/>
+
+    <!-- Description -->
+    <text x="16" y="162" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Software-only analytics for existing IP CCTV cameras.</text>
+    <text x="16" y="180" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Detects people and vehicles, applying configurable rules.</text>
+    <text x="16" y="198" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Provides real-time alerts with offline-capable workflows.</text>
+
+    <!-- Tags -->
+    <rect x="16" y="218" width="54" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="43" y="232" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Python</text>
+    <rect x="76" y="218" width="56" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="104" y="232" fill="#2C221A" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">React</text>
+    <rect x="138" y="218" width="64" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="170" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">MQTT</text>
+    <rect x="208" y="218" width="72" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="244" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Docker</text>
+
+    <line x1="16" y1="262" x2="398" y2="262" stroke="#CFC2AB" stroke-width="1"/>
+  </g>
+
+  <!-- RIGHT CARD: ROOM 04 - Lunar Image Registration -->
+  <g transform="translate(434, 0)">
+    <rect x="2" y="2" width="414" height="282" fill="#FAF4E7"/>
+    <rect x="0.5" y="0.5" width="414" height="282" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+
+    <!-- Vignette Banner -->
+    <g transform="translate(16, 16)">
+      <rect x="0" y="0" width="382" height="92" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+      <rect x="28" y="28" width="326" height="63" fill="#F4EEE1"/>
+      <line x1="28" y1="28" x2="354" y2="28" stroke="#8C6832" stroke-width="2"/>
+      <polyline points="48,58 114,58 124,38 134,72 144,52 154,58 212,58 222,38 232,72 242,52 252,58 318,58" fill="none" stroke="#8C6832" stroke-width="2"/>
+      <circle cx="134" cy="72" r="3" fill="#CFC1A9"/>
+      <circle cx="232" cy="72" r="3" fill="#CFC1A9"/>
+      <rect x="250" y="8" width="122" height="18" fill="#F4EEE1" stroke="#8C6832" stroke-width="1"/>
+      <text x="311" y="20" fill="#2C221A" font-family="'Space Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">ROOM 04 &#8226; OBSERVATORY</text>
+    </g>
+
+    <!-- Title & Icon -->
+    <text x="16" y="136" fill="#2C221A" font-family="Cinzel, Georgia, serif" font-size="17" font-weight="700">Lunar Image Registration</text>
+    <polyline points="378,130 383,130 385,124 388,136 391,128 395,130" fill="none" stroke="#8C6832" stroke-width="1.3"/>
+
+    <!-- Description -->
+    <text x="16" y="162" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">Illumination-aware registration for Chandrayaan-2 OHRC</text>
+    <text x="16" y="180" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">imagery against LRO NAC lunar references, with verified</text>
+    <text x="16" y="198" fill="#574838" font-family="'EB Garamond', Georgia, serif" font-size="14">correspondence pairs for evaluation.</text>
+
+    <!-- Tags -->
+    <rect x="16" y="218" width="54" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="43" y="232" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">Python</text>
+    <rect x="76" y="218" width="48" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="100" y="232" fill="#2C221A" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">ISIS</text>
+    <rect x="130" y="218" width="76" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="168" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">Chandrayaan-2</text>
+    <rect x="212" y="218" width="64" height="22" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="244" y="232" fill="#574838" font-family="'Space Mono', monospace" font-size="9.5" text-anchor="middle">LRO NAC</text>
+
+    <line x1="16" y1="262" x2="398" y2="262" stroke="#CFC2AB" stroke-width="1"/>
+  </g>
+</svg>

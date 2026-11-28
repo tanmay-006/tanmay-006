@@ -1,0 +1,103 @@
+<svg viewBox="0 0 850 326" width="850" height="326" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- LEFT CARD (7/12): 486px wide -->
+  <g transform="translate(0, 0)">
+    <rect x="2" y="2" width="484" height="322" fill="#FAF4E7"/>
+    <rect x="0.5" y="0.5" width="484" height="322" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+
+    <text x="16" y="28" fill="#2C221A" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700">Tanmay's GitHub Snapshot</text>
+    <text x="468" y="27" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9" font-weight="700" text-anchor="end">PUBLIC SNAPSHOT • NOV 2026</text>
+    <line x1="16" y1="40" x2="468" y2="40" stroke="#CFC2AB" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <rect x="16" y="52" width="452" height="40" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <polygon points="30,65 32,70 37,70 33,73 34.5,78 30,75 25.5,78 27,73 23,70 28,70" fill="none" stroke="#8C6832" stroke-width="1.2"/>
+    <text x="46" y="77" fill="#2C221A" font-family="'EB Garamond', Georgia, serif" font-size="15">Public Repositories</text>
+    <text x="454" y="78" fill="#8C6832" font-family="Cinzel, Georgia, serif" font-size="18" font-weight="700" text-anchor="end">8</text>
+
+    <!-- Row 2 -->
+    <rect x="16" y="102" width="452" height="40" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <circle cx="30" cy="122" r="3.5" fill="none" stroke="#8C6832" stroke-width="1.3"/>
+    <line x1="22" y1="122" x2="26.5" y2="122" stroke="#8C6832" stroke-width="1.3"/>
+    <line x1="33.5" y1="122" x2="38" y2="122" stroke="#8C6832" stroke-width="1.3"/>
+    <text x="46" y="127" fill="#2C221A" font-family="'EB Garamond', Georgia, serif" font-size="15">Total Repositories Starred</text>
+    <text x="454" y="128" fill="#8C6832" font-family="Cinzel, Georgia, serif" font-size="18" font-weight="700" text-anchor="end">10</text>
+
+    <!-- Row 3 -->
+    <rect x="16" y="152" width="452" height="40" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <circle cx="27" cy="166" r="2" fill="#8C6832"/>
+    <circle cx="27" cy="178" r="2" fill="#8C6832"/>
+    <circle cx="34" cy="172" r="2" fill="#8C6832"/>
+    <line x1="27" y1="168" x2="27" y2="176" stroke="#8C6832" stroke-width="1.2"/>
+    <path d="M27,168 C31,168 34,170 34,172" fill="none" stroke="#8C6832" stroke-width="1.2"/>
+    <text x="46" y="177" fill="#2C221A" font-family="'EB Garamond', Georgia, serif" font-size="15">Recorded Commits (Annual)</text>
+    <text x="454" y="178" fill="#8C6832" font-family="Cinzel, Georgia, serif" font-size="18" font-weight="700" text-anchor="end">76</text>
+
+    <!-- Row 4 -->
+    <rect x="16" y="202" width="452" height="40" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <circle cx="30" cy="222" r="2.5" fill="#8C6832"/>
+    <circle cx="23" cy="217" r="1.5" fill="#8C6832"/>
+    <circle cx="37" cy="217" r="1.5" fill="#8C6832"/>
+    <circle cx="23" cy="227" r="1.5" fill="#8C6832"/>
+    <circle cx="37" cy="227" r="1.5" fill="#8C6832"/>
+    <line x1="24" y1="218" x2="28" y2="221" stroke="#8C6832" stroke-width="1"/>
+    <line x1="36" y1="218" x2="32" y2="221" stroke="#8C6832" stroke-width="1"/>
+    <line x1="24" y1="226" x2="28" y2="223" stroke="#8C6832" stroke-width="1"/>
+    <line x1="36" y1="226" x2="32" y2="223" stroke="#8C6832" stroke-width="1"/>
+    <text x="46" y="227" fill="#2C221A" font-family="'EB Garamond', Georgia, serif" font-size="15">Total Contributions (Annual)</text>
+    <text x="454" y="228" fill="#8C6832" font-family="Cinzel, Georgia, serif" font-size="18" font-weight="700" text-anchor="end">516</text>
+
+    <!-- Trophy Strip -->
+    <rect x="16" y="256" width="452" height="50" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="90" y="276" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">8 PUBLIC REPOSITORIES</text>
+    <text x="90" y="294" fill="#574838" font-family="'Space Mono', monospace" font-size="8.5" text-anchor="middle">Owned by tanmay-006</text>
+
+    <text x="242" y="276" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">1 LIVE DEMO</text>
+    <text x="242" y="294" fill="#574838" font-family="'Space Mono', monospace" font-size="8.5" text-anchor="middle">Confirmed project homepage</text>
+
+    <text x="394" y="276" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9.5" font-weight="700" text-anchor="middle">18 LANGUAGES</text>
+    <text x="394" y="294" fill="#574838" font-family="'Space Mono', monospace" font-size="8.5" text-anchor="middle">Detected across public repos</text>
+  </g>
+
+  <!-- RIGHT CARD (5/12): 348px wide, starting at x=502 -->
+  <g transform="translate(502, 0)">
+    <rect x="2" y="2" width="346" height="322" fill="#FAF4E7"/>
+    <rect x="0.5" y="0.5" width="346" height="322" fill="#FDFBF7" stroke="#CFC2AB" stroke-width="1"/>
+
+    <text x="16" y="28" fill="#2C221A" font-family="Cinzel, Georgia, serif" font-size="15" font-weight="700">Linguistic Distribution</text>
+    <text x="330" y="27" fill="#8C6832" font-family="'Space Mono', monospace" font-size="9" font-weight="700" text-anchor="end">BY SOURCE BYTES</text>
+    <line x1="16" y1="40" x2="330" y2="40" stroke="#CFC2AB" stroke-width="1"/>
+
+    <!-- Meter Bar (314px wide) -->
+    <rect x="16" y="54" width="314" height="16" fill="#F4EEE1" stroke="#CFC2AB" stroke-width="1"/>
+    <rect x="17" y="55" width="57" height="14" fill="#8C6832"/>
+    <rect x="74" y="55" width="53" height="14" fill="#CFC1A9"/>
+    <rect x="127" y="55" width="47" height="14" fill="#708064"/>
+    <rect x="174" y="55" width="44" height="14" fill="#CFC1A9"/>
+    <rect x="218" y="55" width="111" height="14" fill="#FDFBF7"/>
+
+    <!-- Language Breakdown Rows -->
+    <rect x="16" y="92" width="10" height="10" fill="#8C6832"/>
+    <text x="34" y="101" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11">Python</text>
+    <text x="330" y="101" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11" font-weight="700" text-anchor="end">18.3%</text>
+
+    <rect x="16" y="122" width="10" height="10" fill="#CFC1A9"/>
+    <text x="34" y="131" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11">Java</text>
+    <text x="330" y="131" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11" font-weight="700" text-anchor="end">17.1%</text>
+
+    <rect x="16" y="152" width="10" height="10" fill="#708064"/>
+    <text x="34" y="161" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11">C++</text>
+    <text x="330" y="161" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11" font-weight="700" text-anchor="end">14.9%</text>
+
+    <rect x="16" y="182" width="10" height="10" fill="#CFC1A9"/>
+    <text x="34" y="191" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11">C</text>
+    <text x="330" y="191" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11" font-weight="700" text-anchor="end">14.1%</text>
+
+    <rect x="16" y="212" width="10" height="10" fill="#FDFBF7"/>
+    <text x="34" y="221" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11">Other (14 languages)</text>
+    <text x="330" y="221" fill="#2C221A" font-family="'Space Mono', monospace" font-size="11" font-weight="700" text-anchor="end">35.6%</text>
+
+    <line x1="16" y1="274" x2="330" y2="274" stroke="#CFC2AB" stroke-width="1"/>
+    <text x="173" y="294" fill="#574838" font-family="'Space Mono', monospace" font-size="9" text-anchor="middle">GitHub language byte totals across</text>
+    <text x="173" y="308" fill="#574838" font-family="'Space Mono', monospace" font-size="9" text-anchor="middle">all 8 public repositories</text>
+  </g>
+</svg>
