@@ -1,23 +1,40 @@
 $ErrorActionPreference = "Stop"
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $readme = Get-Content -Raw -LiteralPath (Join-Path $root "README.md")
-$imageTags = [regex]::Matches($readme, "<img\b[^>]*>")
+$imageTags = [regex]::Matches($readme, "<(?:img|source)\b[^>]*>")
 $variants = @{}
 $referencedAssets = @{}
 $chartModes = @{}
 $errors = [System.Collections.Generic.List[string]]::new()
 
+$unwrappedThemePairs = [regex]::Matches(
+    $readme,
+    '(?is)<img\b(?=[^>]*\bsrc="\./assets/light/([^"]+)")[^>]*>\s*<img\b(?=[^>]*\bsrc="\./assets/\1")[^>]*>'
+)
+if ($unwrappedThemePairs.Count -gt 0) {
+    $errors.Add("Light and dark theme images must be selected through a picture element")
+}
+
 foreach ($tag in $imageTags) {
-    $srcMatch = [regex]::Match($tag.Value, '\bsrc="([^"]+)"')
+    $srcMatch = [regex]::Match($tag.Value, '\b(?:src|srcset)="([^"]+)"')
     if (-not $srcMatch.Success) {
         continue
     }
 
     $src = $srcMatch.Groups[1].Value
+    $mode = if ($tag.Value -match '<source\b') {
+        if ($tag.Value -match 'media="\(?prefers-color-scheme:\s*dark\)?"') {
+            "gh-dark-mode-only"
+        } elseif ($tag.Value -match 'media="\(?prefers-color-scheme:\s*light\)?"') {
+            "gh-light-mode-only"
+        }
+    } else {
+        "gh-light-mode-only"
+    }
+
     if ($src -like "https://ghchart.rshah.org/*") {
-        $chartMode = [regex]::Match($src, '#(gh-light-mode-only|gh-dark-mode-only)$').Groups[1].Value
-        if ($chartMode) {
-            $chartModes[$chartMode] = $true
+        if ($mode) {
+            $chartModes[$mode] = $true
         }
         continue
     }
@@ -43,7 +60,6 @@ foreach ($tag in $imageTags) {
         $errors.Add("Invalid SVG XML: $assetRef")
     }
 
-    $mode = [regex]::Match($src, '#(gh-light-mode-only|gh-dark-mode-only)$').Groups[1].Value
     if ($mode) {
         if (-not $variants.ContainsKey($filename)) {
             $variants[$filename] = @{}
