@@ -20,7 +20,7 @@
   <a href="https://linkedin.com/in/tanmay008" target="_blank" rel="noopener noreferrer">
     <img src="./assets/badge-linkedin.svg" alt="LinkedIn: tanmay008" height="34" />
   </a>
-  <br />
+  &nbsp;
   <a href="mailto:tanmaybandagale@gmail.com">
     <img src="./assets/badge-email.svg" alt="Email: tanmaybandagale@gmail.com" height="34" />
   </a>
@@ -66,28 +66,43 @@
 
 <!-- Row 1: Room 01 & Room 02 -->
 <img src="./assets/gallery-row-1.svg" alt="Room 01: Smart Trolley Checkout System & Room 02: College Dashboard Chatbot" width="100%" />
-<p align="center">
-  <a href="https://github.com/tanmay-006/Trolly_system" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Smart Trolley Checkout System Repository" width="23%" /></a>
-  <a href="https://trolly-system.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-live-demo.svg" alt="Smart Trolley Checkout System Live Demonstration" width="23%" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/tanmay-006/AI-Chatbot-for-Cybersecurity-Awareness" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View College Dashboard Chatbot Repository" width="23%" /></a>
-</p>
+<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/tanmay-006/Trolly_system" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Smart Trolley Checkout System Repository" width="45%" /></a>
+      <a href="https://trolly-system.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-live-demo.svg" alt="Smart Trolley Checkout System Live Demonstration" width="45%" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/tanmay-006/AI-Chatbot-for-Cybersecurity-Awareness" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View College Dashboard Chatbot Repository" width="45%" /></a>
+    </td>
+  </tr>
+</table>
 
 <!-- Row 2: Room 03 & Room 04 -->
 <img src="./assets/gallery-row-2.svg" alt="Room 03: Intelligent Border Video Analytics Platform & Room 04: Lunar Image Registration" width="100%" />
-<p align="center">
-  <a href="https://github.com/tanmay-006/IBVAP-Intelligent-Border-Video-Analytics-Platform" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Intelligent Border Video Analytics Platform Repository" width="23%" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/tanmay-006/LUNATIQ22719" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Lunar Image Registration Repository" width="23%" /></a>
-</p>
+<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/tanmay-006/IBVAP-Intelligent-Border-Video-Analytics-Platform" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Intelligent Border Video Analytics Platform Repository" width="45%" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/tanmay-006/LUNATIQ22719" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Lunar Image Registration Repository" width="45%" /></a>
+    </td>
+  </tr>
+</table>
 
 <!-- Row 3: Room 05 & Room 06 -->
 <img src="./assets/gallery-row-3.svg" alt="Room 05: Visiting Application & Room 06: SignifyMe Sign Language Interpreter" width="100%" />
-<p align="center">
-  <a href="https://github.com/tanmay-006/Pre_Visitor_Authorization" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Visiting Application Repository" width="23%" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/tanmay-006/Sign-Language-Interpreter" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View SignifyMe Sign Language Interpreter Repository" width="23%" /></a>
-</p>
+<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/tanmay-006/Pre_Visitor_Authorization" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View Visiting Application Repository" width="45%" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/tanmay-006/Sign-Language-Interpreter" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-view-repo.svg" alt="View SignifyMe Sign Language Interpreter Repository" width="45%" /></a>
+    </td>
+  </tr>
+</table>
 
 <br />
 <img src="./assets/divider-fretwork.svg" alt="" width="100%" />
@@ -99,7 +114,7 @@
 
 <img src="./assets/section-04-header.svg" alt="IV. The Athenaeum — GitHub Intelligence & Telemetry" width="100%" />
 
-<img src="./assets/athenaeum-stats.svg" alt="Verified public GitHub snapshot: 8 repositories, 4 followers, 8 following, no repository stars, one confirmed live demo; language distribution across all public repositories" width="100%" />
+<img src="./assets/athenaeum-stats.svg" alt="Verified public GitHub snapshot: 8 repositories, 10 repositories starred, 76 recorded commits and 516 total contributions in 2026; language distribution across all public repositories" width="100%" />
 
 <br />
 <img src="./assets/divider-fretwork.svg" alt="" width="100%" />
@@ -112,7 +127,7 @@
 <img src="./assets/section-05-header.svg" alt="V. The Estate Garden — Year-Round Commit Activity" width="100%" />
 
 <a href="https://github.com/tanmay-006" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/garden-heatmap.svg" alt="Decorative GitHub-inspired garden mosaic; visit Tanmay's profile for actual contribution activity" width="100%" />
+  <img src="https://ghchart.rshah.org/8c6832/tanmay-006" alt="Live GitHub contribution calendar for tanmay-006" width="100%" />
 </a>
 
 <br />
@@ -130,13 +145,13 @@
 <img src="./assets/dispatch-panel-top.svg" alt="Transmit Dispatch • Initiate Audience" width="100%" />
 
 <p align="center">
-  <a href="https://tanmaybandagale.tech" target="_blank" rel="noopener noreferrer"><img src="./assets/dispatch-portfolio.svg" alt="The Portfolio — tanmaybandagale.tech" width="23.5%" /></a>
+  <a href="https://tanmaybandagale.tech" target="_blank" rel="noopener noreferrer"><img src="./assets/dispatch-portfolio.svg" alt="The Portfolio — tanmaybandagale.tech" width="22%" /></a>
   &nbsp;
-  <a href="https://github.com/tanmay-006" target="_blank" rel="noopener noreferrer"><img src="./assets/dispatch-archives.svg" alt="The Archives — github.com/tanmay-006" width="23.5%" /></a>
+  <a href="https://github.com/tanmay-006" target="_blank" rel="noopener noreferrer"><img src="./assets/dispatch-archives.svg" alt="The Archives — github.com/tanmay-006" width="22%" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/tanmay008" target="_blank" rel="noopener noreferrer"><img src="./assets/dispatch-salons.svg" alt="The Salons — linkedin.com/in/tanmay008" width="23.5%" /></a>
+  <a href="https://linkedin.com/in/tanmay008" target="_blank" rel="noopener noreferrer"><img src="./assets/dispatch-salons.svg" alt="The Salons — linkedin.com/in/tanmay008" width="22%" /></a>
   &nbsp;
-  <a href="mailto:tanmaybandagale@gmail.com"><img src="./assets/dispatch-post.svg" alt="Direct Post — tanmaybandagale@gmail.com" width="23.5%" /></a>
+  <a href="mailto:tanmaybandagale@gmail.com"><img src="./assets/dispatch-post.svg" alt="Direct Post — tanmaybandagale@gmail.com" width="22%" /></a>
 </p>
 
 <img src="./assets/dispatch-colophon.svg" alt="Public projects listed • repository links verified" width="100%" />
