@@ -4,7 +4,11 @@
      SECTION 1: THE EXTERIOR / HERO
      ========================================== -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-mansion.svg" /><img src="./assets/light/hero-mansion.svg" alt="The Developer's Estate — Regency Mansion" width="100%" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-day.svg" />
+  <img src="./assets/hero-day.svg" width="100%" alt="Detailed pixel-art Regency mansion surrounded by formal gardens" />
+</picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-plinth.svg" /><img src="./assets/light/hero-plinth.svg" alt="Tanmay Bandagale — Software Engineering, AI & Computer Vision, Mobile Applications" width="100%" /></picture>
 
