@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 540" role="img" aria-labelledby="title description" shape-rendering="crispEdges">
   <title id="title">The Estate at Daybreak</title>
-  <desc id="description">A symmetrical pixel-art Regency mansion with a pediment, slate roofs, sash windows, columns, stairs, formal gardens and a fountain. The scene animates through a full day and night cycle.</desc>
+  <desc id="description">A symmetrical pixel-art Regency mansion with a pediment, slate roofs, sash windows, columns, stairs, formal gardens and a fountain. The estate transitions once from midnight to daylight.</desc>
   <defs>
     <linearGradient id="day-sky" x2="0" y2="1">
       <stop offset="0" stop-color="#b8a8ca"/>
@@ -8,30 +8,33 @@
       <stop offset="1" stop-color="#f6c99e"/>
     </linearGradient>
     <pattern id="roof-tiles" width="18" height="12" patternUnits="userSpaceOnUse">
-      <rect width="18" height="12" fill="#514454"/>
-      <path d="M0 5h18M4 0v5m9 0v7" stroke="#766276" stroke-width="2"/>
-      <path d="M0 11h18" stroke="#302a38" stroke-width="1"/>
+      <rect width="18" height="12" fill="#574838"/>
+      <path d="M0 5h18M4 0v5m9 0v7" stroke="#8C6832" stroke-width="2"/>
+      <path d="M0 11h18" stroke="#CFC2AB" stroke-width="1"/>
     </pattern>
     <pattern id="stone-blocks" width="32" height="18" patternUnits="userSpaceOnUse">
-      <rect width="32" height="18" fill="#bd8f88"/>
-      <path d="M0 1h32M0 17h32M16 1v8M6 9v8" stroke="#a97773" stroke-width="2"/>
-      <path d="M3 4h6m14 7h8" stroke="#d3a89a" stroke-width="2"/>
+      <rect width="32" height="18" fill="#EDE4D1"/>
+      <path d="M0 1h32M0 17h32M16 1v8M6 9v8" stroke="#CFC1A9" stroke-width="2"/>
+      <path d="M3 4h6m14 7h8" stroke="#F4EEE1" stroke-width="2"/>
     </pattern>
     <pattern id="ivory-blocks" width="32" height="18" patternUnits="userSpaceOnUse">
-      <rect width="32" height="18" fill="#e7cdb1"/>
-      <path d="M0 1h32M0 17h32M16 1v8M6 9v8" stroke="#cfb49b" stroke-width="2"/>
-      <path d="M3 4h6m14 7h8" stroke="#f4ddc1" stroke-width="2"/>
+      <rect width="32" height="18" fill="#F4EEE1"/>
+      <path d="M0 1h32M0 17h32M16 1v8M6 9v8" stroke="#CFC2AB" stroke-width="2"/>
+      <path d="M3 4h6m14 7h8" stroke="#FDFBF7" stroke-width="2"/>
     </pattern>
     <pattern id="garden-gravel" width="16" height="12" patternUnits="userSpaceOnUse">
       <rect width="16" height="12" fill="#806b70"/>
       <path d="M1 3h3m5 5h4m-1-6h2" stroke="#b48b86" stroke-width="2"/>
     </pattern>
+    <clipPath id="mansion-silhouette">
+      <path d="M255 248 380 175h174l52 74v177H255zM1345 248 1220 175h-174l-52 74v177h351zM460 198 596 120h408l136 78v228H460zM591 121V71h72v50m274 0V71h72v50M706 411h188l25 24H681zM694 435h212l22 17H672zM680 452h240l23 18H657zM666 470h268l26 19H640zM647 489h306l24 17H623z"/>
+    </clipPath>
     <symbol id="sash-window" viewBox="0 0 48 82">
-      <rect x="0" y="0" width="48" height="82" fill="#76534d" stroke="#e0b98e" stroke-width="4"/>
-      <rect x="6" y="6" width="36" height="70" fill="#59474b"/>
-      <path d="M10 10h14v28H10zm14 0h14v28H24zM10 42h14v30H10zm14 0h14v30H24z" fill="#826b6d"/>
-      <path d="M23 7v68M7 40h34" stroke="#dfbd9e" stroke-width="4"/>
-      <path d="M11 12h10m-10 5h8m8-5h10M11 45h10m8 0h10" stroke="#bba09a" stroke-width="2"/>
+      <rect x="0" y="0" width="48" height="82" fill="#F4EEE1" stroke="#8C6832" stroke-width="4"/>
+      <rect x="6" y="6" width="36" height="70" fill="#FAF4E7"/>
+      <path d="M10 10h14v28H10zm14 0h14v28H24zM10 42h14v30H10zm14 0h14v30H24z" fill="#FDFBF7"/>
+      <path d="M23 7v68M7 40h34" stroke="#574838" stroke-width="4"/>
+      <path d="M11 12h10m-10 5h8m8-5h10M11 45h10m8 0h10" stroke="#CFC1A9" stroke-width="2"/>
     </symbol>
   </defs>
 
@@ -41,12 +44,12 @@
     <path d="M250 150h46v-12h38v12h24v12h-108zm790-45h48V93h38v12h30v12h-116z" fill="#d58c9b" opacity=".72"/>
     <animateTransform attributeName="transform" type="translate" values="0 0;18 0;0 0" dur="34s" repeatCount="indefinite"/>
   </g>
-  <rect id="night-sky-wash" width="1600" height="430" fill="#201b39" opacity="0">
-    <animate attributeName="opacity" values=".94;.94;.55;.08;0;0;.36;.72;.94" keyTimes="0;.15;.3;.44;.52;.65;.82;.93;1" dur="20s" repeatCount="indefinite"/>
+  <rect id="night-sky-wash" width="1600" height="315" fill="#211F24" opacity="0">
+    <animate attributeName="opacity" values=".94;.94;0" keyTimes="0;.15;1" dur="20s" repeatCount="1" fill="freeze"/>
   </rect>
   <g id="day-stars" fill="#f8e7c6" opacity="0">
     <path d="M130 58h4v10h-4zm-3 3h10v4h-10zm300 35h3v8h-3zm-3 2h9v3h-9zm842-53h4v10h-4zm-3 3h10v4h-10zm171 70h3v8h-3zm-3 2h9v3h-9zM990 38h3v8h-3zm-3 2h9v3h-9z"/>
-    <animate attributeName="opacity" values=".9;.9;0;0;0;0;0;.45;.9" keyTimes="0;.12;.24;.5;.65;.82;.9;.96;1" dur="20s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".9;.9;0" keyTimes="0;.12;1" dur="20s" repeatCount="1" fill="freeze"/>
   </g>
   <g id="pixel-sun" transform="translate(1370 80)" opacity="1">
     <rect x="28" y="0" width="16" height="12" fill="#ffe5ae"/>
@@ -56,14 +59,14 @@
     <rect x="28" y="76" width="16" height="12" fill="#ffe5ae"/>
     <rect x="0" y="36" width="8" height="16" fill="#eab27f"/>
     <rect x="64" y="36" width="8" height="16" fill="#eab27f"/>
-    <animate attributeName="opacity" values="0;0;1;1;1;.75;0;0" keyTimes="0;.3;.4;.52;.65;.82;.94;1" dur="20s" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" values="1370 152;1370 125;1370 80;1370 70;1370 70;1370 100;1370 152" keyTimes="0;.3;.4;.52;.65;.82;1" dur="20s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.3;.42;1" dur="20s" repeatCount="1" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="1370 152;1370 152;1370 70;1370 70" keyTimes="0;.3;.48;1" dur="20s" repeatCount="1" fill="freeze"/>
   </g>
   <g id="pixel-moon" transform="translate(330 58)" opacity="0">
     <path d="M32 0h16v8h16v8h8v16h8v24h-8v16H56v8H32v-8H16v-8H8V56H0V32h8V16h8V8h16z" fill="#f3dfb2"/>
     <path d="M48 8h8v8h8v8h8v24h-8v8h-8v8h-8v8H36V64h8v-8h8V48h8V32h-8v-8h-8v-8h-4V8z" fill="#201b39"/>
-    <animate attributeName="opacity" values="1;1;0;0;0;0;0;.35;1" keyTimes="0;.1;.23;.3;.65;.82;.94;.97;1" dur="20s" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" values="330 58;330 92;330 145;330 145;330 145;330 95;330 58" keyTimes="0;.1;.23;.65;.85;.95;1" dur="20s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.12;.28;1" dur="20s" repeatCount="1" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="330 58;330 58;330 145;330 145" keyTimes="0;.12;.3;1" dur="20s" repeatCount="1" fill="freeze"/>
   </g>
 
   <path d="M0 315h1600v125H0z" fill="#66704e"/>
@@ -78,36 +81,36 @@
   </g>
 
   <g id="estate-architecture">
-    <path d="M255 248 380 175h174l52 74v188H255zM1345 248 1220 175h-174l-52 74v188h351z" fill="#bd8f88" stroke="#674b4d" stroke-width="8"/>
-    <path d="M255 248 380 175h174l52 74H255zm1090 0-125-73h-174l-52 74h351z" fill="url(#roof-tiles)" stroke="#332d3a" stroke-width="9"/>
+    <path d="M255 248 380 175h174l52 74v188H255zM1345 248 1220 175h-174l-52 74v188h351z" fill="#EDE4D1" stroke="#574838" stroke-width="8"/>
+    <path d="M255 248 380 175h174l52 74H255zm1090 0-125-73h-174l-52 74h351z" fill="url(#roof-tiles)" stroke="#574838" stroke-width="9"/>
     <path d="M460 198 596 120h408l136 78v59H460z" fill="url(#roof-tiles)" stroke="#332d3a" stroke-width="10"/>
     <path d="M475 204 606 132h388l131 72" fill="none" stroke="#9a8190" stroke-width="5"/>
     <path d="M275 244h287m476 0h287" stroke="#dfb89a" stroke-width="9"/>
     <path d="M286 256h270m488 0h270" stroke="#806568" stroke-width="8"/>
-    <path d="M292 263h260v162H292zm756 0h260v162h-260z" fill="url(#stone-blocks)" stroke="#674b4d" stroke-width="6"/>
-    <path d="M532 202h536v223H532z" fill="url(#ivory-blocks)" stroke="#674b4d" stroke-width="7"/>
-    <path d="M510 196h580v17H510zm-3 15h586v10H507z" fill="#d2a797" stroke="#765b5a" stroke-width="4"/>
-    <path d="M515 187 800 92l285 95v20H515z" fill="#9d7475" stroke="#63494c" stroke-width="8"/>
-    <path d="M535 184 800 105l265 79H535z" fill="#d4aa96" stroke="#765557" stroke-width="5"/>
-    <path d="M560 180 800 113l240 67" fill="none" stroke="#edc8a4" stroke-width="5"/>
-    <path d="M594 173 800 120l206 53" fill="none" stroke="#ae7d79" stroke-width="4"/>
-    <path d="M766 154h68v8h-68zm-12 9h92v8h-92zm-20 9h132v8H734z" fill="#b98580"/>
-    <path d="M790 135h20v8h-20zm-8 8h36v8h-36zm8-17h20v9h-20z" fill="#f0c99e"/>
-    <path d="M784 131h32v5h8v8h5v16h-5v8h-8v5h-32v-5h-8v-8h-5v-16h5v-8h8z" fill="#86605f" stroke="#573f45" stroke-width="3"/>
-    <path d="M792 136h16v4h8v8h4v8h-4v8h-8v4h-16v-4h-8v-8h-4v-8h4v-8h8z" fill="#e1ba91"/>
-    <path d="M796 143h8v4h4v8h-4v4h-8v-4h-4v-8h4z" fill="#aa7775"/>
-    <path d="M748 155h12v-5h8v-5h12v6h-8v5h-8v6h-16zm104 0h-12v-5h-8v-5h-12v6h8v5h8v6h16z" fill="#bd8f88" stroke="#765557" stroke-width="2"/>
-    <path d="M591 121h30V71h42v50h-8V82h-27v39h-11V83h-18v38zm346 0h30V71h42v50h-8V82h-27v39h-11V83h-18v38z" fill="#bd8f88" stroke="#674b4d" stroke-width="5"/>
-    <path d="M597 74h24m358 0h24" stroke="#e0b99b" stroke-width="4"/>
-    <path d="M654 165h12v-21h52v21h-9v-13h-34v13zm228 0h12v-21h52v21h-9v-13h-34v13z" fill="#bd8f88" stroke="#674b4d" stroke-width="4"/>
-    <path d="M662 162h48m180 0h48" stroke="#e4bd9d" stroke-width="3"/>
-    <path d="M294 264h258v8H294zm754 0h258v8h-258z" fill="#d2a797" stroke="#765557" stroke-width="3"/>
-    <path d="M294 261h258m496 0h258" stroke="#f0cba6" stroke-width="4"/>
-    <g fill="#b9867f" stroke="#694e50" stroke-width="2">
+    <path d="M292 263h260v162H292zm756 0h260v162h-260z" fill="url(#stone-blocks)" stroke="#574838" stroke-width="6"/>
+    <path d="M532 202h536v223H532z" fill="url(#ivory-blocks)" stroke="#574838" stroke-width="7"/>
+    <path d="M510 196h580v17H510zm-3 15h586v10H507z" fill="#CFC1A9" stroke="#574838" stroke-width="4"/>
+    <path d="M515 187 800 92l285 95v20H515z" fill="#8C6832" stroke="#574838" stroke-width="8"/>
+    <path d="M535 184 800 105l265 79H535z" fill="#EDE4D1" stroke="#8C6832" stroke-width="5"/>
+    <path d="M560 180 800 113l240 67" fill="none" stroke="#FDFBF7" stroke-width="5"/>
+    <path d="M594 173 800 120l206 53" fill="none" stroke="#8C6832" stroke-width="4"/>
+    <path d="M766 154h68v8h-68zm-12 9h92v8h-92zm-20 9h132v8H734z" fill="#CFC1A9"/>
+    <path d="M790 135h20v8h-20zm-8 8h36v8h-36zm8-17h20v9h-20z" fill="#F4EEE1"/>
+    <path d="M784 131h32v5h8v8h5v16h-5v8h-8v5h-32v-5h-8v-8h-5v-16h5v-8h8z" fill="#8C6832" stroke="#574838" stroke-width="3"/>
+    <path d="M792 136h16v4h8v8h4v8h-4v8h-8v4h-16v-4h-8v-8h-4v-8h4v-8h8z" fill="#F4EEE1"/>
+    <path d="M796 143h8v4h4v8h-4v4h-8v-4h-4v-8h4z" fill="#CFC1A9"/>
+    <path d="M748 155h12v-5h8v-5h12v6h-8v5h-8v6h-16zm104 0h-12v-5h-8v-5h-12v6h8v5h8v6h16z" fill="#EDE4D1" stroke="#8C6832" stroke-width="2"/>
+    <path d="M591 121h30V71h42v50h-8V82h-27v39h-11V83h-18v38zm346 0h30V71h42v50h-8V82h-27v39h-11V83h-18v38z" fill="#EDE4D1" stroke="#574838" stroke-width="5"/>
+    <path d="M597 74h24m358 0h24" stroke="#CFC1A9" stroke-width="4"/>
+    <path d="M654 165h12v-21h52v21h-9v-13h-34v13zm228 0h12v-21h52v21h-9v-13h-34v13z" fill="#EDE4D1" stroke="#574838" stroke-width="4"/>
+    <path d="M662 162h48m180 0h48" stroke="#F4EEE1" stroke-width="3"/>
+    <path d="M294 264h258v8H294zm754 0h258v8h-258z" fill="#CFC1A9" stroke="#8C6832" stroke-width="3"/>
+    <path d="M294 261h258m496 0h258" stroke="#FDFBF7" stroke-width="4"/>
+    <g fill="#CFC1A9" stroke="#574838" stroke-width="2">
       <path d="M304 270h7v15h-7zM328 270h7v15h-7zM352 270h7v15h-7zM376 270h7v15h-7zM400 270h7v15h-7zM424 270h7v15h-7zM448 270h7v15h-7zM472 270h7v15h-7zM496 270h7v15h-7zM520 270h7v15h-7zM544 270h7v15h-7zM1049 270h7v15h-7zM1073 270h7v15h-7zM1097 270h7v15h-7zM1121 270h7v15h-7zM1145 270h7v15h-7zM1169 270h7v15h-7zM1193 270h7v15h-7zM1217 270h7v15h-7zM1241 270h7v15h-7zM1265 270h7v15h-7zM1289 270h7v15h-7z"/>
     </g>
 
-    <g fill="#e0b99b" stroke="#684e50" stroke-width="4">
+    <g fill="#EDE4D1" stroke="#574838" stroke-width="4">
       <use xlink:href="#sash-window" x="306" y="280" width="48" height="82"/>
       <use xlink:href="#sash-window" x="388" y="280" width="48" height="82"/>
       <use xlink:href="#sash-window" x="470" y="280" width="48" height="82"/>
@@ -129,35 +132,35 @@
       <use xlink:href="#sash-window" x="1164" y="365" width="48" height="58"/>
       <use xlink:href="#sash-window" x="1246" y="365" width="48" height="58"/>
     </g>
-    <g id="day-window-glow" fill="#ffd28c" opacity="0">
+    <g id="day-window-glow" fill="#FFB86C" opacity="0">
       <path d="M312 286h36v70h-36zm82 0h36v70h-36zm82 0h36v70h-36zm612 0h36v70h-36zm82 0h36v70h-36zm82 0h36v70h-36zM576 226h36v70h-36zm80 0h36v70h-36zm80 0h36v70h-36zm92 0h36v70h-36zm80 0h36v70h-36zm80 0h36v70h-36zm-420 109h36v70h-36zm428 0h36v70h-36zM312 369h36v50h-36zM394 369h36v50h-36zM476 369h36v50h-36zM1088 369h36v50h-36zM1170 369h36v50h-36zM1252 369h36v50h-36z"/>
-      <animate attributeName="opacity" values=".95;.95;0;0;0;0;0;.72;.95" keyTimes="0;.12;.24;.5;.65;.82;.9;.96;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".95;.95;0" keyTimes="0;.12;.45" dur="20s" repeatCount="1" fill="freeze"/>
     </g>
 
-    <path d="M572 311h456v13H572zm0 12h456v8H572z" fill="#d0a08d" stroke="#765557" stroke-width="3"/>
+    <path d="M572 311h456v13H572zm0 12h456v8H572z" fill="#CFC1A9" stroke="#8C6832" stroke-width="3"/>
     <path d="M570 310h460" stroke="#efc7a2" stroke-width="4"/>
-    <g fill="#b9867f" stroke="#694e50" stroke-width="3">
+    <g fill="#CFC1A9" stroke="#574838" stroke-width="3">
       <path d="M580 320h10v22h-10zM610 320h10v22h-10zM640 320h10v22h-10zM670 320h10v22h-10zM700 320h10v22h-10zM730 320h10v22h-10zM760 320h10v22h-10zM780 320h10v22h-10zM810 320h10v22h-10zM830 320h10v22h-10zM860 320h10v22h-10zM890 320h10v22h-10zM920 320h10v22h-10zM950 320h10v22h-10zM980 320h10v22h-10zM1010 320h10v22h-10z"/>
     </g>
-    <path d="M687 229h226v182H687z" fill="#ac7d79" stroke="#674b4d" stroke-width="5"/>
-    <path d="M688 229h224v18H688z" fill="#e2bb9a" stroke="#765557" stroke-width="4"/>
-    <g fill="#d9b393" stroke="#684e50" stroke-width="4">
+    <path d="M687 229h226v182H687z" fill="#EDE4D1" stroke="#574838" stroke-width="5"/>
+    <path d="M688 229h224v18H688z" fill="#CFC1A9" stroke="#8C6832" stroke-width="4"/>
+    <g fill="#EDE4D1" stroke="#574838" stroke-width="4">
       <path d="M700 250h20v161h-20zm48 0h20v161h-20zm84 0h20v161h-20zm48 0h20v161h-20z"/>
       <path d="M694 244h32v10h-32zm48 0h32v10h-32zm84 0h32v10h-32zm48 0h32v10h-32zM694 405h32v10h-32zm48 0h32v10h-32zm84 0h32v10h-32zm48 0h32v10h-32z"/>
     </g>
-    <g fill="#f0c7a0" opacity=".8">
+    <g fill="#FDFBF7" opacity=".8">
       <path d="M706 258h4v137h-4zm48 0h4v137h-4zm88 0h4v137h-4zm48 0h4v137h-4z"/>
     </g>
-    <path d="M774 292h52v119h-52z" fill="#503b3c" stroke="#d7ae8f" stroke-width="5"/>
-    <path d="M780 299h20v106h-20zm20 0h20v106h-20z" fill="#73504a"/>
-    <path d="M800 301v102m-20-54h40" stroke="#c49a78" stroke-width="3"/>
-    <rect x="794" y="352" width="4" height="4" fill="#f2d49a"/>
-    <rect x="802" y="352" width="4" height="4" fill="#f2d49a"/>
-    <g id="day-lantern-glow" fill="#ffc876" opacity="0">
+    <path d="M774 292h52v119h-52z" fill="#523D29" stroke="#CFC1A9" stroke-width="5"/>
+    <path d="M780 299h20v106h-20zm20 0h20v106h-20z" fill="#574838"/>
+    <path d="M800 301v102m-20-54h40" stroke="#CFC1A9" stroke-width="3"/>
+    <rect x="794" y="352" width="4" height="4" fill="#8C6832"/>
+    <rect x="802" y="352" width="4" height="4" fill="#8C6832"/>
+    <g id="day-lantern-glow" fill="#FFB86C" opacity="0">
       <path d="M666 273h22v58h-22zm246 0h22v58h-22z"/>
-      <animate attributeName="opacity" values=".9;.9;0;0;0;0;0;.65;.9" keyTimes="0;.12;.24;.5;.65;.82;.9;.96;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".9;.9;0" keyTimes="0;.12;.45" dur="20s" repeatCount="1" fill="freeze"/>
     </g>
-    <g fill="#805b4d" stroke="#e7c093" stroke-width="3">
+    <g fill="#523D29" stroke="#CFC1A9" stroke-width="3">
       <path d="M671 274h12v9h-12zm-3 9h18v23h-18zm3 23h12v9h-12zM917 274h12v9h-12zm-3 9h18v23h-18zm3 23h12v9h-12z"/>
     </g>
     <g id="wall-ivy-left" fill="#526747" stroke="#354638" stroke-width="2">
@@ -167,11 +170,23 @@
       <rect x="287" y="350" width="8" height="8"/><rect x="313" y="316" width="8" height="8"/><rect x="340" y="286" width="8" height="8"/><rect x="510" y="350" width="8" height="8"/><rect x="484" y="316" width="8" height="8"/><rect x="458" y="286" width="8" height="8"/>
     </g>
     <use xlink:href="#wall-ivy-left" transform="translate(1600 0) scale(-1 1)"/>
-    <path d="M290 426h1020v18H290z" fill="#d6b08f" stroke="#795b56" stroke-width="4"/>
-    <path d="M276 444h1048v12H276z" fill="#9d7470"/>
-    <path d="M706 411h188l25 24H681z" fill="#c69d8c" stroke="#795b56" stroke-width="4"/>
-    <path d="M694 435h212l22 17H672zM680 452h240l23 18H657zM666 470h268l26 19H640zM647 489h306l24 17H623z" fill="#d9b899" stroke="#8c6b62" stroke-width="4"/>
-    <path d="M680 452h233m-256 18h280m-293 19h306" stroke="#f0cfaa" stroke-width="3"/>
+    <path d="M290 426h1020v18H290z" fill="#EDE4D1" stroke="#574838" stroke-width="4"/>
+    <path d="M276 444h1048v12H276z" fill="#CFC1A9"/>
+    <path d="M706 411h188l25 24H681z" fill="#EDE4D1" stroke="#574838" stroke-width="4"/>
+    <path d="M694 435h212l22 17H672zM680 452h240l23 18H657zM666 470h268l26 19H640zM647 489h306l24 17H623z" fill="#EDE4D1" stroke="#8C6832" stroke-width="4"/>
+    <path d="M680 452h233m-256 18h280m-293 19h306" stroke="#FDFBF7" stroke-width="3"/>
+  </g>
+
+  <rect id="mansion-dusk-wash" x="255" y="65" width="1090" height="370" fill="#211F24" clip-path="url(#mansion-silhouette)" opacity="0">
+    <animate attributeName="opacity" values=".5;.5;0" keyTimes="0;.14;1" dur="20s" repeatCount="1" fill="freeze"/>
+  </rect>
+  <g id="night-window-lights" fill="#FFB86C" opacity="0">
+    <path d="M312 286h36v70h-36zm82 0h36v70h-36zm82 0h36v70h-36zm612 0h36v70h-36zm82 0h36v70h-36zm82 0h36v70h-36zM576 226h36v70h-36zm80 0h36v70h-36zm80 0h36v70h-36zm92 0h36v70h-36zm80 0h36v70h-36zm80 0h36v70h-36zm-420 109h36v70h-36zm428 0h36v70h-36z"/>
+    <animate attributeName="opacity" values=".9;.9;0" keyTimes="0;.12;.45" dur="20s" repeatCount="1" fill="freeze"/>
+  </g>
+  <g id="entrance-lantern-light" fill="#B88B4A" opacity="0">
+    <path d="M666 273h22v58h-22zm246 0h22v58h-22z"/>
+    <animate attributeName="opacity" values=".45;.45;0" keyTimes="0;.12;.45" dur="20s" repeatCount="1" fill="freeze"/>
   </g>
 
   <rect x="0" y="424" width="1600" height="116" fill="#78805b"/>
@@ -204,7 +219,7 @@
     <path d="M102 354h18v20h-18zm1379 0h18v20h-18z" fill="#ffd28c"/>
     <g fill="#ffd28c" opacity=".45">
       <rect x="88" y="350" width="46" height="44"/><rect x="1470" y="350" width="46" height="44"/>
-      <animate attributeName="opacity" values=".45;.45;0;0;0;0;0;.3;.45" keyTimes="0;.12;.24;.5;.65;.82;.9;.96;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".45;.45;0" keyTimes="0;.12;.45" dur="20s" repeatCount="1" fill="freeze"/>
     </g>
   </g>
   <g id="fountain" transform="translate(1190 418)">
@@ -218,8 +233,5 @@
       <animate attributeName="opacity" values=".3;.85;.3" dur="4s" repeatCount="indefinite"/>
     </path>
   </g>
-  <rect id="estate-night-shade" width="1600" height="540" fill="#241b35" opacity="0">
-    <animate attributeName="opacity" values=".34;.34;.2;.04;0;0;.12;.25;.34" keyTimes="0;.15;.3;.44;.52;.65;.82;.93;1" dur="20s" repeatCount="indefinite"/>
-  </rect>
   <rect x="2" y="2" width="1596" height="536" fill="none" stroke="#d3a88d" stroke-width="4" opacity=".75"/>
 </svg>
